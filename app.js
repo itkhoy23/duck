@@ -11,7 +11,11 @@
   const BASE_DECKS = [
     window.QUIZ_SET_1,
     window.QUIZ_SET_2,
-    window.QUIZ_SET_3
+    window.QUIZ_SET_3,
+    window.QUIZ_SET_4,
+    window.QUIZ_SET_5,
+    window.QUIZ_SET_6,
+    window.QUIZ_SET_7
   ];
 
   const STORAGE_KEY = 'nlkt_duck_quiz_state_v1';
@@ -60,11 +64,11 @@
 
   function buildMixedDeck() {
     const allQuestions = BASE_DECKS.flatMap((d) => d.questions);
-    const sampled = shuffleArray(allQuestions).slice(0, 20);
+    const sampled = shuffleArray(allQuestions).slice(0, 30);
     return {
       id: 'mixed',
       title: 'Đề trộn ngẫu nhiên',
-      subtitle: '20 câu ngẫu nhiên tổng hợp từ cả 3 bộ đề để luyện phản xạ toàn diện',
+      subtitle: '30 câu ngẫu nhiên tổng hợp từ kho 245 câu hỏi để luyện phản xạ toàn diện',
       questions: sampled
     };
   }
