@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ôn Tập Nguyên Lý Kế Toán</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">N/C</span>
+        <span class="brand-title">Nguyên Lý Kế Toán</span>
+      </div>
+      <nav class="mode-switch" role="tablist" aria-label="Chế độ học tập">
+        <button type="button" class="mode-tab is-active" role="tab" aria-selected="true" data-mode="theory" id="tabTheory">
+          Lý thuyết
+        </button>
+        <button type="button" class="mode-tab" role="tab" aria-selected="false" data-mode="quiz" id="tabQuiz">
+          Trắc nghiệm
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <!-- PHẦN 1: LÝ THUYẾT -->
+    <section id="viewTheory" class="view-section is-visible" aria-labelledby="tabTheory">
+      <div class="theory-shell">
+        <aside class="theory-sidebar" id="theorySidebar" aria-label="Mục lục lý thuyết">
+          <div class="sidebar-sticky">
+            <div class="sidebar-search">
+              <label for="theorySearch" class="sr-only">Tìm kiếm nội dung lý thuyết</label>
+              <input type="search" id="theorySearch" class="search-input" placeholder="Tìm khái niệm, nguyên tắc, tài khoản..." autocomplete="off">
+            </div>
+
+            <div class="source-tabs" role="tablist" aria-label="Chọn nguồn tài liệu">
+              <button type="button" class="source-btn is-active" data-source="source1" role="tab" aria-selected="true">
+                Nguồn 1: Giáo trình Nguyễn Khắc Hùng
+              </button>
+              <button type="button" class="source-btn" data-source="source2" role="tab" aria-selected="false">
+                Nguồn 2: Bài giảng Cô Châu (HUIT)
+              </button>
+              <button type="button" class="source-btn" data-source="outline" role="tab" aria-selected="false">
+                Đề cương ôn tập trọng tâm
+              </button>
+              <button type="button" class="source-btn source-btn-master" data-source="synthesis" role="tab" aria-selected="false">
+                Tổng kết tổng hợp tất cả nguồn
+              </button>
+            </div>
+
+            <div class="toc-block">
+              <p class="toc-label">Mục lục phần đang xem</p>
+              <ul class="toc-list" id="theoryToc"></ul>
+            </div>
+          </div>
+        </aside>
+
+        <article class="theory-content" id="theoryContent" tabindex="-1">
+          <!-- Render động bằng app.js -->
+        </article>
+      </div>
+    </section>
+
+    <!-- PHẦN 2: TRẮC NGHIỆM -->
+    <section id="viewQuiz" class="view-section" aria-labelledby="tabQuiz" hidden>
+      <div class="quiz-shell">
+        <div class="quiz-header-bar">
+          <div>
+            <h1 class="quiz-page-title">Luyện tập trắc nghiệm Nguyên Lý Kế Toán</h1>
+            <p class="quiz-page-desc">
+              Ba bộ đề mô phỏng sát nguồn bài tập gốc cùng chế độ trộn ngẫu nhiên. Sau khi chọn đáp án, hệ thống so sánh đúng/sai và giải thích lý do cho tất cả 4 phương án A, B, C, D.
+            </p>
+          </div>
+        </div>
+
+        <div class="deck-selector" role="tablist" aria-label="Chọn bộ đề trắc nghiệm" id="deckSelector">
+          <!-- Render động bằng app.js -->
+        </div>
+
+        <div class="quiz-workspace" id="quizWorkspace">
+          <div class="quiz-stage" id="quizStage">
+            <!-- Render động câu hỏi và bảng so sánh A/B/C/D -->
+          </div>
+          <aside class="quiz-rail" aria-label="Tiến độ làm bài">
+            <div class="rail-sticky">
+              <div class="score-panel" id="scorePanel">
+                <div class="score-row">
+                  <span>Tiến độ</span>
+                  <strong id="statProgress">0 / 20</strong>
+                </div>
+                <div class="progress-track" aria-hidden="true">
+                  <div class="progress-fill" id="progressFill" style="width: 0%"></div>
+                </div>
+                <div class="score-metrics">
+                  <div class="metric-item metric-correct">
+                    <span>Đúng</span>
+                    <strong id="statCorrect">0</strong>
+                  </div>
+                  <div class="metric-item metric-wrong">
+                    <span>Sai</span>
+                    <strong id="statWrong">0</strong>
+                  </div>
+                  <div class="metric-item">
+                    <span>Tỷ lệ</span>
+                    <strong id="statRate">0%</strong>
+                  </div>
+                </div>
+              </div>
+
+              <div class="nav-grid-block">
+                <p class="toc-label">Danh sách câu hỏi</p>
+                <div class="question-grid" id="questionGrid"></div>
+              </div>
+
+              <div class="rail-actions">
+                <button type="button" class="btn-secondary" id="btnResetDeck">Làm lại bộ đề này</button>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>Hệ thống ôn tập Nguyên Lý Kế Toán, biên soạn theo Giáo trình Nguyễn Khắc Hùng (Nguồn 1), Bài giảng Cô Châu - HUIT (Nguồn 2) và Ngân hàng bài tập gốc.</p>
+    </div>
+  </footer>
+
+  <script src="data/theory-source1.js"></script>
+  <script src="data/theory-source2.js"></script>
+  <script src="data/theory-synthesis.js"></script>
+  <script src="data/quiz-set1.js"></script>
+  <script src="data/quiz-set2.js"></script>
+  <script src="data/quiz-set3.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
