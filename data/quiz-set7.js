@@ -10,27 +10,27 @@ window.QUIZ_SET_7 = {
       "options": [
         {
           "key": "A",
+          "text": "DNTM luôn chịu thuế TNDN 50%.",
+          "isCorrect": false,
+          "why": "Sai. Thuế suất phổ thông là 20%."
+        },
+        {
+          "key": "B",
           "text": "DNTM mua hàng hóa về để bán kiếm lời mà không thực hiện quá trình chế biến thành sản phẩm mới.",
           "isCorrect": true,
           "why": "Đúng. Hoạt động cốt lõi của DNTM là lưu thông hàng hóa (mua - nhập kho - bán) để tạo chênh lệch sinh lời."
         },
         {
-          "key": "B",
+          "key": "C",
           "text": "DNTM không cần sử dụng tài khoản tiền mặt và ngân hàng.",
           "isCorrect": false,
           "why": "Sai. Mọi doanh nghiệp đều cần theo dõi tiền."
         },
         {
-          "key": "C",
+          "key": "D",
           "text": "DNTM không cần lập Báo cáo tài chính cuối năm.",
           "isCorrect": false,
           "why": "Sai. DNTM vẫn bắt buộc lập đầy đủ BCTC theo luật."
-        },
-        {
-          "key": "D",
-          "text": "DNTM luôn chịu thuế TNDN 50%.",
-          "isCorrect": false,
-          "why": "Sai. Thuế suất phổ thông là 20%."
         }
       ],
       "conclusion": "DNTM tập trung vào 3 quy trình: Mua hàng (156) &rarr; Bán hàng (632/511) &rarr; Xác định KQKD (911)."
@@ -42,25 +42,25 @@ window.QUIZ_SET_7 = {
       "options": [
         {
           "key": "A",
-          "text": "Yêu cầu mua hàng &rarr; Yêu cầu báo giá &rarr; Chọn NCC và đặt hàng &rarr; Nhận hàng (Nhập kho) &rarr; Thanh toán.",
+          "text": "Yêu cầu mua hàng → Yêu cầu báo giá → Chọn NCC và đặt hàng → Nhận hàng → Thanh toán.",
           "isCorrect": true,
           "why": "Đúng. Đây là quy trình chuẩn kiểm soát nội bộ khi mua hàng."
         },
         {
           "key": "B",
-          "text": "Thanh toán &rarr; Nhận hàng &rarr; Yêu cầu báo giá &rarr; Đặt hàng.",
+          "text": "Thanh toán → Nhận hàng → Yêu cầu báo giá → Đặt hàng.",
           "isCorrect": false,
           "why": "Sai. Không thanh toán trước khi xác định nhà cung cấp và báo giá."
         },
         {
           "key": "C",
-          "text": "Chọn NCC &rarr; Thanh toán &rarr; Yêu cầu mua hàng &rarr; Nhập kho.",
+          "text": "Chọn NCC → Thanh toán → Yêu cầu mua hàng → Nhập kho.",
           "isCorrect": false,
           "why": "Sai. Đảo lộn quy trình."
         },
         {
           "key": "D",
-          "text": "Nhập kho &rarr; Đặt hàng &rarr; Yêu cầu mua hàng.",
+          "text": "Nhập kho → Đặt hàng → Yêu cầu mua hàng.",
           "isCorrect": false,
           "why": "Sai. Không thể nhập kho trước khi đặt hàng."
         }
@@ -74,27 +74,27 @@ window.QUIZ_SET_7 = {
       "options": [
         {
           "key": "A",
-          "text": "Đơn đặt hàng hoặc Hợp đồng mua bán hàng hóa.",
-          "isCorrect": true,
-          "why": "Đúng. Đơn đặt hàng/Hợp đồng ghi rõ tên hàng, số lượng, đơn giá, thời gian giao và điều khoản thanh toán."
-        },
-        {
-          "key": "B",
           "text": "Phiếu xuất kho bán hàng.",
           "isCorrect": false,
           "why": "Sai. Phiếu xuất kho dùng cho quy trình bán hàng."
         },
         {
-          "key": "C",
+          "key": "B",
           "text": "Giấy báo Có của ngân hàng.",
           "isCorrect": false,
           "why": "Sai. Giấy báo Có ghi nhận tiền vào khi khách hàng trả tiền."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "Bảng chấm công nhân viên.",
           "isCorrect": false,
           "why": "Sai. Thuộc quy trình tiền lương."
+        },
+        {
+          "key": "D",
+          "text": "Đơn đặt hàng hoặc Hợp đồng mua bán hàng hóa.",
+          "isCorrect": true,
+          "why": "Đúng. Đơn đặt hàng/Hợp đồng ghi rõ tên hàng, số lượng, đơn giá, thời gian giao và điều khoản thanh toán."
         }
       ],
       "conclusion": "Bước 3 mua hàng (Chọn NCC & đặt hàng) đi kèm Đơn đặt hàng / Hợp đồng."
@@ -112,21 +112,21 @@ window.QUIZ_SET_7 = {
         },
         {
           "key": "B",
-          "text": "Tổng: 90.000.000đ; Đơn giá: 450.000đ/sp.",
-          "isCorrect": false,
-          "why": "Sai. Cộng nhầm VAT khấu trừ 8 triệu vào giá gốc."
-        },
-        {
-          "key": "C",
           "text": "Tổng: 86.000.000đ; Đơn giá: 430.000đ/sp.",
           "isCorrect": false,
           "why": "Sai. Cộng nhầm chiết khấu 2 triệu thay vì trừ ra."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "Tổng: 80.000.000đ; Đơn giá: 400.000đ/sp.",
           "isCorrect": false,
           "why": "Sai. Bỏ sót vận chuyển và chiết khấu thương mại."
+        },
+        {
+          "key": "D",
+          "text": "Tổng: 90.000.000đ; Đơn giá: 450.000đ/sp.",
+          "isCorrect": false,
+          "why": "Sai. Cộng nhầm VAT khấu trừ 8 triệu vào giá gốc."
         }
       ],
       "conclusion": "Giá gốc nhập kho (khấu trừ) = Giá mua chưa VAT + Chi phí thu mua - Chiết khấu/giảm giá."
@@ -138,27 +138,27 @@ window.QUIZ_SET_7 = {
       "options": [
         {
           "key": "A",
-          "text": "8.000.000 đồng.",
-          "isCorrect": false,
-          "why": "Sai. 8 triệu là tính theo phương pháp khấu trừ (loại VAT ra)."
-        },
-        {
-          "key": "B",
           "text": "8.700.000 đồng.",
           "isCorrect": true,
           "why": "Đúng. Theo phương pháp trực tiếp, thuế GTGT không được khấu trừ nên cộng vào giá gốc: 7.000.000 + 700.000 (VAT) + 1.000.000 = 8.700.000đ."
         },
         {
-          "key": "C",
-          "text": "7.700.000 đồng.",
-          "isCorrect": false,
-          "why": "Sai. Quên cộng chi phí vận chuyển 1.000.000đ."
-        },
-        {
-          "key": "D",
+          "key": "B",
           "text": "7.000.000 đồng.",
           "isCorrect": false,
           "why": "Sai. Thiếu cả VAT không hoàn lại lẫn chi phí vận chuyển."
+        },
+        {
+          "key": "C",
+          "text": "8.000.000 đồng.",
+          "isCorrect": false,
+          "why": "Sai. 8 triệu là tính theo phương pháp khấu trừ (loại VAT ra)."
+        },
+        {
+          "key": "D",
+          "text": "7.700.000 đồng.",
+          "isCorrect": false,
+          "why": "Sai. Quên cộng chi phí vận chuyển 1.000.000đ."
         }
       ],
       "conclusion": "PP khấu trừ: không cộng VAT vào giá gốc. PP trực tiếp: cộng VAT vào giá gốc vì không được khấu trừ."
@@ -176,15 +176,15 @@ window.QUIZ_SET_7 = {
         },
         {
           "key": "B",
-          "text": "Thuế nhập khẩu không được hoàn lại.",
-          "isCorrect": false,
-          "why": "Sai. Thuế không hoàn lại ĐƯỢC cộng vào giá gốc."
+          "text": "Thuế GTGT đầu vào được khấu trừ.",
+          "isCorrect": true,
+          "why": "Đúng. Thuế GTGT được khấu trừ sẽ được nhận lại/cấn trừ với thuế đầu ra nên không tính vào giá gốc hàng hóa."
         },
         {
           "key": "C",
-          "text": "Thuế GTGT đầu vào được khấu trừ (TK 133).",
-          "isCorrect": true,
-          "why": "Đúng. Thuế GTGT được khấu trừ sẽ được nhận lại/cấn trừ với thuế đầu ra nên không tính vào giá gốc hàng hóa."
+          "text": "Thuế nhập khẩu không được hoàn lại.",
+          "isCorrect": false,
+          "why": "Sai. Thuế không hoàn lại ĐƯỢC cộng vào giá gốc."
         },
         {
           "key": "D",
@@ -202,15 +202,15 @@ window.QUIZ_SET_7 = {
       "options": [
         {
           "key": "A",
-          "text": "Giá chưa thuế = 200.000.000đ; Thuế GTGT = 20.000.000đ.",
-          "isCorrect": true,
-          "why": "Đúng. Giá chưa thuế = 220tr / (1 + 10%) = 200tr; Thuế GTGT = 220tr - 200tr = 20tr."
-        },
-        {
-          "key": "B",
           "text": "Giá chưa thuế = 198.000.000đ; Thuế GTGT = 22.000.000đ.",
           "isCorrect": false,
           "why": "Sai. Không được lấy 220 x 10% khi giá đã bao gồm thuế."
+        },
+        {
+          "key": "B",
+          "text": "Giá chưa thuế = 210.000.000đ; Thuế GTGT = 10.000.000đ.",
+          "isCorrect": false,
+          "why": "Sai. Trừ nhầm số 10 thay vì chia 1,1."
         },
         {
           "key": "C",
@@ -220,9 +220,9 @@ window.QUIZ_SET_7 = {
         },
         {
           "key": "D",
-          "text": "Giá chưa thuế = 210.000.000đ; Thuế GTGT = 10.000.000đ.",
-          "isCorrect": false,
-          "why": "Sai. Trừ nhầm số 10 thay vì chia 1,1."
+          "text": "Giá chưa thuế = 200.000.000đ; Thuế GTGT = 20.000.000đ.",
+          "isCorrect": true,
+          "why": "Đúng. Giá chưa thuế = 220tr / (1 + 10%) = 200tr; Thuế GTGT = 220tr - 200tr = 20tr."
         }
       ],
       "conclusion": "Công thức tách thuế: Giá chưa thuế = Giá có thuế / (1 + thuế suất)."
@@ -234,27 +234,27 @@ window.QUIZ_SET_7 = {
       "options": [
         {
           "key": "A",
-          "text": "100.000.000 đồng.",
-          "isCorrect": true,
-          "why": "Đúng. 108.000.000 / 1,08 = 100.000.000 đồng (tiền thuế GTGT là 8.000.000 đồng)."
-        },
-        {
-          "key": "B",
-          "text": "99.360.000 đồng.",
-          "isCorrect": false,
-          "why": "Sai. Tính sai bằng cách nhân 0,92 thay vì chia 1,08."
-        },
-        {
-          "key": "C",
           "text": "108.000.000 đồng.",
           "isCorrect": false,
           "why": "Sai. Đây là giá đã có thuế."
         },
         {
-          "key": "D",
+          "key": "B",
           "text": "98.000.000 đồng.",
           "isCorrect": false,
           "why": "Sai. Tính nhầm."
+        },
+        {
+          "key": "C",
+          "text": "100.000.000 đồng.",
+          "isCorrect": true,
+          "why": "Đúng. 108.000.000 / 1,08 = 100.000.000 đồng (tiền thuế GTGT là 8.000.000 đồng)."
+        },
+        {
+          "key": "D",
+          "text": "99.360.000 đồng.",
+          "isCorrect": false,
+          "why": "Sai. Tính sai bằng cách nhân 0,92 thay vì chia 1,08."
         }
       ],
       "conclusion": "Với thuế suất 8%: Giá chưa thuế = Giá đã có thuế / 1,08."
@@ -266,27 +266,27 @@ window.QUIZ_SET_7 = {
       "options": [
         {
           "key": "A",
+          "text": "35 triệu đồng.",
+          "isCorrect": false,
+          "why": "Sai. Đây là thuế đầu vào được khấu trừ."
+        },
+        {
+          "key": "B",
           "text": "17 triệu đồng.",
           "isCorrect": true,
           "why": "Đúng. Thuế GTGT phải nộp = Đầu ra (52tr) - Đầu vào được khấu trừ (35tr) = 17 triệu đồng."
         },
         {
-          "key": "B",
+          "key": "C",
           "text": "87 triệu đồng.",
           "isCorrect": false,
           "why": "Sai. Cộng nhầm thay vì bù trừ."
         },
         {
-          "key": "C",
+          "key": "D",
           "text": "52 triệu đồng.",
           "isCorrect": false,
           "why": "Sai. Chưa trừ phần đầu vào được khấu trừ 35tr."
-        },
-        {
-          "key": "D",
-          "text": "35 triệu đồng.",
-          "isCorrect": false,
-          "why": "Sai. Đây là thuế đầu vào được khấu trừ."
         }
       ],
       "conclusion": "Cuối kỳ kết chuyển khấu trừ: Nợ TK 3331 / Có TK 133 (theo số nhỏ hơn giữa 133 và 3331)."
@@ -298,21 +298,21 @@ window.QUIZ_SET_7 = {
       "options": [
         {
           "key": "A",
-          "text": "Cát, đá, xi măng trộn lẫn trong bãi lớn.",
+          "text": "Gạo bán lẻ trộn chung trong thùng.",
           "isCorrect": false,
-          "why": "Sai. Khó phân biệt riêng từng lô cát/đá khi xuất."
+          "why": "Sai. Không thể biết hạt gạo nào thuộc lô nhập nào."
         },
         {
           "key": "B",
-          "text": "Các mặt hàng có giá trị lớn, ít chủng loại và nhận diện riêng biệt từng đơn vị (ô tô, trang sức, máy móc chuyên dụng).",
+          "text": "Các mặt hàng có giá trị lớn, ít chủng loại và nhận diện riêng biệt từng đơn vị.",
           "isCorrect": true,
           "why": "Đúng. Mỗi sản phẩm có số sê-ri/mã riêng nên biết chính xác giá vốn khi nhập của đúng sản phẩm xuất bán."
         },
         {
           "key": "C",
-          "text": "Gạo bán lẻ trộn chung trong thùng.",
+          "text": "Cát, đá, xi măng trộn lẫn trong bãi lớn.",
           "isCorrect": false,
-          "why": "Sai. Không thể biết hạt gạo nào thuộc lô nhập nào."
+          "why": "Sai. Khó phân biệt riêng từng lô cát/đá khi xuất."
         },
         {
           "key": "D",
@@ -330,27 +330,27 @@ window.QUIZ_SET_7 = {
       "options": [
         {
           "key": "A",
-          "text": "112,8 triệu đồng.",
-          "isCorrect": true,
-          "why": "Đúng. Xuất 10 cái tồn đầu (10 x 8 = 80tr) + 4 cái lô ngày 10 (4 x 8,2 = 32,8tr) = 112,8 triệu đồng."
-        },
-        {
-          "key": "B",
-          "text": "114,8 triệu đồng.",
-          "isCorrect": false,
-          "why": "Sai. 14 x 8,2 = 114,8 là tính theo LIFO."
-        },
-        {
-          "key": "C",
           "text": "112,0 triệu đồng.",
           "isCorrect": false,
           "why": "Sai. Lô tồn đầu chỉ có 10 cái, không thể lấy cả 14 cái giá 8tr."
         },
         {
-          "key": "D",
+          "key": "B",
           "text": "113,87 triệu đồng.",
           "isCorrect": false,
           "why": "Sai. Đây là theo Bình quân gia quyền."
+        },
+        {
+          "key": "C",
+          "text": "114,8 triệu đồng.",
+          "isCorrect": false,
+          "why": "Sai. 14 x 8,2 = 114,8 là tính theo LIFO."
+        },
+        {
+          "key": "D",
+          "text": "112,8 triệu đồng.",
+          "isCorrect": true,
+          "why": "Đúng. Xuất 10 cái tồn đầu (10 x 8 = 80tr) + 4 cái lô ngày 10 (4 x 8,2 = 32,8tr) = 112,8 triệu đồng."
         }
       ],
       "conclusion": "FIFO: Rút cạn lô cũ (10 cái x 8tr) rồi mới rút sang lô kế tiếp (4 cái x 8,2tr)."
@@ -368,9 +368,9 @@ window.QUIZ_SET_7 = {
         },
         {
           "key": "B",
-          "text": "128,0 triệu đồng.",
+          "text": "164,0 triệu đồng.",
           "isCorrect": false,
-          "why": "Sai. 16 x 8 = 128tr là lấy đơn giá lô cũ đã xuất hết."
+          "why": "Sai. Chưa trừ phần đã xuất."
         },
         {
           "key": "C",
@@ -380,9 +380,9 @@ window.QUIZ_SET_7 = {
         },
         {
           "key": "D",
-          "text": "164,0 triệu đồng.",
+          "text": "128,0 triệu đồng.",
           "isCorrect": false,
-          "why": "Sai. Chưa trừ phần đã xuất."
+          "why": "Sai. 16 x 8 = 128tr là lấy đơn giá lô cũ đã xuất hết."
         }
       ],
       "conclusion": "Kiểm tra chéo: Tồn đầu (80) + Nhập (164) = Xuất (112,8) + Tồn cuối (131,2) = 244tr."
@@ -394,27 +394,27 @@ window.QUIZ_SET_7 = {
       "options": [
         {
           "key": "A",
-          "text": "54.286 đ/kg.",
-          "isCorrect": true,
-          "why": "Đúng. (200 x 50.000 + 500 x 56.000) / (200 + 500) = 38.000.000 / 700 ≈ 54.285,71 đ/kg."
-        },
-        {
-          "key": "B",
           "text": "53.000 đ/kg.",
           "isCorrect": false,
           "why": "Sai. Trung bình cộng giản đơn (50 + 56)/2, không có trọng số."
         },
         {
-          "key": "C",
-          "text": "56.000 đ/kg.",
-          "isCorrect": false,
-          "why": "Sai. Đơn giá riêng của lô ngày 01/05."
-        },
-        {
-          "key": "D",
+          "key": "B",
           "text": "50.000 đ/kg.",
           "isCorrect": false,
           "why": "Sai. Đơn giá riêng của tồn đầu."
+        },
+        {
+          "key": "C",
+          "text": "54.286 đ/kg.",
+          "isCorrect": true,
+          "why": "Đúng. (200 x 50.000 + 500 x 56.000) / (200 + 500) = 38.000.000 / 700 ≈ 54.285,71 đ/kg."
+        },
+        {
+          "key": "D",
+          "text": "56.000 đ/kg.",
+          "isCorrect": false,
+          "why": "Sai. Đơn giá riêng của lô ngày 01/05."
         }
       ],
       "conclusion": "BQGQ liên hoàn tính lại đơn giá bình quân ngay trước mỗi lần xuất kho."
@@ -432,15 +432,15 @@ window.QUIZ_SET_7 = {
         },
         {
           "key": "B",
-          "text": "Giá vốn hàng bán CAO hơn và Lợi nhuận gộp THẤP hơn.",
-          "isCorrect": false,
-          "why": "Sai. Ngược bản chất khi giá tăng."
-        },
-        {
-          "key": "C",
           "text": "Giá vốn và Lợi nhuận giống hệt nhau.",
           "isCorrect": false,
           "why": "Sai. Chỉ giống khi giá mua vào không đổi qua các lần nhập."
+        },
+        {
+          "key": "C",
+          "text": "Giá vốn hàng bán CAO hơn và Lợi nhuận gộp THẤP hơn.",
+          "isCorrect": false,
+          "why": "Sai. Ngược bản chất khi giá tăng."
         },
         {
           "key": "D",
@@ -458,27 +458,27 @@ window.QUIZ_SET_7 = {
       "options": [
         {
           "key": "A",
-          "text": "Tồn đầu kỳ + Nhập trong kỳ - Tồn cuối kỳ (qua kiểm kê).",
-          "isCorrect": true,
-          "why": "Đúng. Không theo dõi xuất hàng ngày; cuối kỳ kiểm kê tồn thực tế rồi suy ngược ra giá xuất."
-        },
-        {
-          "key": "B",
           "text": "Tồn đầu kỳ + Tồn cuối kỳ - Nhập trong kỳ.",
           "isCorrect": false,
           "why": "Sai. Đảo ngược dấu nhập và tồn cuối."
         },
         {
-          "key": "C",
+          "key": "B",
           "text": "Chỉ bằng tổng giá trị nhập trong kỳ.",
           "isCorrect": false,
           "why": "Sai. Bỏ qua chênh lệch tồn đầu và tồn cuối."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "Tồn cuối kỳ - Tồn đầu kỳ.",
           "isCorrect": false,
           "why": "Sai. Thiếu lượng nhập trong kỳ."
+        },
+        {
+          "key": "D",
+          "text": "Tồn đầu kỳ + Nhập trong kỳ - Tồn cuối kỳ.",
+          "isCorrect": true,
+          "why": "Đúng. Không theo dõi xuất hàng ngày; cuối kỳ kiểm kê tồn thực tế rồi suy ngược ra giá xuất."
         }
       ],
       "conclusion": "Công thức vàng: Xuất = Tồn đầu + Nhập - Tồn cuối."
@@ -496,21 +496,21 @@ window.QUIZ_SET_7 = {
         },
         {
           "key": "B",
-          "text": "920 triệu đồng.",
-          "isCorrect": false,
-          "why": "Sai. Tính sai dấu."
-        },
-        {
-          "key": "C",
           "text": "1.000 triệu đồng.",
           "isCorrect": false,
           "why": "Sai. Chưa trừ tồn cuối kỳ 220 triệu."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "630 triệu đồng.",
           "isCorrect": false,
           "why": "Sai. Quên cộng tồn đầu kỳ 150 triệu."
+        },
+        {
+          "key": "D",
+          "text": "920 triệu đồng.",
+          "isCorrect": false,
+          "why": "Sai. Tính sai dấu."
         }
       ],
       "conclusion": "150 (đầu) + 850 (nhập) - 220 (cuối) = 780 triệu (xuất)."
@@ -522,27 +522,27 @@ window.QUIZ_SET_7 = {
       "options": [
         {
           "key": "A",
-          "text": "FIFO (Nhập trước - Xuất trước).",
-          "isCorrect": false,
-          "why": "Sai. FIFO vẫn được phép áp dụng rộng rãi."
-        },
-        {
-          "key": "B",
           "text": "Bình quân gia quyền.",
           "isCorrect": false,
           "why": "Sai. Bình quân gia quyền vẫn được áp dụng phổ biến."
         },
         {
-          "key": "C",
-          "text": "Thực tế đích danh.",
+          "key": "B",
+          "text": "FIFO (Nhập trước - Xuất trước).",
           "isCorrect": false,
-          "why": "Sai. Vẫn được phép áp dụng."
+          "why": "Sai. FIFO vẫn được phép áp dụng rộng rãi."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "LIFO (Nhập sau - Xuất trước).",
           "isCorrect": true,
           "why": "Đúng. Thông tư 200/2014/TT-BTC và IAS 2 đã bãi bỏ phương pháp LIFO (nhưng giáo trình cũ vẫn giới thiệu để hiểu lý thuyết)."
+        },
+        {
+          "key": "D",
+          "text": "Thực tế đích danh.",
+          "isCorrect": false,
+          "why": "Sai. Vẫn được phép áp dụng."
         }
       ],
       "conclusion": "Chế độ hiện hành cho phép 3 phương pháp: Thực tế đích danh, FIFO, Bình quân gia quyền (đã bỏ LIFO)."
@@ -554,9 +554,9 @@ window.QUIZ_SET_7 = {
       "options": [
         {
           "key": "A",
-          "text": "820 triệu đồng.",
-          "isCorrect": true,
-          "why": "Đúng. Nguyên giá = 800 (chưa VAT) + 16 (lệ phí trước bạ không hoàn lại) + 4 (lắp đặt sẵn sàng dùng) = 820 triệu đồng."
+          "text": "800 triệu đồng.",
+          "isCorrect": false,
+          "why": "Sai. Bỏ sót lệ phí trước bạ và chi phí lắp đặt."
         },
         {
           "key": "B",
@@ -566,9 +566,9 @@ window.QUIZ_SET_7 = {
         },
         {
           "key": "C",
-          "text": "800 triệu đồng.",
-          "isCorrect": false,
-          "why": "Sai. Bỏ sót lệ phí trước bạ và chi phí lắp đặt."
+          "text": "820 triệu đồng.",
+          "isCorrect": true,
+          "why": "Đúng. Nguyên giá = 800 (chưa VAT) + 16 (lệ phí trước bạ không hoàn lại) + 4 (lắp đặt sẵn sàng dùng) = 820 triệu đồng."
         },
         {
           "key": "D",
@@ -586,27 +586,27 @@ window.QUIZ_SET_7 = {
       "options": [
         {
           "key": "A",
-          "text": "120 triệu đồng.",
-          "isCorrect": true,
-          "why": "Đúng. 119 - 5 + 3 + 3 = 120 triệu đồng."
-        },
-        {
-          "key": "B",
-          "text": "130 triệu đồng.",
-          "isCorrect": false,
-          "why": "Sai. Cộng nhầm chiết khấu 5 triệu thay vì trừ ra."
-        },
-        {
-          "key": "C",
           "text": "114 triệu đồng.",
           "isCorrect": false,
           "why": "Sai. Chưa cộng vận chuyển và lắp đặt."
         },
         {
-          "key": "D",
+          "key": "B",
           "text": "125 triệu đồng.",
           "isCorrect": false,
           "why": "Sai. Quên trừ chiết khấu 5 triệu."
+        },
+        {
+          "key": "C",
+          "text": "130 triệu đồng.",
+          "isCorrect": false,
+          "why": "Sai. Cộng nhầm chiết khấu 5 triệu thay vì trừ ra."
+        },
+        {
+          "key": "D",
+          "text": "120 triệu đồng.",
+          "isCorrect": true,
+          "why": "Đúng. 119 - 5 + 3 + 3 = 120 triệu đồng."
         }
       ],
       "conclusion": "Nguyên giá = Giá mua - Chiết khấu/giảm giá + Chi phí vận chuyển, lắp đặt, chạy thử."
@@ -618,27 +618,27 @@ window.QUIZ_SET_7 = {
       "options": [
         {
           "key": "A",
-          "text": "1,5 lần (đủ khả năng thanh toán nợ ngắn hạn).",
-          "isCorrect": true,
-          "why": "Đúng. 1.500 / 1.000 = 1,5 lần (&ge; 1). Cứ 1 đồng nợ ngắn hạn được đảm bảo bởi 1,5 đồng tài sản ngắn hạn."
-        },
-        {
-          "key": "B",
-          "text": "0,67 lần.",
-          "isCorrect": false,
-          "why": "Sai. Đảo ngược tử số và mẫu số (1.000 / 1.500)."
-        },
-        {
-          "key": "C",
           "text": "2,5 lần.",
           "isCorrect": false,
           "why": "Sai. Cộng nhầm tử và mẫu."
         },
         {
-          "key": "D",
+          "key": "B",
           "text": "0,5 lần.",
           "isCorrect": false,
           "why": "Sai. Lấy hiệu chia mẫu số."
+        },
+        {
+          "key": "C",
+          "text": "1,5 lần.",
+          "isCorrect": true,
+          "why": "Đúng. 1.500 / 1.000 = 1,5 lần (&ge; 1). Cứ 1 đồng nợ ngắn hạn được đảm bảo bởi 1,5 đồng tài sản ngắn hạn."
+        },
+        {
+          "key": "D",
+          "text": "0,67 lần.",
+          "isCorrect": false,
+          "why": "Sai. Đảo ngược tử số và mẫu số (1.000 / 1.500)."
         }
       ],
       "conclusion": "Hệ số thanh toán nợ ngắn hạn = TSNH / Nợ ngắn hạn. Mức >= 1 thường được đánh giá là an toàn."
@@ -650,27 +650,27 @@ window.QUIZ_SET_7 = {
       "options": [
         {
           "key": "A",
+          "text": "Không cần quan tâm đến nợ ngắn hạn.",
+          "isCorrect": false,
+          "why": "Sai. Đây là tín hiệu rủi ro cần quản trị chặt."
+        },
+        {
+          "key": "B",
           "text": "Doanh nghiệp có nguy cơ gặp khó khăn khi thanh toán các khoản nợ đến hạn trong vòng 12 tháng tới.",
           "isCorrect": true,
           "why": "Đúng. Tài sản ngắn hạn chỉ đủ trả 60% tổng nợ ngắn hạn, tiềm ẩn rủi ro mất cân đối thanh khoản ngắn hạn."
         },
         {
-          "key": "B",
+          "key": "C",
           "text": "Doanh nghiệp đang dư thừa quá nhiều tiền mặt.",
           "isCorrect": false,
           "why": "Sai. Hệ số thấp cho thấy thiếu tài sản ngắn hạn so với nợ ngắn hạn."
         },
         {
-          "key": "C",
+          "key": "D",
           "text": "Doanh nghiệp chắc chắn có lợi nhuận rất cao.",
           "isCorrect": false,
           "why": "Sai. Hệ số thanh toán không khẳng định lợi nhuận."
-        },
-        {
-          "key": "D",
-          "text": "Không cần quan tâm đến nợ ngắn hạn.",
-          "isCorrect": false,
-          "why": "Sai. Đây là tín hiệu rủi ro cần quản trị chặt."
         }
       ],
       "conclusion": "Hệ số thanh toán ngắn hạn < 1 cảnh báo áp lực thanh toán nợ ngắn hạn."
@@ -714,27 +714,27 @@ window.QUIZ_SET_7 = {
       "options": [
         {
           "key": "A",
-          "text": "12%.",
-          "isCorrect": true,
-          "why": "Đúng. Tài sản bình quân = (1.400 + 1.600) / 2 = 1.500tr. ROA = (180 / 1.500) x 100% = 12%."
-        },
-        {
-          "key": "B",
           "text": "11,25%.",
           "isCorrect": false,
           "why": "Sai. Chia cho tài sản cuối năm (1.600) thay vì tài sản bình quân."
         },
         {
-          "key": "C",
+          "key": "B",
           "text": "12,86%.",
           "isCorrect": false,
           "why": "Sai. Chia cho tài sản đầu năm (1.400) thay vì tài sản bình quân."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "6%.",
           "isCorrect": false,
           "why": "Sai. Chia cho tổng đầu + cuối (3.000) mà quên chia 2."
+        },
+        {
+          "key": "D",
+          "text": "12%.",
+          "isCorrect": true,
+          "why": "Đúng. Tài sản bình quân = (1.400 + 1.600) / 2 = 1.500tr. ROA = (180 / 1.500) x 100% = 12%."
         }
       ],
       "conclusion": "Mẫu số ROA là Tài sản bình quân = (TS đầu kỳ + TS cuối kỳ) / 2."
@@ -752,21 +752,21 @@ window.QUIZ_SET_7 = {
         },
         {
           "key": "B",
-          "text": "5%.",
-          "isCorrect": false,
-          "why": "Sai. Chia ngược (1.200 / 240 = 5 lần)."
-        },
-        {
-          "key": "C",
           "text": "12%.",
           "isCorrect": false,
           "why": "Sai. Tính sai số học."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "24%.",
           "isCorrect": false,
           "why": "Sai. Nhầm mẫu số 1.000 thay vì 1.200."
+        },
+        {
+          "key": "D",
+          "text": "5%.",
+          "isCorrect": false,
+          "why": "Sai. Chia ngược (1.200 / 240 = 5 lần)."
         }
       ],
       "conclusion": "ROE = (LNST / VCSH bình quân) x 100%."
@@ -778,27 +778,27 @@ window.QUIZ_SET_7 = {
       "options": [
         {
           "key": "A",
-          "text": "8%.",
-          "isCorrect": true,
-          "why": "Đúng. ROS = (160 / 2.000) x 100% = 8%. Cứ 100 đồng doanh thu thuần mang về 8 đồng lợi nhuận sau thuế."
-        },
-        {
-          "key": "B",
           "text": "12,5%.",
           "isCorrect": false,
           "why": "Sai. Đảo ngược tử và mẫu (2.000 / 160)."
         },
         {
-          "key": "C",
-          "text": "16%.",
-          "isCorrect": false,
-          "why": "Sai. Chia cho 1.000 thay vì 2.000."
-        },
-        {
-          "key": "D",
+          "key": "B",
           "text": "4%.",
           "isCorrect": false,
           "why": "Sai. Tính sai số học."
+        },
+        {
+          "key": "C",
+          "text": "8%.",
+          "isCorrect": true,
+          "why": "Đúng. ROS = (160 / 2.000) x 100% = 8%. Cứ 100 đồng doanh thu thuần mang về 8 đồng lợi nhuận sau thuế."
+        },
+        {
+          "key": "D",
+          "text": "16%.",
+          "isCorrect": false,
+          "why": "Sai. Chia cho 1.000 thay vì 2.000."
         }
       ],
       "conclusion": "ROS = (LNST / Doanh thu thuần) x 100%."
@@ -816,15 +816,15 @@ window.QUIZ_SET_7 = {
         },
         {
           "key": "B",
-          "text": "0,33 vòng.",
-          "isCorrect": false,
-          "why": "Sai. Đảo ngược tử số và mẫu số."
-        },
-        {
-          "key": "C",
           "text": "300%.",
           "isCorrect": false,
           "why": "Sai. Vòng quay tài sản thường biểu thị bằng số vòng (hoặc lần), không viết nhầm ý nghĩa thành biên lợi nhuận."
+        },
+        {
+          "key": "C",
+          "text": "0,33 vòng.",
+          "isCorrect": false,
+          "why": "Sai. Đảo ngược tử số và mẫu số."
         },
         {
           "key": "D",
@@ -842,15 +842,15 @@ window.QUIZ_SET_7 = {
       "options": [
         {
           "key": "A",
-          "text": "Công ty A sử dụng vốn chủ sở hữu hiệu quả hơn Công ty B.",
-          "isCorrect": true,
-          "why": "Đúng. Các chỉ số sinh lời (ROA, ROE, ROS, Vòng quay TS) càng cao càng tốt khi so sánh cùng ngành và cùng mức rủi ro."
-        },
-        {
-          "key": "B",
           "text": "Công ty B hiệu quả hơn Công ty A.",
           "isCorrect": false,
           "why": "Sai. 12% thấp hơn 18%."
+        },
+        {
+          "key": "B",
+          "text": "Không thể so sánh ROE giữa hai công ty cùng ngành.",
+          "isCorrect": false,
+          "why": "Sai. So sánh cùng ngành là mục đích chính của phân tích chỉ số tài chính."
         },
         {
           "key": "C",
@@ -860,9 +860,9 @@ window.QUIZ_SET_7 = {
         },
         {
           "key": "D",
-          "text": "Không thể so sánh ROE giữa hai công ty cùng ngành.",
-          "isCorrect": false,
-          "why": "Sai. So sánh cùng ngành là mục đích chính của phân tích chỉ số tài chính."
+          "text": "Công ty A sử dụng vốn chủ sở hữu hiệu quả hơn Công ty B.",
+          "isCorrect": true,
+          "why": "Đúng. Các chỉ số sinh lời (ROA, ROE, ROS, Vòng quay TS) càng cao càng tốt khi so sánh cùng ngành và cùng mức rủi ro."
         }
       ],
       "conclusion": "ROA, ROE, ROS càng cao càng tốt; cần đối chiếu với năm trước, kế hoạch và trung bình ngành."
@@ -874,27 +874,27 @@ window.QUIZ_SET_7 = {
       "options": [
         {
           "key": "A",
-          "text": "Tên và số hiệu chứng từ; ngày tháng năm lập.",
-          "isCorrect": false,
-          "why": "Sai. Đây là nội dung bắt buộc."
-        },
-        {
-          "key": "B",
-          "text": "Tên, địa chỉ đơn vị/cá nhân lập và nhận; nội dung nghiệp vụ.",
-          "isCorrect": false,
-          "why": "Sai. Đây là nội dung bắt buộc."
-        },
-        {
-          "key": "C",
           "text": "Chữ ký, họ tên của người lập, người duyệt và người có liên quan.",
           "isCorrect": false,
           "why": "Sai. Thiếu chữ ký thì chứng từ không có giá trị pháp lý."
         },
         {
-          "key": "D",
+          "key": "B",
           "text": "Số lượng nhân viên của toàn bộ tập đoàn đối tác.",
           "isCorrect": true,
           "why": "Đúng. Số nhân viên của đối tác không liên quan và không phải yếu tố bắt buộc trên chứng từ."
+        },
+        {
+          "key": "C",
+          "text": "Tên và số hiệu chứng từ; ngày tháng năm lập.",
+          "isCorrect": false,
+          "why": "Sai. Đây là nội dung bắt buộc."
+        },
+        {
+          "key": "D",
+          "text": "Tên, địa chỉ đơn vị/cá nhân lập và nhận; nội dung nghiệp vụ.",
+          "isCorrect": false,
+          "why": "Sai. Đây là nội dung bắt buộc."
         }
       ],
       "conclusion": "Yêu cầu chứng từ: Đầy đủ, rõ ràng, trung thực, không tẩy xóa, không viết tắt, số khớp chữ."
@@ -906,27 +906,27 @@ window.QUIZ_SET_7 = {
       "options": [
         {
           "key": "A",
+          "text": "Bảng báo giá tham khảo từ nhà cung cấp.",
+          "isCorrect": false,
+          "why": "Sai. Không thuộc diện lưu trữ vĩnh viễn."
+        },
+        {
+          "key": "B",
           "text": "Phiếu nhập kho, phiếu xuất kho không trực tiếp ghi sổ.",
           "isCorrect": false,
           "why": "Sai. Lưu trữ tối thiểu 5 năm."
         },
         {
-          "key": "B",
+          "key": "C",
           "text": "Hóa đơn bán hàng và sổ cái hàng năm.",
           "isCorrect": false,
           "why": "Sai. Lưu trữ tối thiểu 10 năm."
         },
         {
-          "key": "C",
+          "key": "D",
           "text": "Tài liệu kế toán có tính sử liệu, có ý nghĩa đặc biệt quan trọng về kinh tế, an ninh, quốc phòng.",
           "isCorrect": true,
           "why": "Đúng. Đây là nhóm duy nhất thuộc diện lưu trữ vĩnh viễn."
-        },
-        {
-          "key": "D",
-          "text": "Bảng báo giá tham khảo từ nhà cung cấp.",
-          "isCorrect": false,
-          "why": "Sai. Không thuộc diện lưu trữ vĩnh viễn."
         }
       ],
       "conclusion": "3 mức lưu trữ: 5 năm &bull; 10 năm &bull; Vĩnh viễn."
@@ -938,9 +938,9 @@ window.QUIZ_SET_7 = {
       "options": [
         {
           "key": "A",
-          "text": "Một nghiệp vụ chỉ lập chứng từ 1 lần; đủ số liên cùng nội dung; liên gửi ra ngoài phải có dấu đơn vị.",
-          "isCorrect": true,
-          "why": "Đúng. Đây là quy định chặt chẽ nhằm ngăn ngừa ghi trùng và đảm bảo giá trị pháp lý."
+          "text": "Được phép ký khống lên giấy trắng trước khi điền số tiền.",
+          "isCorrect": false,
+          "why": "Sai. Luật nghiêm cấm ký khống chứng từ."
         },
         {
           "key": "B",
@@ -950,9 +950,9 @@ window.QUIZ_SET_7 = {
         },
         {
           "key": "C",
-          "text": "Được phép ký khống lên giấy trắng trước khi điền số tiền.",
-          "isCorrect": false,
-          "why": "Sai. Luật nghiêm cấm ký khống chứng từ."
+          "text": "Một nghiệp vụ chỉ lập chứng từ 1 lần; đủ số liên cùng nội dung; liên gửi ra ngoài phải có dấu đơn vị.",
+          "isCorrect": true,
+          "why": "Đúng. Đây là quy định chặt chẽ nhằm ngăn ngừa ghi trùng và đảm bảo giá trị pháp lý."
         },
         {
           "key": "D",
@@ -970,27 +970,27 @@ window.QUIZ_SET_7 = {
       "options": [
         {
           "key": "A",
-          "text": "Lập/tiếp nhận &rarr; Kiểm tra &amp; ký duyệt &rarr; Phân loại, ghi sổ &rarr; Lưu trữ, bảo quản.",
-          "isCorrect": true,
-          "why": "Đúng. Rút gọn là: Lập &rarr; Ký &rarr; Ghi sổ &rarr; Lưu trữ."
-        },
-        {
-          "key": "B",
-          "text": "Lưu trữ &rarr; Ghi sổ &rarr; Lập chứng từ &rarr; Ký duyệt.",
-          "isCorrect": false,
-          "why": "Sai. Ngược hoàn toàn."
-        },
-        {
-          "key": "C",
-          "text": "Ghi sổ &rarr; Kiểm tra &rarr; Ký duyệt &rarr; Lập.",
+          "text": "Ghi sổ → Kiểm tra → Ký duyệt → Lập.",
           "isCorrect": false,
           "why": "Sai. Không được ghi sổ trước khi kiểm tra chứng từ."
         },
         {
-          "key": "D",
-          "text": "Ký duyệt &rarr; Lưu trữ &rarr; Ghi sổ.",
+          "key": "B",
+          "text": "Ký duyệt → Lưu trữ → Ghi sổ.",
           "isCorrect": false,
           "why": "Sai. Bỏ sót bước lập và ghi sổ sai thứ tự."
+        },
+        {
+          "key": "C",
+          "text": "Lưu trữ → Ghi sổ → Lập chứng từ → Ký duyệt.",
+          "isCorrect": false,
+          "why": "Sai. Ngược hoàn toàn."
+        },
+        {
+          "key": "D",
+          "text": "Lập/tiếp nhận → Kiểm tra & ký duyệt → Phân loại, ghi sổ → Lưu trữ, bảo quản.",
+          "isCorrect": true,
+          "why": "Đúng. Rút gọn là: Lập &rarr; Ký &rarr; Ghi sổ &rarr; Lưu trữ."
         }
       ],
       "conclusion": "Kế toán trưởng chịu trách nhiệm tổ chức sơ đồ luân chuyển chứng từ hợp lý."
@@ -1002,15 +1002,15 @@ window.QUIZ_SET_7 = {
       "options": [
         {
           "key": "A",
-          "text": "Kiểm kê bất thường (đột xuất).",
+          "text": "Kiểm kê bất thường.",
           "isCorrect": true,
           "why": "Đúng. Kiểm kê bất thường không định trước thời gian, áp dụng khi bàn giao, thanh tra, thiên tai hoặc có sự cố thất thoát."
         },
         {
           "key": "B",
-          "text": "Kiểm kê định kỳ hàng năm.",
+          "text": "Kiểm toán Nhà nước.",
           "isCorrect": false,
-          "why": "Sai. Kiểm kê định kỳ có lịch cố định trước."
+          "why": "Sai. Không phải kiểm toán Nhà nước."
         },
         {
           "key": "C",
@@ -1020,9 +1020,9 @@ window.QUIZ_SET_7 = {
         },
         {
           "key": "D",
-          "text": "Kiểm toán Nhà nước.",
+          "text": "Kiểm kê định kỳ hàng năm.",
           "isCorrect": false,
-          "why": "Sai. Không phải kiểm toán Nhà nước."
+          "why": "Sai. Kiểm kê định kỳ có lịch cố định trước."
         }
       ],
       "conclusion": "Theo thời gian: Kiểm kê định kỳ vs Kiểm kê bất thường. Theo phạm vi: Từng phần vs Toàn phần."
@@ -1034,27 +1034,27 @@ window.QUIZ_SET_7 = {
       "options": [
         {
           "key": "A",
-          "text": "Cuối kỳ kế toán năm trước khi lập báo cáo tài chính.",
-          "isCorrect": true,
-          "why": "Đúng. Kiểm kê cuối năm giúp bảo đảm số liệu tài sản trên BCTC năm phản ánh đúng thực tế."
-        },
-        {
-          "key": "B",
           "text": "Mỗi sáng thứ Hai hàng tuần.",
           "isCorrect": false,
           "why": "Sai. Tùy chính sách nội bộ, luật không bắt buộc kiểm kê toàn phần mỗi tuần."
         },
         {
-          "key": "C",
-          "text": "Chỉ khi ngân hàng yêu cầu vay vốn.",
-          "isCorrect": false,
-          "why": "Sai. Luật bắt buộc cuối năm và các trường hợp chia tách, sáp nhập, hỏa hoạn..."
-        },
-        {
-          "key": "D",
+          "key": "B",
           "text": "Chỉ khi doanh nghiệp có lãi trên 10 tỷ.",
           "isCorrect": false,
           "why": "Sai. Lãi hay lỗ vẫn phải kiểm kê cuối năm."
+        },
+        {
+          "key": "C",
+          "text": "Cuối kỳ kế toán năm trước khi lập báo cáo tài chính.",
+          "isCorrect": true,
+          "why": "Đúng. Kiểm kê cuối năm giúp bảo đảm số liệu tài sản trên BCTC năm phản ánh đúng thực tế."
+        },
+        {
+          "key": "D",
+          "text": "Chỉ khi ngân hàng yêu cầu vay vốn.",
+          "isCorrect": false,
+          "why": "Sai. Luật bắt buộc cuối năm và các trường hợp chia tách, sáp nhập, hỏa hoạn..."
         }
       ],
       "conclusion": "Các trường hợp bắt buộc kiểm kê: cuối năm, chia/tách/hợp nhất/giải thể, hỏa hoạn/lũ lụt, đánh giá lại tài sản."
@@ -1072,15 +1072,15 @@ window.QUIZ_SET_7 = {
         },
         {
           "key": "B",
-          "text": "Phương pháp ghi bổ sung.",
-          "isCorrect": false,
-          "why": "Sai. Không thiếu tiền nên không ghi bổ sung."
-        },
-        {
-          "key": "C",
           "text": "Phương pháp ghi số âm.",
           "isCorrect": false,
           "why": "Sai. Sai chữ không cần hủy bút toán bằng mực đỏ."
+        },
+        {
+          "key": "C",
+          "text": "Phương pháp ghi bổ sung.",
+          "isCorrect": false,
+          "why": "Sai. Không thiếu tiền nên không ghi bổ sung."
         },
         {
           "key": "D",
@@ -1098,27 +1098,27 @@ window.QUIZ_SET_7 = {
       "options": [
         {
           "key": "A",
-          "text": "Phương pháp ghi cải chính (gạch 1 đường ngang số 3.000.000, viết 2.000.000 lên trên và KTT ký bên cạnh).",
-          "isCorrect": true,
-          "why": "Đúng. Theo ví dụ 1 Chương 7 giáo trình Nguyễn Khắc Hùng: đúng đối ứng TK và chưa ảnh hưởng số tổng cộng nên được sửa bằng cải chính."
-        },
-        {
-          "key": "B",
           "text": "Xé bỏ trang sổ.",
           "isCorrect": false,
           "why": "Sai. Nghiêm cấm xé bỏ trang sổ."
         },
         {
-          "key": "C",
+          "key": "B",
           "text": "Dùng băng xóa che số 3.000.000.",
           "isCorrect": false,
           "why": "Sai. Nghiêm cấm tẩy xóa."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "Bỏ qua vì chỉ lệch 1 triệu.",
           "isCorrect": false,
           "why": "Sai. Phải sửa chính xác."
+        },
+        {
+          "key": "D",
+          "text": "Phương pháp ghi cải chính.",
+          "isCorrect": true,
+          "why": "Đúng. Theo ví dụ 1 Chương 7 giáo trình Nguyễn Khắc Hùng: đúng đối ứng TK và chưa ảnh hưởng số tổng cộng nên được sửa bằng cải chính."
         }
       ],
       "conclusion": "Chưa cộng tổng trang + đúng TK &rarr; được phép dùng cải chính. Đã cộng tổng trang &rarr; dùng bổ sung hoặc số âm."
@@ -1136,21 +1136,21 @@ window.QUIZ_SET_7 = {
         },
         {
           "key": "B",
-          "text": "Ghi số âm: Nợ TK 334 (4.000.000) / Có TK 111 (4.000.000).",
-          "isCorrect": false,
-          "why": "Sai. Ghi âm sẽ làm số tiền giảm xuống còn 17 triệu, sai nặng hơn."
-        },
-        {
-          "key": "C",
           "text": "Ghi bổ sung: Nợ TK 334: 25.000.000 / Có TK 111: 25.000.000.",
           "isCorrect": false,
           "why": "Sai. Nếu ghi thêm 25tr thì tổng thành 46tr."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "Ghi bổ sung: Nợ TK 111: 4.000.000 / Có TK 334: 4.000.000.",
           "isCorrect": false,
           "why": "Sai. Đảo ngược Nợ/Có."
+        },
+        {
+          "key": "D",
+          "text": "Ghi số âm: Nợ TK 334 (4.000.000) / Có TK 111 (4.000.000).",
+          "isCorrect": false,
+          "why": "Sai. Ghi âm sẽ làm số tiền giảm xuống còn 17 triệu, sai nặng hơn."
         }
       ],
       "conclusion": "Đúng TK + thiếu tiền (25 - 21 = 4) &rarr; Ghi bổ sung 4 triệu."
@@ -1162,27 +1162,27 @@ window.QUIZ_SET_7 = {
       "options": [
         {
           "key": "A",
-          "text": "Ghi âm chênh lệch thừa 10 triệu: Nợ TK 153 (10tr) / Có TK 331 (10tr) [hoặc hủy 23tr rồi ghi lại 13tr].",
-          "isCorrect": true,
-          "why": "Đúng. Ghi thừa 23 - 13 = 10 triệu sau khi cộng sổ nên dùng phương pháp ghi số âm (mực đỏ / ngoặc đơn)."
-        },
-        {
-          "key": "B",
           "text": "Ghi bổ sung 10 triệu: Nợ TK 153: 10tr / Có TK 331: 10tr.",
           "isCorrect": false,
           "why": "Sai. Ghi bổ sung sẽ đẩy lên 33 triệu."
         },
         {
-          "key": "C",
-          "text": "Ghi bổ sung 13 triệu.",
-          "isCorrect": false,
-          "why": "Sai. Đẩy tổng lên 36 triệu."
+          "key": "B",
+          "text": "Ghi âm chênh lệch thừa 10 triệu: Nợ TK 153 / Có TK 331.",
+          "isCorrect": true,
+          "why": "Đúng. Ghi thừa 23 - 13 = 10 triệu sau khi cộng sổ nên dùng phương pháp ghi số âm (mực đỏ / ngoặc đơn)."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "Để nguyên chờ cuối năm xử lý.",
           "isCorrect": false,
           "why": "Sai. Phát hiện sai sót phải lập chứng từ đính chính sửa ngay."
+        },
+        {
+          "key": "D",
+          "text": "Ghi bổ sung 13 triệu.",
+          "isCorrect": false,
+          "why": "Sai. Đẩy tổng lên 36 triệu."
         }
       ],
       "conclusion": "Ghi thừa tiền sau cộng sổ &rarr; Ghi số âm."
@@ -1194,9 +1194,9 @@ window.QUIZ_SET_7 = {
       "options": [
         {
           "key": "A",
-          "text": "B1: Nợ 112 (56tr) / Có 111 (56tr). B2: Nợ 111: 56tr / Có 112: 56tr.",
-          "isCorrect": true,
-          "why": "Đúng. B1 hủy bỏ bút toán ghi ngược; B2 ghi lại bút toán đúng."
+          "text": "Ghi bổ sung: Nợ 112: 56tr / Có 111: 56tr.",
+          "isCorrect": false,
+          "why": "Sai. Càng làm sai nhân đôi."
         },
         {
           "key": "B",
@@ -1206,9 +1206,9 @@ window.QUIZ_SET_7 = {
         },
         {
           "key": "C",
-          "text": "Ghi bổ sung: Nợ 112: 56tr / Có 111: 56tr.",
-          "isCorrect": false,
-          "why": "Sai. Càng làm sai nhân đôi."
+          "text": "B1: Ghi âm hủy Nợ 112 / Có 111 (56tr). B2: Ghi đúng Nợ 111 / Có 112 (56tr).",
+          "isCorrect": true,
+          "why": "Đúng. B1 hủy bỏ bút toán ghi ngược; B2 ghi lại bút toán đúng."
         },
         {
           "key": "D",
@@ -1226,27 +1226,27 @@ window.QUIZ_SET_7 = {
       "options": [
         {
           "key": "A",
-          "text": "Phương pháp ghi số âm hoặc Phương pháp ghi bổ sung.",
-          "isCorrect": true,
-          "why": "Đúng. Theo Chương 7 giáo trình và slide HUIT, kế toán máy chỉ sửa bằng ghi số âm hoặc ghi bổ sung (không gạch cải chính bằng tay)."
-        },
-        {
-          "key": "B",
-          "text": "Phương pháp cải chính bằng bút bi.",
-          "isCorrect": false,
-          "why": "Sai. Không gạch bút bi trên phần mềm."
-        },
-        {
-          "key": "C",
           "text": "Xóa trắng cơ sở dữ liệu làm lại.",
           "isCorrect": false,
           "why": "Sai. Vi phạm tính minh bạch, lưu vết kiểm toán."
         },
         {
-          "key": "D",
+          "key": "B",
           "text": "Chỉ dùng ghi cải chính.",
           "isCorrect": false,
           "why": "Sai. Sai quy định kế toán máy."
+        },
+        {
+          "key": "C",
+          "text": "Phương pháp cải chính bằng bút bi.",
+          "isCorrect": false,
+          "why": "Sai. Không gạch bút bi trên phần mềm."
+        },
+        {
+          "key": "D",
+          "text": "Phương pháp ghi số âm hoặc Phương pháp ghi bổ sung.",
+          "isCorrect": true,
+          "why": "Đúng. Theo Chương 7 giáo trình và slide HUIT, kế toán máy chỉ sửa bằng ghi số âm hoặc ghi bổ sung (không gạch cải chính bằng tay)."
         }
       ],
       "conclusion": "Sửa sổ trên máy tính: Ghi số âm hoặc Ghi bổ sung."
@@ -1258,27 +1258,27 @@ window.QUIZ_SET_7 = {
       "options": [
         {
           "key": "A",
-          "text": "VAS 29 - Thay đổi chính sách kế toán, ước tính kế toán và các sai sót (sửa vào sổ năm phát hiện sai sót và ghi chú năm sai).",
-          "isCorrect": true,
-          "why": "Đúng. Áp dụng hồi tố hoặc phi hồi tố theo VAS 29 tùy mức độ trọng yếu."
-        },
-        {
-          "key": "B",
-          "text": "Bí mật chỉnh sửa lại năm cũ không thông báo.",
-          "isCorrect": false,
-          "why": "Sai. Vi phạm pháp luật kế toán."
-        },
-        {
-          "key": "C",
           "text": "Mặc kệ không bao giờ sửa.",
           "isCorrect": false,
           "why": "Sai. Phải điều chỉnh để BCTC trung thực."
         },
         {
-          "key": "D",
+          "key": "B",
           "text": "Hủy toàn bộ hồ sơ năm cũ.",
           "isCorrect": false,
           "why": "Sai. Hành vi bị nghiêm cấm."
+        },
+        {
+          "key": "C",
+          "text": "VAS 29 - Thay đổi chính sách kế toán, ước tính kế toán và các sai sót.",
+          "isCorrect": true,
+          "why": "Đúng. Áp dụng hồi tố hoặc phi hồi tố theo VAS 29 tùy mức độ trọng yếu."
+        },
+        {
+          "key": "D",
+          "text": "Bí mật chỉnh sửa lại năm cũ không thông báo.",
+          "isCorrect": false,
+          "why": "Sai. Vi phạm pháp luật kế toán."
         }
       ],
       "conclusion": "Sai sót phát hiện sau khi nộp BCTC được xử lý theo Chuẩn mực kế toán số 29 (VAS 29)."
@@ -1290,27 +1290,27 @@ window.QUIZ_SET_7 = {
       "options": [
         {
           "key": "A",
-          "text": "5 hình thức (Nhật ký chung, Nhật ký - Sổ Cái, Chứng từ ghi sổ, Nhật ký - Chứng từ, Kế toán trên máy vi tính).",
+          "text": "10 hình thức.",
+          "isCorrect": false,
+          "why": "Sai. Vượt quá thực tế."
+        },
+        {
+          "key": "B",
+          "text": "5 hình thức.",
           "isCorrect": true,
           "why": "Đúng. Đây là 5 hình thức kế toán chính thức trong giáo trình Chương 7."
         },
         {
-          "key": "B",
+          "key": "C",
           "text": "2 hình thức.",
           "isCorrect": false,
           "why": "Sai. Chỉ phân biệt thủ công và máy là theo phương tiện ghi sổ, không phải số lượng hình thức sổ."
         },
         {
-          "key": "C",
+          "key": "D",
           "text": "3 hình thức.",
           "isCorrect": false,
           "why": "Sai. 3 là số phương pháp sửa sổ, không phải số hình thức sổ."
-        },
-        {
-          "key": "D",
-          "text": "10 hình thức.",
-          "isCorrect": false,
-          "why": "Sai. Vượt quá thực tế."
         }
       ],
       "conclusion": "Phân biệt số lượng: 3 phương pháp sửa sổ | 4 BCTC | 5 hình thức sổ kế toán."
@@ -1334,7 +1334,7 @@ window.QUIZ_SET_7 = {
         },
         {
           "key": "C",
-          "text": "Sổ liên hợp (kết hợp cả trình tự thời gian và hệ thống trên cùng một quyển sổ).",
+          "text": "Sổ liên hợp.",
           "isCorrect": true,
           "why": "Đúng. Đặc trưng của Nhật ký - Sổ Cái là ghi cả thời gian lẫn tài khoản đối ứng trên 1 dòng."
         },
@@ -1354,27 +1354,27 @@ window.QUIZ_SET_7 = {
       "options": [
         {
           "key": "A",
-          "text": "Khó phân công nhiều nhân viên kế toán cùng ghi chép đồng thời trên một quyển sổ.",
-          "isCorrect": true,
-          "why": "Đúng. Sổ đóng quyển dễ bảo quản, khó thất lạc nhưng chỉ 1 người ghi tại 1 thời điểm; sổ tờ rời dễ phân công nhưng dễ thất lạc."
-        },
-        {
-          "key": "B",
           "text": "Dễ bị mất từng tờ riêng lẻ.",
           "isCorrect": false,
           "why": "Sai. Đó là nhược điểm của sổ tờ rời."
         },
         {
-          "key": "C",
+          "key": "B",
           "text": "Không thể đánh số trang.",
           "isCorrect": false,
           "why": "Sai. Sổ đóng quyển bắt buộc đánh số trang và đóng dấu giáp lai."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "Không có giá trị pháp lý.",
           "isCorrect": false,
           "why": "Sai. Sổ đóng quyển có đầy đủ giá trị pháp lý."
+        },
+        {
+          "key": "D",
+          "text": "Khó phân công nhiều nhân viên kế toán cùng ghi chép đồng thời trên một quyển sổ.",
+          "isCorrect": true,
+          "why": "Đúng. Sổ đóng quyển dễ bảo quản, khó thất lạc nhưng chỉ 1 người ghi tại 1 thời điểm; sổ tờ rời dễ phân công nhưng dễ thất lạc."
         }
       ],
       "conclusion": "Sổ đóng quyển: an toàn nhưng khó chia việc. Sổ tờ rời: dễ chia việc nhưng dễ thất lạc."
@@ -1386,27 +1386,27 @@ window.QUIZ_SET_7 = {
       "options": [
         {
           "key": "A",
-          "text": "Số lượng nhập, xuất, tồn kho thực tế từng loại vật tư/hàng hóa (do thủ kho ghi).",
+          "text": "Số lượng nhập, xuất, tồn kho thực tế từng loại vật tư, hàng hóa.",
           "isCorrect": true,
           "why": "Đúng. Thẻ kho (S12-DN) theo dõi chi tiết số lượng từng mặt hàng ngay tại kho."
         },
         {
           "key": "B",
-          "text": "Tổng tiền lương phải trả toàn công ty.",
-          "isCorrect": false,
-          "why": "Sai. Dùng Bảng thanh toán tiền lương."
-        },
-        {
-          "key": "C",
           "text": "Tổng lợi nhuận sau thuế của năm.",
           "isCorrect": false,
           "why": "Sai. Dùng BCKQHĐKD."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "Tổng nợ vay ngân hàng.",
           "isCorrect": false,
           "why": "Sai. Dùng sổ chi tiết tiền vay."
+        },
+        {
+          "key": "D",
+          "text": "Tổng tiền lương phải trả toàn công ty.",
+          "isCorrect": false,
+          "why": "Sai. Dùng Bảng thanh toán tiền lương."
         }
       ],
       "conclusion": "Thẻ kho theo dõi về mặt SỐ LƯỢNG; Kế toán kho theo dõi cả số lượng lẫn GIÁ TRỊ."
@@ -1418,27 +1418,27 @@ window.QUIZ_SET_7 = {
       "options": [
         {
           "key": "A",
-          "text": "Kiểm toán nội bộ.",
-          "isCorrect": false,
-          "why": "Sai. Kiểm toán nội bộ trực thuộc chính doanh nghiệp đó."
-        },
-        {
-          "key": "B",
           "text": "Kiểm toán độc lập.",
           "isCorrect": true,
           "why": "Đúng. Kiểm toán độc lập là bên thứ ba khách quan cung cấp dịch vụ xác nhận độ tin cậy của BCTC cho nhà đầu tư, ngân hàng."
         },
         {
-          "key": "C",
-          "text": "Kiểm toán Nhà nước.",
-          "isCorrect": false,
-          "why": "Sai. Kiểm toán Nhà nước kiểm tra việc sử dụng ngân sách, tài sản Nhà nước."
-        },
-        {
-          "key": "D",
+          "key": "B",
           "text": "Tự kiểm tra của thủ quỹ.",
           "isCorrect": false,
           "why": "Sai. Không phải kiểm toán độc lập."
+        },
+        {
+          "key": "C",
+          "text": "Kiểm toán nội bộ.",
+          "isCorrect": false,
+          "why": "Sai. Kiểm toán nội bộ trực thuộc chính doanh nghiệp đó."
+        },
+        {
+          "key": "D",
+          "text": "Kiểm toán Nhà nước.",
+          "isCorrect": false,
+          "why": "Sai. Kiểm toán Nhà nước kiểm tra việc sử dụng ngân sách, tài sản Nhà nước."
         }
       ],
       "conclusion": "3 loại kiểm toán: Nội bộ (quản trị nội bộ), Độc lập (xác nhận BCTC cho bên ngoài), Nhà nước (ngân sách công)."
@@ -1456,15 +1456,15 @@ window.QUIZ_SET_7 = {
         },
         {
           "key": "B",
-          "text": "Nợ TK 131: 120tr / Có TK 511: 120tr.",
-          "isCorrect": false,
-          "why": "Sai. Thiếu thuế GTGT đầu ra 12tr."
-        },
-        {
-          "key": "C",
           "text": "Nợ TK 131: 132tr / Có TK 511: 132tr.",
           "isCorrect": false,
           "why": "Sai. Không được tính thuế GTGT vào doanh thu."
+        },
+        {
+          "key": "C",
+          "text": "Nợ TK 131: 120tr / Có TK 511: 120tr.",
+          "isCorrect": false,
+          "why": "Sai. Thiếu thuế GTGT đầu ra 12tr."
         },
         {
           "key": "D",
@@ -1482,15 +1482,15 @@ window.QUIZ_SET_7 = {
       "options": [
         {
           "key": "A",
-          "text": "22.000 đ/cái.",
-          "isCorrect": true,
-          "why": "Đúng. (50x20.000 + 100x22.000 + 50x24.000) / (50 + 100 + 50) = 4.400.000 / 200 = 22.000 đ/cái."
-        },
-        {
-          "key": "B",
           "text": "21.000 đ/cái.",
           "isCorrect": false,
           "why": "Sai. Tính sai tử số."
+        },
+        {
+          "key": "B",
+          "text": "24.000 đ/cái.",
+          "isCorrect": false,
+          "why": "Sai. Đây là giá của lần nhập 2."
         },
         {
           "key": "C",
@@ -1500,9 +1500,9 @@ window.QUIZ_SET_7 = {
         },
         {
           "key": "D",
-          "text": "24.000 đ/cái.",
-          "isCorrect": false,
-          "why": "Sai. Đây là giá của lần nhập 2."
+          "text": "22.000 đ/cái.",
+          "isCorrect": true,
+          "why": "Đúng. (50x20.000 + 100x22.000 + 50x24.000) / (50 + 100 + 50) = 4.400.000 / 200 = 22.000 đ/cái."
         }
       ],
       "conclusion": "BQGQ cố định = (Tổng giá trị đầu kỳ + Tổng giá trị nhập cả kỳ) / (Tổng SL đầu kỳ + Tổng SL nhập)."
@@ -1514,27 +1514,27 @@ window.QUIZ_SET_7 = {
       "options": [
         {
           "key": "A",
-          "text": "Trừ ra khỏi giá mua để tính giá gốc nhập kho.",
-          "isCorrect": true,
-          "why": "Đúng. Chiết khấu thương mại, giảm giá hàng mua và hàng mua trả lại đều được trừ (-) khi xác định giá gốc hàng tồn kho."
-        },
-        {
-          "key": "B",
-          "text": "Cộng thêm vào giá gốc nhập kho.",
-          "isCorrect": false,
-          "why": "Sai. Chiết khấu làm giảm chi phí mua, không làm tăng."
-        },
-        {
-          "key": "C",
           "text": "Ghi vào chi phí bán hàng (TK 641).",
           "isCorrect": false,
           "why": "Sai. Không phải chi phí bán hàng."
         },
         {
-          "key": "D",
+          "key": "B",
           "text": "Bỏ qua không trừ.",
           "isCorrect": false,
           "why": "Sai. Sẽ làm thổi phồng giá gốc hàng tồn kho."
+        },
+        {
+          "key": "C",
+          "text": "Trừ ra khỏi giá mua để tính giá gốc nhập kho.",
+          "isCorrect": true,
+          "why": "Đúng. Chiết khấu thương mại, giảm giá hàng mua và hàng mua trả lại đều được trừ (-) khi xác định giá gốc hàng tồn kho."
+        },
+        {
+          "key": "D",
+          "text": "Cộng thêm vào giá gốc nhập kho.",
+          "isCorrect": false,
+          "why": "Sai. Chiết khấu làm giảm chi phí mua, không làm tăng."
         }
       ],
       "conclusion": "Công thức giá gốc: Giá mua + Chi phí mua - (CKTM + Giảm giá + Hàng trả lại)."
@@ -1546,27 +1546,27 @@ window.QUIZ_SET_7 = {
       "options": [
         {
           "key": "A",
+          "text": "50%.",
+          "isCorrect": false,
+          "why": "Sai. Tính sai mối quan hệ."
+        },
+        {
+          "key": "B",
           "text": "20%.",
           "isCorrect": true,
           "why": "Đúng. Vì Tài sản gấp đôi VCSH (đòn bẩy tài chính = 2), nên ROE = ROA x (TS / VCSH) = 10% x 2 = 20%."
         },
         {
-          "key": "B",
+          "key": "C",
           "text": "5%.",
           "isCorrect": false,
           "why": "Sai. Chia đôi thay vì nhân đôi."
         },
         {
-          "key": "C",
+          "key": "D",
           "text": "10%.",
           "isCorrect": false,
           "why": "Sai. Chỉ bằng ROA khi công ty không có Nợ phải trả."
-        },
-        {
-          "key": "D",
-          "text": "50%.",
-          "isCorrect": false,
-          "why": "Sai. Tính sai mối quan hệ."
         }
       ],
       "conclusion": "Khi doanh nghiệp có sử dụng nợ vay (VCSH < Tổng TS), ROE luôn lớn hơn ROA nếu lợi nhuận dương."
@@ -1578,9 +1578,9 @@ window.QUIZ_SET_7 = {
       "options": [
         {
           "key": "A",
-          "text": "12,5%.",
-          "isCorrect": true,
-          "why": "Đúng. ROA = ROS x Số vòng quay TS = (LNST / DT) x (DT / TS) = 5% x 2,5 = 12,5%."
+          "text": "7,5%.",
+          "isCorrect": false,
+          "why": "Sai. Cộng thay vì nhân."
         },
         {
           "key": "B",
@@ -1590,9 +1590,9 @@ window.QUIZ_SET_7 = {
         },
         {
           "key": "C",
-          "text": "7,5%.",
-          "isCorrect": false,
-          "why": "Sai. Cộng thay vì nhân."
+          "text": "12,5%.",
+          "isCorrect": true,
+          "why": "Đúng. ROA = ROS x Số vòng quay TS = (LNST / DT) x (DT / TS) = 5% x 2,5 = 12,5%."
         },
         {
           "key": "D",

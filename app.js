@@ -15,10 +15,33 @@
     window.QUIZ_SET_4,
     window.QUIZ_SET_5,
     window.QUIZ_SET_6,
-    window.QUIZ_SET_7
+    window.QUIZ_SET_7,
+    window.QUIZ_SET_8,
+    window.QUIZ_SET_9,
+    window.QUIZ_SET_10,
+    window.QUIZ_SET_11
   ];
 
-  const STORAGE_KEY = 'nlkt_duck_quiz_state_v1';
+  // Chọn lọc từ ngân hàng 445 câu dựa trên đề thi thực tế Nguyên lý kế toán (HUIT, UEH, NEU, HVTC)
+  const LIKELY_EXAM_IDS = [
+    's8-q1', 's8-q10', 's8-q11', 's8-q12', 's8-q13', 's8-q14', 's8-q16', 's8-q17', 's8-q21', 's8-q23',
+    's1-q1', 's1-q2', 's1-q3', 's1-q5', 's1-q6',
+    's9-q1', 's9-q2', 's9-q3', 's9-q4', 's9-q5', 's9-q9', 's9-q10', 's9-q13', 's9-q14', 's9-q22',
+    's10-q1', 's10-q2', 's10-q3', 's10-q4', 's10-q5', 's10-q11', 's10-q14', 's10-q16', 's10-q24', 's10-q36',
+    's11-q1', 's11-q3', 's11-q6', 's11-q8', 's11-q25'
+  ];
+
+  // 25 câu siêu trọng tâm giúp người ôn cấp tốc nhớ nhanh xương sống cả môn học
+  const CRAM_EXAM_IDS = [
+    's8-q1', 's8-q10', 's8-q11', 's8-q13', 's8-q17', 's8-q21',
+    's9-q1', 's9-q7', 's9-q9', 's9-q10', 's9-q13', 's9-q21', 's9-q46',
+    's10-q1', 's10-q3', 's10-q10', 's10-q12', 's10-q13', 's10-q16', 's10-q24',
+    's11-q1', 's11-q6', 's11-q8', 's11-q13', 's11-q25'
+  ];
+
+  const FEATURED_DECK_IDS = new Set(['likely', 'cram']);
+
+  const STORAGE_KEY = 'nlkt_duck_quiz_state_v2';
 
   const state = {
     mode: 'theory',
@@ -41,7 +64,9 @@
   const theoryContent = document.getElementById('theoryContent');
   const sourceButtons = Array.from(document.querySelectorAll('.source-btn'));
 
+  const featuredDecks = document.getElementById('featuredDecks');
   const deckSelector = document.getElementById('deckSelector');
+  const btnBackToTop = document.getElementById('btnBackToTop');
   const quizStage = document.getElementById('quizStage');
   const questionGrid = document.getElementById('questionGrid');
   const statProgress = document.getElementById('statProgress');
@@ -62,19 +87,42 @@
     return arr;
   }
 
+  function buildCuratedDeck(id, title, subtitle, ids, badge, variant) {
+    const allQuestions = BASE_DECKS.flatMap((d) => d.questions);
+    const byId = new Map(allQuestions.map((q) => [q.id, q]));
+    const questions = ids.map((qid) => byId.get(qid)).filter(Boolean);
+    return { id, title, subtitle, badge, variant, questions };
+  }
+
   function buildMixedDeck() {
     const allQuestions = BASE_DECKS.flatMap((d) => d.questions);
     const sampled = shuffleArray(allQuestions).slice(0, 30);
     return {
       id: 'mixed',
       title: 'Đề trộn ngẫu nhiên',
-      subtitle: '30 câu ngẫu nhiên tổng hợp từ kho 245 câu hỏi để luyện phản xạ toàn diện',
+      subtitle: '30 câu ngẫu nhiên tổng hợp từ kho 445 câu hỏi để luyện phản xạ toàn diện',
       questions: sampled
     };
   }
 
   function initDecks() {
-    state.decks = [...BASE_DECKS, buildMixedDeck()];
+    const likelyDeck = buildCuratedDeck(
+      'likely',
+      'Đề có khả năng',
+      '40 câu tuyển chọn sát các dạng hay xuất hiện trong đề thi thực tế Nguyên lý kế toán (HUIT, UEH, NEU, HVTC).',
+      LIKELY_EXAM_IDS,
+      'Sát đề thi thực tế',
+      'is-likely'
+    );
+    const cramDeck = buildCuratedDeck(
+      'cram',
+      'Đề ôn cấp tốc',
+      '25 câu siêu trọng tâm bao phủ nguyên tắc, công thức, quy tắc Nợ/Có và các bẫy hay sai nhất để nhớ nhanh.',
+      CRAM_EXAM_IDS,
+      'Ôn nhanh trọng tâm',
+      'is-cram'
+    );
+    state.decks = [likelyDeck, cramDeck, ...BASE_DECKS, buildMixedDeck()];
     state.decks.forEach((d) => {
       if (state.currentIndex[d.id] === undefined) state.currentIndex[d.id] = 0;
       if (!state.answers[d.id]) state.answers[d.id] = {};
@@ -192,6 +240,40 @@
     }
 
     theoryContent.innerHTML = html;
+    setupTheoryScrollSpy();
+  }
+
+  let theoryObserver = null;
+  function setupTheoryScrollSpy() {
+    if (theoryObserver) {
+      theoryObserver.disconnect();
+      theoryObserver = null;
+    }
+    const sections = Array.from(theoryContent.querySelectorAll('.chapter-section'));
+    const tocLinks = Array.from(theoryToc.querySelectorAll('.toc-link'));
+    if (sections.length === 0 || tocLinks.length === 0 || !('IntersectionObserver' in window)) return;
+
+    const setActiveLink = (id) => {
+      tocLinks.forEach((link) => {
+        link.classList.toggle('is-active', link.getAttribute('href') === '#' + id);
+      });
+    };
+
+    setActiveLink(sections[0].id);
+
+    theoryObserver = new IntersectionObserver(
+      (entries) => {
+        const visible = entries
+          .filter((e) => e.isIntersecting)
+          .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+        if (visible.length > 0) {
+          setActiveLink(visible[0].target.id);
+        }
+      },
+      { rootMargin: '-80px 0px -65% 0px', threshold: 0.01 }
+    );
+
+    sections.forEach((sec) => theoryObserver.observe(sec));
   }
 
   // ===========================
@@ -202,7 +284,35 @@
   }
 
   function renderDeckSelector() {
-    deckSelector.innerHTML = state.decks
+    const featured = state.decks.filter((d) => FEATURED_DECK_IDS.has(d.id));
+    const regular = state.decks.filter((d) => !FEATURED_DECK_IDS.has(d.id));
+
+    if (featuredDecks) {
+      featuredDecks.innerHTML = featured
+        .map((d) => {
+          const active = d.id === state.activeDeckId;
+          const deckAns = state.answers[d.id] || {};
+          const answeredCount = Object.keys(deckAns).length;
+          return `
+            <button type="button" class="featured-card ${d.variant || ''} ${active ? 'is-active' : ''}" role="tab" aria-selected="${active}" data-deck="${escapeHtml(d.id)}">
+              <span class="featured-badge">${escapeHtml(d.badge || '')}</span>
+              <span class="featured-title">${escapeHtml(d.title)}</span>
+              <span class="featured-desc">${escapeHtml(d.subtitle)}</span>
+              <span class="featured-meta">${answeredCount}/${d.questions.length} câu đã làm</span>
+            </button>
+          `;
+        })
+        .join('');
+
+      featuredDecks.querySelectorAll('.featured-card').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.activeDeckId = btn.dataset.deck;
+          renderQuizAll();
+        });
+      });
+    }
+
+    deckSelector.innerHTML = regular
       .map((d) => {
         const active = d.id === state.activeDeckId;
         const deckAns = state.answers[d.id] || {};
@@ -355,6 +465,7 @@
       <div class="options-list">
         ${optionsHtml}
       </div>
+      <p class="shortcut-hint">Phím tắt: nhấn <kbd>1</kbd>–<kbd>4</kbd> để chọn đáp án A–D, <kbd>←</kbd> / <kbd>→</kbd> để chuyển câu.</p>
       ${analysisHtml}
       <div class="stage-nav">
         <button type="button" class="btn-secondary" id="btnPrevQ" ${idx === 0 ? 'disabled' : ''}>Câu trước</button>
@@ -431,6 +542,56 @@
     saveState();
     renderQuizAll();
   });
+
+  // Keyboard shortcuts: 1-4 => A-D, ArrowLeft/ArrowRight => Prev/Next
+  document.addEventListener('keydown', (e) => {
+    if (state.mode !== 'quiz') return;
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    const tag = (e.target && e.target.tagName) ? e.target.tagName.toLowerCase() : '';
+    if (tag === 'input' || tag === 'textarea' || tag === 'select' || (e.target && e.target.isContentEditable)) return;
+
+    const keyMap = { '1': 'A', '2': 'B', '3': 'C', '4': 'D' };
+    const deck = getActiveDeck();
+    if (!deck || !deck.questions.length) return;
+    const idx = state.currentIndex[deck.id] || 0;
+    const q = deck.questions[idx];
+
+    if (keyMap[e.key]) {
+      const deckAns = state.answers[deck.id] || {};
+      if (deckAns[q.id]) return;
+      const targetKey = keyMap[e.key];
+      const hasOpt = q.options.some((o) => o.key === targetKey);
+      if (hasOpt) {
+        e.preventDefault();
+        if (!state.answers[deck.id]) state.answers[deck.id] = {};
+        state.answers[deck.id][q.id] = targetKey;
+        saveState();
+        renderQuizAll();
+      }
+    } else if (e.key === 'ArrowRight' && idx < deck.questions.length - 1) {
+      e.preventDefault();
+      state.currentIndex[deck.id] = idx + 1;
+      saveState();
+      renderQuizAll();
+    } else if (e.key === 'ArrowLeft' && idx > 0) {
+      e.preventDefault();
+      state.currentIndex[deck.id] = idx - 1;
+      saveState();
+      renderQuizAll();
+    }
+  });
+
+  // Back to top button visibility & click
+  if (btnBackToTop) {
+    const updateBackToTop = () => {
+      btnBackToTop.hidden = window.scrollY < 280;
+    };
+    window.addEventListener('scroll', updateBackToTop, { passive: true });
+    updateBackToTop();
+    btnBackToTop.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
 
   loadSavedState();
   initDecks();

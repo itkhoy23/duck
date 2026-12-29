@@ -10,9 +10,9 @@ window.QUIZ_SET_6 = {
       "options": [
         {
           "key": "A",
-          "text": "Doanh thu bán hàng và CCDV - Giá vốn hàng bán.",
+          "text": "Doanh thu thuần - Chi phí bán hàng - Chi phí QLDN.",
           "isCorrect": false,
-          "why": "Sai. Phải trừ thêm Các khoản giảm trừ doanh thu trước để ra Doanh thu thuần."
+          "why": "Sai. Thiếu bước trừ Giá vốn hàng bán."
         },
         {
           "key": "B",
@@ -22,9 +22,9 @@ window.QUIZ_SET_6 = {
         },
         {
           "key": "C",
-          "text": "Doanh thu thuần - Chi phí bán hàng - Chi phí QLDN.",
+          "text": "Doanh thu bán hàng và CCDV - Giá vốn hàng bán.",
           "isCorrect": false,
-          "why": "Sai. Thiếu bước trừ Giá vốn hàng bán."
+          "why": "Sai. Phải trừ thêm Các khoản giảm trừ doanh thu trước để ra Doanh thu thuần."
         },
         {
           "key": "D",
@@ -42,15 +42,15 @@ window.QUIZ_SET_6 = {
       "options": [
         {
           "key": "A",
-          "text": "320 triệu đồng.",
-          "isCorrect": false,
-          "why": "Sai. Quên trừ 50 triệu giảm trừ doanh thu."
-        },
-        {
-          "key": "B",
           "text": "270 triệu đồng.",
           "isCorrect": true,
           "why": "Đúng. Doanh thu thuần = 800 - 50 = 750 triệu. Lợi nhuận gộp = 750 - 480 = 270 triệu đồng."
+        },
+        {
+          "key": "B",
+          "text": "370 triệu đồng.",
+          "isCorrect": false,
+          "why": "Sai. Cộng nhầm 50 triệu thay vì trừ."
         },
         {
           "key": "C",
@@ -60,9 +60,9 @@ window.QUIZ_SET_6 = {
         },
         {
           "key": "D",
-          "text": "370 triệu đồng.",
+          "text": "320 triệu đồng.",
           "isCorrect": false,
-          "why": "Sai. Cộng nhầm 50 triệu thay vì trừ."
+          "why": "Sai. Quên trừ 50 triệu giảm trừ doanh thu."
         }
       ],
       "conclusion": "Doanh thu thuần = 800 - 50 = 750; Lợi nhuận gộp = 750 - 480 = 270 triệu."
@@ -74,27 +74,27 @@ window.QUIZ_SET_6 = {
       "options": [
         {
           "key": "A",
-          "text": "Doanh thu hoạt động tài chính - Chi phí tài chính.",
-          "isCorrect": false,
-          "why": "Sai. Đây là kết quả hoạt động tài chính."
-        },
-        {
-          "key": "B",
-          "text": "Thu nhập khác (MS 31) - Chi phí khác (MS 32).",
-          "isCorrect": true,
-          "why": "Đúng. Mã số 40 = MS 31 - MS 32."
-        },
-        {
-          "key": "C",
           "text": "Lợi nhuận gộp - Chi phí bán hàng.",
           "isCorrect": false,
           "why": "Sai. Đây là một phần của Lợi nhuận thuần từ HĐKD."
         },
         {
-          "key": "D",
+          "key": "B",
           "text": "Tổng lợi nhuận trước thuế - Thuế TNDN.",
           "isCorrect": false,
           "why": "Sai. Đây là Lợi nhuận sau thuế."
+        },
+        {
+          "key": "C",
+          "text": "Doanh thu hoạt động tài chính - Chi phí tài chính.",
+          "isCorrect": false,
+          "why": "Sai. Đây là kết quả hoạt động tài chính."
+        },
+        {
+          "key": "D",
+          "text": "Thu nhập khác - Chi phí khác.",
+          "isCorrect": true,
+          "why": "Đúng. Mã số 40 = MS 31 - MS 32."
         }
       ],
       "conclusion": "Lợi nhuận khác = Thu nhập khác (TK 711) - Chi phí khác (TK 811)."
@@ -106,27 +106,27 @@ window.QUIZ_SET_6 = {
       "options": [
         {
           "key": "A",
+          "text": "Lợi nhuận sau thuế - Thuế TNDN.",
+          "isCorrect": false,
+          "why": "Sai. Ngược dấu; LNTT = LNST + Thuế TNDN."
+        },
+        {
+          "key": "B",
           "text": "Lợi nhuận gộp + Lợi nhuận khác.",
           "isCorrect": false,
           "why": "Sai. Bỏ sót DTHĐTC, CPTC, CPBH và CPQLDN."
         },
         {
-          "key": "B",
-          "text": "Lợi nhuận thuần từ hoạt động kinh doanh (MS 30) + Lợi nhuận khác (MS 40).",
+          "key": "C",
+          "text": "Lợi nhuận thuần từ hoạt động kinh doanh + Lợi nhuận khác.",
           "isCorrect": true,
           "why": "Đúng. MS 50 = MS 30 + MS 40."
         },
         {
-          "key": "C",
+          "key": "D",
           "text": "Doanh thu thuần - Chi phí thuế TNDN.",
           "isCorrect": false,
           "why": "Sai. Thiếu tất cả các loại chi phí hoạt động."
-        },
-        {
-          "key": "D",
-          "text": "Lợi nhuận sau thuế - Thuế TNDN.",
-          "isCorrect": false,
-          "why": "Sai. Ngược dấu; LNTT = LNST + Thuế TNDN."
         }
       ],
       "conclusion": "LNTT (MS 50) = LN thuần từ HĐKD (MS 30) + LN khác (MS 40)."
@@ -170,27 +170,27 @@ window.QUIZ_SET_6 = {
       "options": [
         {
           "key": "A",
-          "text": "Thuế TNDN = 50 triệu; LNST = 200 triệu.",
-          "isCorrect": true,
-          "why": "Đúng. Thuế TNDN = 250 x 20% = 50 triệu. LNST = 250 - 50 = 200 triệu."
-        },
-        {
-          "key": "B",
           "text": "Thuế TNDN = 200 triệu; LNST = 50 triệu.",
           "isCorrect": false,
           "why": "Sai. Đảo ngược hai kết quả."
         },
         {
-          "key": "C",
+          "key": "B",
           "text": "Thuế TNDN = 25 triệu; LNST = 225 triệu.",
           "isCorrect": false,
           "why": "Sai. Tính nhầm thuế suất 10% thay vì 20%."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "Thuế TNDN = 50 triệu; LNST = 300 triệu.",
           "isCorrect": false,
           "why": "Sai. Cộng thuế vào lợi nhuận thay vì trừ."
+        },
+        {
+          "key": "D",
+          "text": "Thuế TNDN = 50 triệu; LNST = 200 triệu.",
+          "isCorrect": true,
+          "why": "Đúng. Thuế TNDN = 250 x 20% = 50 triệu. LNST = 250 - 50 = 200 triệu."
         }
       ],
       "conclusion": "Thuế TNDN = LNTT x 20%; LNST = LNTT - Thuế TNDN."
@@ -208,9 +208,9 @@ window.QUIZ_SET_6 = {
         },
         {
           "key": "B",
-          "text": "0 đồng (không phát sinh chi phí thuế TNDN vì doanh nghiệp bị lỗ 60 triệu).",
-          "isCorrect": true,
-          "why": "Đúng. LNTT = 400 - 460 = -60 triệu (lỗ), do đó thuế TNDN hiện hành bằng 0."
+          "text": "92 triệu đồng.",
+          "isCorrect": false,
+          "why": "Sai. Không tính thuế trên tổng chi phí."
         },
         {
           "key": "C",
@@ -220,9 +220,9 @@ window.QUIZ_SET_6 = {
         },
         {
           "key": "D",
-          "text": "92 triệu đồng.",
-          "isCorrect": false,
-          "why": "Sai. Không tính thuế trên tổng chi phí."
+          "text": "0 đồng.",
+          "isCorrect": true,
+          "why": "Đúng. LNTT = 400 - 460 = -60 triệu (lỗ), do đó thuế TNDN hiện hành bằng 0."
         }
       ],
       "conclusion": "Khi LNTT <= 0 (hòa vốn hoặc lỗ), không phát sinh thuế TNDN phải nộp."
@@ -234,27 +234,27 @@ window.QUIZ_SET_6 = {
       "options": [
         {
           "key": "A",
-          "text": "Chi phí quảng cáo sản phẩm trên truyền hình.",
-          "isCorrect": false,
-          "why": "Sai. Thuộc Chi phí bán hàng (TK 641)."
-        },
-        {
-          "key": "B",
           "text": "Chi phí tiền lãi vay ngân hàng và lỗ chuyển nhượng chứng khoán.",
           "isCorrect": true,
           "why": "Đúng. Lãi vay, lỗ đầu tư tài chính, lỗ tỷ giá đều hạch toán vào Chi phí tài chính (TK 635)."
         },
         {
-          "key": "C",
-          "text": "Chi phí lương nhân viên kế toán.",
-          "isCorrect": false,
-          "why": "Sai. Thuộc Chi phí quản lý doanh nghiệp (TK 642)."
-        },
-        {
-          "key": "D",
+          "key": "B",
           "text": "Tiền phạt do nộp chậm thuế.",
           "isCorrect": false,
           "why": "Sai. Tiền phạt hành chính thuộc Chi phí khác (TK 811)."
+        },
+        {
+          "key": "C",
+          "text": "Chi phí quảng cáo sản phẩm trên truyền hình.",
+          "isCorrect": false,
+          "why": "Sai. Thuộc Chi phí bán hàng (TK 641)."
+        },
+        {
+          "key": "D",
+          "text": "Chi phí lương nhân viên kế toán.",
+          "isCorrect": false,
+          "why": "Sai. Thuộc Chi phí quản lý doanh nghiệp (TK 642)."
         }
       ],
       "conclusion": "TK 635 ghi nhận lãi vay, chiết khấu thanh toán cho khách hưởng, lỗ đầu tư tài chính."
@@ -272,15 +272,15 @@ window.QUIZ_SET_6 = {
         },
         {
           "key": "B",
-          "text": "TK 515 (Doanh thu hoạt động tài chính).",
-          "isCorrect": true,
-          "why": "Đúng. Cổ tức, lợi nhuận được chia và lãi tiền gửi ngân hàng ghi vào TK 515."
-        },
-        {
-          "key": "C",
           "text": "TK 711 (Thu nhập khác).",
           "isCorrect": false,
           "why": "Sai. Thu nhập khác dành cho thanh lý TSCĐ, thu tiền phạt..."
+        },
+        {
+          "key": "C",
+          "text": "TK 515 (Doanh thu hoạt động tài chính).",
+          "isCorrect": true,
+          "why": "Đúng. Cổ tức, lợi nhuận được chia và lãi tiền gửi ngân hàng ghi vào TK 515."
         },
         {
           "key": "D",
@@ -298,15 +298,15 @@ window.QUIZ_SET_6 = {
       "options": [
         {
           "key": "A",
-          "text": "Chi phí bán hàng (TK 641).",
-          "isCorrect": true,
-          "why": "Đúng. Theo bài giảng Chương 3, lương NV bán hàng, quảng cáo, điện nước cửa hàng và chi phí bảo hành sản phẩm đều thuộc TK 641."
-        },
-        {
-          "key": "B",
           "text": "Chi phí quản lý doanh nghiệp (TK 642).",
           "isCorrect": false,
           "why": "Sai. Không thuộc bộ phận quản lý chung."
+        },
+        {
+          "key": "B",
+          "text": "Chi phí khác (TK 811).",
+          "isCorrect": false,
+          "why": "Sai. Bảo hành sản phẩm là chi phí bán hàng thường xuyên."
         },
         {
           "key": "C",
@@ -316,9 +316,9 @@ window.QUIZ_SET_6 = {
         },
         {
           "key": "D",
-          "text": "Chi phí khác (TK 811).",
-          "isCorrect": false,
-          "why": "Sai. Bảo hành sản phẩm là chi phí bán hàng thường xuyên."
+          "text": "Chi phí bán hàng (TK 641).",
+          "isCorrect": true,
+          "why": "Đúng. Theo bài giảng Chương 3, lương NV bán hàng, quảng cáo, điện nước cửa hàng và chi phí bảo hành sản phẩm đều thuộc TK 641."
         }
       ],
       "conclusion": "Bảo hành sản phẩm là nghĩa vụ gắn với hoạt động bán hàng nên ghi nhận vào TK 641."
@@ -330,27 +330,27 @@ window.QUIZ_SET_6 = {
       "options": [
         {
           "key": "A",
-          "text": "12 triệu đồng/tháng.",
-          "isCorrect": false,
-          "why": "Sai. 60 / 5 = 12 triệu là mức khấu hao của 1 năm."
-        },
-        {
-          "key": "B",
-          "text": "1 triệu đồng/tháng (Nợ TK 642 / Có TK 214: 1 triệu).",
-          "isCorrect": true,
-          "why": "Đúng. Khấu hao năm = 60 / 5 = 12 triệu; Khấu hao tháng = 12 / 12 = 1 triệu đồng."
-        },
-        {
-          "key": "C",
           "text": "5 triệu đồng/tháng.",
           "isCorrect": false,
           "why": "Sai. Tính sai số tháng (60 / 12 = 5 là giả định dùng có 1 năm)."
         },
         {
-          "key": "D",
+          "key": "B",
           "text": "500.000 đồng/tháng.",
           "isCorrect": false,
           "why": "Sai. Chia đôi sai kết quả."
+        },
+        {
+          "key": "C",
+          "text": "12 triệu đồng/tháng.",
+          "isCorrect": false,
+          "why": "Sai. 60 / 5 = 12 triệu là mức khấu hao của 1 năm."
+        },
+        {
+          "key": "D",
+          "text": "1 triệu đồng/tháng.",
+          "isCorrect": true,
+          "why": "Đúng. Khấu hao năm = 60 / 5 = 12 triệu; Khấu hao tháng = 12 / 12 = 1 triệu đồng."
         }
       ],
       "conclusion": "Mức khấu hao tháng = Nguyên giá / (Số năm x 12). Dùng ở phòng kế toán nên ghi Nợ 642 / Có 214."
@@ -362,27 +362,27 @@ window.QUIZ_SET_6 = {
       "options": [
         {
           "key": "A",
-          "text": "Hao mòn lũy kế = 240 triệu; Giá trị còn lại = 720 triệu.",
-          "isCorrect": true,
-          "why": "Đúng. Khấu hao năm = 960 / 8 = 120 triệu/năm. Sau 2 năm: Hao mòn lũy kế = 240 triệu; Giá trị còn lại = 960 - 240 = 720 triệu."
-        },
-        {
-          "key": "B",
           "text": "Hao mòn lũy kế = 120 triệu; Giá trị còn lại = 840 triệu.",
           "isCorrect": false,
           "why": "Sai. Mới tính khấu hao của 1 năm."
         },
         {
-          "key": "C",
-          "text": "Hao mòn lũy kế = 720 triệu; Giá trị còn lại = 240 triệu.",
-          "isCorrect": false,
-          "why": "Sai. Đảo ngược hai chỉ tiêu."
+          "key": "B",
+          "text": "Hao mòn lũy kế = 240 triệu; Giá trị còn lại = 720 triệu.",
+          "isCorrect": true,
+          "why": "Đúng. Khấu hao năm = 960 / 8 = 120 triệu/năm. Sau 2 năm: Hao mòn lũy kế = 240 triệu; Giá trị còn lại = 960 - 240 = 720 triệu."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "Hao mòn lũy kế = 960 triệu; Giá trị còn lại = 0 triệu.",
           "isCorrect": false,
           "why": "Sai. Sau 8 năm mới khấu hao hết."
+        },
+        {
+          "key": "D",
+          "text": "Hao mòn lũy kế = 720 triệu; Giá trị còn lại = 240 triệu.",
+          "isCorrect": false,
+          "why": "Sai. Đảo ngược hai chỉ tiêu."
         }
       ],
       "conclusion": "Giá trị còn lại = Nguyên giá - Giá trị hao mòn lũy kế (TK 214)."
@@ -394,9 +394,9 @@ window.QUIZ_SET_6 = {
       "options": [
         {
           "key": "A",
-          "text": "Lúc chi: Nợ 242 / Có 112 (36tr). Cuối T1: Nợ 641 / Có 242 (3tr).",
-          "isCorrect": true,
-          "why": "Đúng. Ghi nhận tài sản trả trước (TK 242) 36tr, sau đó mỗi tháng phân bổ 36/12 = 3tr vào chi phí bán hàng (641)."
+          "text": "Lúc chi: Nợ 3387 / Có 112 (36tr). Cuối T1: Nợ 641 / Có 3387 (3tr).",
+          "isCorrect": false,
+          "why": "Sai. TK 3387 là Doanh thu chưa thực hiện (bên nhận tiền trước), không phải Chi phí trả trước (242)."
         },
         {
           "key": "B",
@@ -406,9 +406,9 @@ window.QUIZ_SET_6 = {
         },
         {
           "key": "C",
-          "text": "Lúc chi: Nợ 3387 / Có 112 (36tr). Cuối T1: Nợ 641 / Có 3387 (3tr).",
-          "isCorrect": false,
-          "why": "Sai. TK 3387 là Doanh thu chưa thực hiện (bên nhận tiền trước), không phải Chi phí trả trước (242)."
+          "text": "Lúc chi: Nợ 242 / Có 112 (36tr). Cuối T1: Nợ 641 / Có 242 (3tr).",
+          "isCorrect": true,
+          "why": "Đúng. Ghi nhận tài sản trả trước (TK 242) 36tr, sau đó mỗi tháng phân bổ 36/12 = 3tr vào chi phí bán hàng (641)."
         },
         {
           "key": "D",
@@ -426,27 +426,27 @@ window.QUIZ_SET_6 = {
       "options": [
         {
           "key": "A",
-          "text": "Chi phí bị ghi THẤP hơn thực tế 5 triệu, Lợi nhuận và Tài sản bị ghi CAO hơn thực tế 5 triệu.",
-          "isCorrect": true,
-          "why": "Đúng. Quên Nợ 642 làm chi phí thiếu 5tr (LN cao giả 5tr); quên Có 242 làm Tài sản trả trước cao giả 5tr."
-        },
-        {
-          "key": "B",
-          "text": "Chi phí bị ghi CAO hơn thực tế 5 triệu, Tài sản giảm 5 triệu.",
-          "isCorrect": false,
-          "why": "Sai. Ngược hoàn toàn."
-        },
-        {
-          "key": "C",
           "text": "Không ảnh hưởng đến Lợi nhuận và Tài sản.",
           "isCorrect": false,
           "why": "Sai. Bút toán điều chỉnh ảnh hưởng cả BCKQKD lẫn BCĐKT."
         },
         {
-          "key": "D",
+          "key": "B",
           "text": "Nợ phải trả bị ghi thấp hơn 5 triệu.",
           "isCorrect": false,
           "why": "Sai. Bút toán không liên quan đến Nợ phải trả."
+        },
+        {
+          "key": "C",
+          "text": "Chi phí bị ghi CAO hơn thực tế 5 triệu, Tài sản giảm 5 triệu.",
+          "isCorrect": false,
+          "why": "Sai. Ngược hoàn toàn."
+        },
+        {
+          "key": "D",
+          "text": "Chi phí bị ghi THẤP hơn thực tế 5 triệu, Lợi nhuận và Tài sản bị ghi CAO hơn thực tế 5 triệu.",
+          "isCorrect": true,
+          "why": "Đúng. Quên Nợ 642 làm chi phí thiếu 5tr (LN cao giả 5tr); quên Có 242 làm Tài sản trả trước cao giả 5tr."
         }
       ],
       "conclusion": "Quên điều chỉnh chi phí trả trước = Tài sản cao giả + Chi phí thấp giả + Lợi nhuận cao giả."
@@ -464,9 +464,9 @@ window.QUIZ_SET_6 = {
         },
         {
           "key": "B",
-          "text": "Nợ TK 642: 8 triệu / Có TK 111: 8 triệu.",
+          "text": "Không ghi nhận gì cho đến khi có tiền trả.",
           "isCorrect": false,
-          "why": "Sai. Chưa chi tiền mặt nên không ghi Có 111."
+          "why": "Sai. Vi phạm nguyên tắc Cơ sở dồn tích."
         },
         {
           "key": "C",
@@ -476,9 +476,9 @@ window.QUIZ_SET_6 = {
         },
         {
           "key": "D",
-          "text": "Không ghi nhận gì cho đến khi có tiền trả.",
+          "text": "Nợ TK 642: 8 triệu / Có TK 111: 8 triệu.",
           "isCorrect": false,
-          "why": "Sai. Vi phạm nguyên tắc Cơ sở dồn tích."
+          "why": "Sai. Chưa chi tiền mặt nên không ghi Có 111."
         }
       ],
       "conclusion": "Chi phí đã phát sinh nhưng chưa trả tiền/chưa có hóa đơn: Nợ TK Chi phí / Có TK 335 (hoặc 334 đối với lương)."
@@ -490,27 +490,27 @@ window.QUIZ_SET_6 = {
       "options": [
         {
           "key": "A",
-          "text": "Chi phí và Nợ phải trả đều bị ghi THẤP hơn 30 triệu; Lợi nhuận bị ghi CAO hơn 30 triệu.",
-          "isCorrect": true,
-          "why": "Đúng. Quên Nợ 641 (chi phí thiếu 30tr &rarr; lợi nhuận cao 30tr) và quên Có 334 (nợ phải trả thiếu 30tr)."
-        },
-        {
-          "key": "B",
           "text": "Tài sản bị ghi cao hơn 30 triệu.",
           "isCorrect": false,
           "why": "Sai. Bút toán này không đụng đến tài khoản Tài sản."
         },
         {
-          "key": "C",
-          "text": "Doanh thu bị ghi thấp hơn 30 triệu.",
-          "isCorrect": false,
-          "why": "Sai. Không liên quan đến Doanh thu."
-        },
-        {
-          "key": "D",
+          "key": "B",
           "text": "Lợi nhuận bị ghi thấp hơn 30 triệu.",
           "isCorrect": false,
           "why": "Sai. Thiếu chi phí làm lợi nhuận bị phóng đại lên."
+        },
+        {
+          "key": "C",
+          "text": "Chi phí và Nợ phải trả đều bị ghi THẤP hơn 30 triệu; Lợi nhuận bị ghi CAO hơn 30 triệu.",
+          "isCorrect": true,
+          "why": "Đúng. Quên Nợ 641 (chi phí thiếu 30tr &rarr; lợi nhuận cao 30tr) và quên Có 334 (nợ phải trả thiếu 30tr)."
+        },
+        {
+          "key": "D",
+          "text": "Doanh thu bị ghi thấp hơn 30 triệu.",
+          "isCorrect": false,
+          "why": "Sai. Không liên quan đến Doanh thu."
         }
       ],
       "conclusion": "Quên chi phí phải trả = Chi phí thấp, Nợ phải trả thấp, Lợi nhuận & VCSH cao giả."
@@ -554,27 +554,27 @@ window.QUIZ_SET_6 = {
       "options": [
         {
           "key": "A",
-          "text": "Tài sản ngắn hạn.",
-          "isCorrect": false,
-          "why": "Sai. Dù công ty đã thu tiền, nhưng TK 3387 phản ánh nghĩa vụ phải cung cấp dịch vụ."
-        },
-        {
-          "key": "B",
           "text": "Nợ phải trả.",
           "isCorrect": true,
           "why": "Đúng. TK 3387 thuộc loại 3 (Nợ phải trả) vì doanh nghiệp còn nợ khách hàng nghĩa vụ giao dịch vụ tương ứng số tiền đã thu trước."
         },
         {
-          "key": "C",
+          "key": "B",
           "text": "Doanh thu thuần.",
           "isCorrect": false,
           "why": "Sai. TK 3387 nằm trên BCĐKT, chưa phải doanh thu trên BCKQKD."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "Vốn chủ sở hữu.",
           "isCorrect": false,
           "why": "Sai. Không phải vốn góp hay lợi nhuận."
+        },
+        {
+          "key": "D",
+          "text": "Tài sản ngắn hạn.",
+          "isCorrect": false,
+          "why": "Sai. Dù công ty đã thu tiền, nhưng TK 3387 phản ánh nghĩa vụ phải cung cấp dịch vụ."
         }
       ],
       "conclusion": "TK 3387 là Nợ phải trả; chỉ khi dịch vụ được thực hiện mới chuyển dần sang TK 511."
@@ -592,21 +592,21 @@ window.QUIZ_SET_6 = {
         },
         {
           "key": "B",
-          "text": "Tài sản thấp hơn thực tế 15 triệu.",
-          "isCorrect": false,
-          "why": "Sai. Không ảnh hưởng Tài sản."
-        },
-        {
-          "key": "C",
           "text": "Doanh thu cao hơn thực tế 15 triệu.",
           "isCorrect": false,
           "why": "Sai. Ngược lại, doanh thu bị ghi thiếu."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "Nợ phải trả thấp hơn thực tế 15 triệu.",
           "isCorrect": false,
           "why": "Sai. Ngược lại, nợ phải trả chưa được giảm trừ."
+        },
+        {
+          "key": "D",
+          "text": "Tài sản thấp hơn thực tế 15 triệu.",
+          "isCorrect": false,
+          "why": "Sai. Không ảnh hưởng Tài sản."
         }
       ],
       "conclusion": "Quên kết chuyển 3387 &rarr; 511: Nợ cao giả, Doanh thu & Lợi nhuận thấp giả."
@@ -618,27 +618,27 @@ window.QUIZ_SET_6 = {
       "options": [
         {
           "key": "A",
-          "text": "Nợ TK 632 / Có TK 911.",
-          "isCorrect": false,
-          "why": "Sai. TK 632 tăng ghi Nợ, kết chuyển phải ghi Có TK 632."
-        },
-        {
-          "key": "B",
           "text": "Nợ TK 911 / Có TK 632.",
           "isCorrect": true,
           "why": "Đúng. Toàn bộ các tài khoản chi phí (632, 635, 641, 642, 811, 821) đều kết chuyển sang bên Nợ TK 911."
         },
         {
-          "key": "C",
-          "text": "Nợ TK 421 / Có TK 632.",
+          "key": "B",
+          "text": "Nợ TK 632 / Có TK 911.",
           "isCorrect": false,
-          "why": "Sai. Phải đi qua TK trung gian 911, không kết chuyển thẳng sang 421."
+          "why": "Sai. TK 632 tăng ghi Nợ, kết chuyển phải ghi Có TK 632."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "Nợ TK 156 / Có TK 632.",
           "isCorrect": false,
           "why": "Sai. Đó là nghiệp vụ hàng bán bị trả lại nhập kho, không phải kết chuyển cuối kỳ."
+        },
+        {
+          "key": "D",
+          "text": "Nợ TK 421 / Có TK 632.",
+          "isCorrect": false,
+          "why": "Sai. Phải đi qua TK trung gian 911, không kết chuyển thẳng sang 421."
         }
       ],
       "conclusion": "Tất cả chi phí kết chuyển về bên Nợ TK 911: Nợ 911 / Có 632, 635, 641, 642, 811, 821."
@@ -650,9 +650,9 @@ window.QUIZ_SET_6 = {
       "options": [
         {
           "key": "A",
-          "text": "Nợ 821 / Có 3334: 9.950 và Nợ 911 / Có 821: 9.950.",
-          "isCorrect": true,
-          "why": "Đúng. LNTT = 300.000 - 250.250 = 49.750. Thuế TNDN = 49.750 x 20% = 9.950."
+          "text": "Nợ 3334 / Có 821: 9.950.",
+          "isCorrect": false,
+          "why": "Sai. Đảo ngược Nợ/Có."
         },
         {
           "key": "B",
@@ -662,9 +662,9 @@ window.QUIZ_SET_6 = {
         },
         {
           "key": "C",
-          "text": "Nợ 3334 / Có 821: 9.950.",
-          "isCorrect": false,
-          "why": "Sai. Đảo ngược Nợ/Có."
+          "text": "Nợ 821 / Có 3334: 9.950 và Nợ 911 / Có 821: 9.950.",
+          "isCorrect": true,
+          "why": "Đúng. LNTT = 300.000 - 250.250 = 49.750. Thuế TNDN = 49.750 x 20% = 9.950."
         },
         {
           "key": "D",
@@ -682,15 +682,15 @@ window.QUIZ_SET_6 = {
       "options": [
         {
           "key": "A",
-          "text": "Nợ TK 911: 39.800 / Có TK 421: 39.800.",
-          "isCorrect": true,
-          "why": "Đúng. LNST = 49.750 - 9.950 = 39.800. Vì có lãi nên ghi tăng VCSH (Có 421) và khóa TK 911 (Nợ 911)."
-        },
-        {
-          "key": "B",
           "text": "Nợ TK 421: 39.800 / Có TK 911: 39.800.",
           "isCorrect": false,
           "why": "Sai. Bút toán này chỉ dùng khi doanh nghiệp bị lỗ."
+        },
+        {
+          "key": "B",
+          "text": "Nợ TK 911: 39.800 / Có TK 411: 39.800.",
+          "isCorrect": false,
+          "why": "Sai. Lãi kết chuyển vào TK 421 (LN chưa phân phối), không đưa thẳng vào vốn góp 411."
         },
         {
           "key": "C",
@@ -700,9 +700,9 @@ window.QUIZ_SET_6 = {
         },
         {
           "key": "D",
-          "text": "Nợ TK 911: 39.800 / Có TK 411: 39.800.",
-          "isCorrect": false,
-          "why": "Sai. Lãi kết chuyển vào TK 421 (LN chưa phân phối), không đưa thẳng vào vốn góp 411."
+          "text": "Nợ TK 911: 39.800 / Có TK 421: 39.800.",
+          "isCorrect": true,
+          "why": "Đúng. LNST = 49.750 - 9.950 = 39.800. Vì có lãi nên ghi tăng VCSH (Có 421) và khóa TK 911 (Nợ 911)."
         }
       ],
       "conclusion": "Kết chuyển Lãi sau thuế: Nợ TK 911 / Có TK 421."
@@ -714,27 +714,27 @@ window.QUIZ_SET_6 = {
       "options": [
         {
           "key": "A",
-          "text": "Nợ TK 911 / Có TK 521: 15 triệu.",
-          "isCorrect": false,
-          "why": "Sai. TK 521 không kết chuyển thẳng sang 911 mà phải kết chuyển sang giảm TK 511 trước."
-        },
-        {
-          "key": "B",
-          "text": "Nợ TK 511 / Có TK 521: 15 triệu.",
-          "isCorrect": true,
-          "why": "Đúng. Bước 1a trong quy trình xác định KQKD: kết chuyển giảm trừ doanh thu vào TK 511 để xác định Doanh thu thuần."
-        },
-        {
-          "key": "C",
           "text": "Nợ TK 521 / Có TK 511: 15 triệu.",
           "isCorrect": false,
           "why": "Sai. Đảo ngược Nợ/Có."
         },
         {
-          "key": "D",
+          "key": "B",
           "text": "Nợ TK 641 / Có TK 521: 15 triệu.",
           "isCorrect": false,
           "why": "Sai. Chiết khấu thương mại giảm trừ doanh thu, không chuyển vào chi phí bán hàng."
+        },
+        {
+          "key": "C",
+          "text": "Nợ TK 911 / Có TK 521: 15 triệu.",
+          "isCorrect": false,
+          "why": "Sai. TK 521 không kết chuyển thẳng sang 911 mà phải kết chuyển sang giảm TK 511 trước."
+        },
+        {
+          "key": "D",
+          "text": "Nợ TK 511 / Có TK 521: 15 triệu.",
+          "isCorrect": true,
+          "why": "Đúng. Bước 1a trong quy trình xác định KQKD: kết chuyển giảm trừ doanh thu vào TK 511 để xác định Doanh thu thuần."
         }
       ],
       "conclusion": "Bước 1a: Nợ 511 / Có 521. Bước 1b: Nợ 511 (phần DT thuần) / Có 911."
@@ -746,27 +746,27 @@ window.QUIZ_SET_6 = {
       "options": [
         {
           "key": "A",
-          "text": "Doanh nghiệp kinh doanh có LÃI (lợi nhuận dương).",
+          "text": "Kế toán đã ghi sai sổ.",
+          "isCorrect": false,
+          "why": "Sai. Chênh lệch này hoàn toàn bình thường vì đại diện cho lãi/lỗ."
+        },
+        {
+          "key": "B",
+          "text": "Doanh nghiệp kinh doanh có lãi.",
           "isCorrect": true,
           "why": "Đúng. Bên Có TK 911 tập hợp Doanh thu/Thu nhập; bên Nợ tập hợp Chi phí (gồm thuế). Có > Nợ tức là Tổng DT > Tổng CP &rarr; Có lãi."
         },
         {
-          "key": "B",
+          "key": "C",
           "text": "Doanh nghiệp kinh doanh bị LỖ.",
           "isCorrect": false,
           "why": "Sai. Nợ > Có mới là bị lỗ."
         },
         {
-          "key": "C",
+          "key": "D",
           "text": "Doanh nghiệp hòa vốn.",
           "isCorrect": false,
           "why": "Sai. Có = Nợ mới là hòa vốn."
-        },
-        {
-          "key": "D",
-          "text": "Kế toán đã ghi sai sổ.",
-          "isCorrect": false,
-          "why": "Sai. Chênh lệch này hoàn toàn bình thường vì đại diện cho lãi/lỗ."
         }
       ],
       "conclusion": "Trên TK 911: Có > Nợ = LÃI | Nợ > Có = LỖ | Có = Nợ = HÒA VỐN."
@@ -778,25 +778,25 @@ window.QUIZ_SET_6 = {
       "options": [
         {
           "key": "A",
-          "text": "Khóa sổ &rarr; Lập Bảng cân đối tài khoản &rarr; Lập BCKQHĐKD &amp; BCĐKT.",
+          "text": "Khóa sổ → Lập Bảng cân đối tài khoản → Lập BCKQHĐKD & BCĐKT.",
           "isCorrect": true,
           "why": "Đúng. Sau khi ghi sổ và kết chuyển điều chỉnh, kế toán khóa sổ, lập Bảng cân đối tài khoản để kiểm tra Nợ = Có, rồi mới lập BCTC."
         },
         {
           "key": "B",
-          "text": "Lập BCĐKT &rarr; Mở sổ &rarr; Khóa sổ.",
+          "text": "Lập BCĐKT → Mở sổ → Khóa sổ.",
           "isCorrect": false,
           "why": "Sai. Ngược trình tự."
         },
         {
           "key": "C",
-          "text": "Lập BCKQHĐKD &rarr; Ghi sổ Nhật ký chung &rarr; Lập chứng từ.",
+          "text": "Lập BCKQHĐKD → Ghi sổ Nhật ký chung → Lập chứng từ.",
           "isCorrect": false,
           "why": "Sai. Ngược hoàn toàn."
         },
         {
           "key": "D",
-          "text": "Mở sổ &rarr; Lập BCTC &rarr; Khóa sổ.",
+          "text": "Mở sổ → Lập BCTC → Khóa sổ.",
           "isCorrect": false,
           "why": "Sai. Bỏ qua bước ghi sổ và kiểm tra đối chiếu."
         }
@@ -848,9 +848,9 @@ window.QUIZ_SET_6 = {
         },
         {
           "key": "B",
-          "text": "Lợi nhuận sau thuế chưa phân phối (mục Vốn chủ sở hữu).",
-          "isCorrect": true,
-          "why": "Đúng. Qua bút toán Nợ 911 / Có 421, lợi nhuận sau thuế được chuyển thẳng sang làm tăng chỉ tiêu LNST chưa phân phối trên BCĐKT."
+          "text": "Phải trả người bán.",
+          "isCorrect": false,
+          "why": "Sai. Không liên kết trực tiếp."
         },
         {
           "key": "C",
@@ -860,9 +860,9 @@ window.QUIZ_SET_6 = {
         },
         {
           "key": "D",
-          "text": "Phải trả người bán.",
-          "isCorrect": false,
-          "why": "Sai. Không liên kết trực tiếp."
+          "text": "Lợi nhuận sau thuế chưa phân phối.",
+          "isCorrect": true,
+          "why": "Đúng. Qua bút toán Nợ 911 / Có 421, lợi nhuận sau thuế được chuyển thẳng sang làm tăng chỉ tiêu LNST chưa phân phối trên BCĐKT."
         }
       ],
       "conclusion": "LNST (BCKQKD) &rarr; LNST chưa phân phối (BCĐKT)."
@@ -874,27 +874,27 @@ window.QUIZ_SET_6 = {
       "options": [
         {
           "key": "A",
-          "text": "Chỉ tiêu Tiền và tương đương tiền (số cuối kỳ) trên Bảng cân đối kế toán.",
-          "isCorrect": true,
-          "why": "Đúng. BCLCTT giải thích sự biến động từ số dư tiền đầu kỳ đến số dư tiền cuối kỳ trình bày trên BCĐKT."
-        },
-        {
-          "key": "B",
           "text": "Chỉ tiêu Doanh thu thuần trên BCKQHĐKD.",
           "isCorrect": false,
           "why": "Sai. Doanh thu có thể bao gồm bán chịu chưa thu tiền."
         },
         {
-          "key": "C",
-          "text": "Chỉ tiêu Lợi nhuận trước thuế trên BCKQHĐKD.",
-          "isCorrect": false,
-          "why": "Sai. Hai chỉ tiêu khác hẳn bản chất."
-        },
-        {
-          "key": "D",
+          "key": "B",
           "text": "Tổng Tài sản trên BCĐKT.",
           "isCorrect": false,
           "why": "Sai. Tiền chỉ là một bộ phận của Tổng Tài sản."
+        },
+        {
+          "key": "C",
+          "text": "Chỉ tiêu Tiền và tương đương tiền số cuối kỳ trên Bảng cân đối kế toán.",
+          "isCorrect": true,
+          "why": "Đúng. BCLCTT giải thích sự biến động từ số dư tiền đầu kỳ đến số dư tiền cuối kỳ trình bày trên BCĐKT."
+        },
+        {
+          "key": "D",
+          "text": "Chỉ tiêu Lợi nhuận trước thuế trên BCKQHĐKD.",
+          "isCorrect": false,
+          "why": "Sai. Hai chỉ tiêu khác hẳn bản chất."
         }
       ],
       "conclusion": "Tiền cuối kỳ (BCLCTT) = Tiền và tương đương tiền cuối kỳ (BCĐKT)."
@@ -912,15 +912,15 @@ window.QUIZ_SET_6 = {
         },
         {
           "key": "B",
-          "text": "Hoạt động đầu tư.",
-          "isCorrect": true,
-          "why": "Đúng. Tiền chi mua sắm, xây dựng TSCĐ hoặc tiền thu thanh lý TSCĐ thuộc luồng tiền từ Hoạt động đầu tư."
-        },
-        {
-          "key": "C",
           "text": "Hoạt động tài chính.",
           "isCorrect": false,
           "why": "Sai. Hoạt động tài chính liên quan đến vốn chủ sở hữu và đi vay/trả nợ vay."
+        },
+        {
+          "key": "C",
+          "text": "Hoạt động đầu tư.",
+          "isCorrect": true,
+          "why": "Đúng. Tiền chi mua sắm, xây dựng TSCĐ hoặc tiền thu thanh lý TSCĐ thuộc luồng tiền từ Hoạt động đầu tư."
         },
         {
           "key": "D",
@@ -938,15 +938,15 @@ window.QUIZ_SET_6 = {
       "options": [
         {
           "key": "A",
-          "text": "Hoạt động kinh doanh.",
-          "isCorrect": false,
-          "why": "Sai. Đi vay và góp vốn không phải bán hàng."
-        },
-        {
-          "key": "B",
           "text": "Hoạt động đầu tư.",
           "isCorrect": false,
           "why": "Sai. Hoạt động đầu tư là mua/bán TSCĐ và đầu tư tài chính."
+        },
+        {
+          "key": "B",
+          "text": "Hoạt động khác.",
+          "isCorrect": false,
+          "why": "Sai. Không có mục Hoạt động khác trên BCLCTT."
         },
         {
           "key": "C",
@@ -956,9 +956,9 @@ window.QUIZ_SET_6 = {
         },
         {
           "key": "D",
-          "text": "Hoạt động khác.",
+          "text": "Hoạt động kinh doanh.",
           "isCorrect": false,
-          "why": "Sai. Không có mục Hoạt động khác trên BCLCTT."
+          "why": "Sai. Đi vay và góp vốn không phải bán hàng."
         }
       ],
       "conclusion": "Đi vay/trả nợ gốc/nhận góp vốn/trả cổ tức &rarr; Hoạt động tài chính."
@@ -970,27 +970,27 @@ window.QUIZ_SET_6 = {
       "options": [
         {
           "key": "A",
-          "text": "Ghi số âm bằng cách đặt trong dấu ngoặc đơn, ví dụ (50.000.000).",
-          "isCorrect": true,
-          "why": "Đúng. Tiền thu vào ghi số dương bình thường; tiền chi ra ghi số âm trong ngoặc đơn."
-        },
-        {
-          "key": "B",
-          "text": "Ghi số dương giống hệt tiền thu vào.",
-          "isCorrect": false,
-          "why": "Sai. Sẽ không phân biệt được dòng vào và dòng ra."
-        },
-        {
-          "key": "C",
           "text": "Không ghi trên báo cáo.",
           "isCorrect": false,
           "why": "Sai. Phải ghi đầy đủ cả thu và chi."
         },
         {
-          "key": "D",
+          "key": "B",
           "text": "Ghi bằng mực xanh lá.",
           "isCorrect": false,
           "why": "Sai. Chuẩn trình bày là đặt trong ngoặc đơn."
+        },
+        {
+          "key": "C",
+          "text": "Ghi số âm bằng cách đặt trong dấu ngoặc đơn.",
+          "isCorrect": true,
+          "why": "Đúng. Tiền thu vào ghi số dương bình thường; tiền chi ra ghi số âm trong ngoặc đơn."
+        },
+        {
+          "key": "D",
+          "text": "Ghi số dương giống hệt tiền thu vào.",
+          "isCorrect": false,
+          "why": "Sai. Sẽ không phân biệt được dòng vào và dòng ra."
         }
       ],
       "conclusion": "Quy ước BCLCTT: Tiền vào = số dương; Tiền ra = số âm đặt trong ngoặc đơn ( )."
@@ -1002,27 +1002,27 @@ window.QUIZ_SET_6 = {
       "options": [
         {
           "key": "A",
-          "text": "Thông tin ngành nghề, chính sách kế toán áp dụng và giải trình chi tiết các chỉ tiêu trên BCĐKT, BCKQHĐKD.",
-          "isCorrect": true,
-          "why": "Đúng. Thuyết minh giúp người đọc hiểu rõ cách doanh nghiệp lập số liệu (ví dụ phương pháp tính giá xuất kho, phương pháp khấu hao)."
-        },
-        {
-          "key": "B",
           "text": "Chỉ duy nhất chữ ký của Giám đốc.",
           "isCorrect": false,
           "why": "Sai. Thuyết minh chứa rất nhiều giải trình định tính và định lượng."
         },
         {
-          "key": "C",
-          "text": "Danh sách toàn bộ khách hàng mua lẻ hàng ngày.",
-          "isCorrect": false,
-          "why": "Sai. Không liệt kê hóa đơn lẻ từng ngày."
+          "key": "B",
+          "text": "Thông tin ngành nghề, chính sách kế toán áp dụng và giải trình chi tiết các chỉ tiêu trên BCĐKT, BCKQHĐKD.",
+          "isCorrect": true,
+          "why": "Đúng. Thuyết minh giúp người đọc hiểu rõ cách doanh nghiệp lập số liệu (ví dụ phương pháp tính giá xuất kho, phương pháp khấu hao)."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "Kế hoạch quảng cáo bí mật 5 năm tới.",
           "isCorrect": false,
           "why": "Sai. Không phải nội dung bắt buộc của B09-DN."
+        },
+        {
+          "key": "D",
+          "text": "Danh sách toàn bộ khách hàng mua lẻ hàng ngày.",
+          "isCorrect": false,
+          "why": "Sai. Không liệt kê hóa đơn lẻ từng ngày."
         }
       ],
       "conclusion": "Thuyết minh BCTC là phần \"giải nghĩa chi tiết\" cho 3 báo cáo số liệu phía trên."
@@ -1034,9 +1034,9 @@ window.QUIZ_SET_6 = {
       "options": [
         {
           "key": "A",
-          "text": "Tính thích hợp và Trình bày trung thực.",
-          "isCorrect": true,
-          "why": "Đúng. Slide Chương 5 nêu rõ 2 đặc điểm chất lượng cơ bản là Tính thích hợp và Trình bày trung thực; 4 đặc điểm bổ sung là So sánh được, Kiểm chứng được, Kịp thời và Dễ hiểu."
+          "text": "Tính ngắn gọn và Không cần kiểm chứng.",
+          "isCorrect": false,
+          "why": "Sai. Thông tin BCTC bắt buộc phải kiểm chứng được."
         },
         {
           "key": "B",
@@ -1046,9 +1046,9 @@ window.QUIZ_SET_6 = {
         },
         {
           "key": "C",
-          "text": "Tính ngắn gọn và Không cần kiểm chứng.",
-          "isCorrect": false,
-          "why": "Sai. Thông tin BCTC bắt buộc phải kiểm chứng được."
+          "text": "Tính thích hợp và Trình bày trung thực.",
+          "isCorrect": true,
+          "why": "Đúng. Slide Chương 5 nêu rõ 2 đặc điểm chất lượng cơ bản là Tính thích hợp và Trình bày trung thực; 4 đặc điểm bổ sung là So sánh được, Kiểm chứng được, Kịp thời và Dễ hiểu."
         },
         {
           "key": "D",
@@ -1066,27 +1066,27 @@ window.QUIZ_SET_6 = {
       "options": [
         {
           "key": "A",
-          "text": "Bảng cân đối kế toán (thời điểm) và Báo cáo KQHĐKD (thời kỳ).",
-          "isCorrect": true,
-          "why": "Đúng. BCĐKT giống \"tấm ảnh chụp\" tại 1 ngày cụ thể (vd 31/12); BCKQKD giống \"đoạn video\" ghi lại doanh thu/chi phí cả một giai đoạn."
-        },
-        {
-          "key": "B",
-          "text": "Báo cáo KQHĐKD (thời điểm) và Bảng CĐKT (thời kỳ).",
-          "isCorrect": false,
-          "why": "Sai. Bị đảo ngược."
-        },
-        {
-          "key": "C",
           "text": "Cả hai đều là báo cáo thời điểm.",
           "isCorrect": false,
           "why": "Sai. BCKQKD phản ánh cả một thời kỳ."
         },
         {
-          "key": "D",
+          "key": "B",
           "text": "Cả hai đều là báo cáo thời kỳ.",
           "isCorrect": false,
           "why": "Sai. BCĐKT phản ánh tại một thời điểm."
+        },
+        {
+          "key": "C",
+          "text": "Báo cáo KQHĐKD (thời điểm) và Bảng CĐKT (thời kỳ).",
+          "isCorrect": false,
+          "why": "Sai. Bị đảo ngược."
+        },
+        {
+          "key": "D",
+          "text": "Bảng cân đối kế toán (thời điểm) và Báo cáo KQHĐKD (thời kỳ).",
+          "isCorrect": true,
+          "why": "Đúng. BCĐKT giống \"tấm ảnh chụp\" tại 1 ngày cụ thể (vd 31/12); BCKQKD giống \"đoạn video\" ghi lại doanh thu/chi phí cả một giai đoạn."
         }
       ],
       "conclusion": "Mẹo nhớ: \"Tại ngày...\" = BCĐKT (thời điểm). \"Từ ngày... đến ngày... / Năm...\" = BCKQKD & BCLCTT (thời kỳ)."
@@ -1098,15 +1098,15 @@ window.QUIZ_SET_6 = {
       "options": [
         {
           "key": "A",
-          "text": "Vì BCKQHĐKD lập theo cơ sở dồn tích (bán chịu đã ghi doanh thu nhưng chưa thu tiền, hoặc chi tiền mua hàng tồn kho/TSCĐ chưa tính hết vào chi phí).",
+          "text": "Vì BCKQHĐKD lập theo cơ sở dồn tích, không trùng với thời điểm thu chi tiền.",
           "isCorrect": true,
           "why": "Đúng. Doanh thu không đồng nghĩa với tiền thu ngay, và nhiều khoản chi tiền chưa phải là chi phí kỳ đó."
         },
         {
           "key": "B",
-          "text": "Vì BCKQHĐKD luôn bị sai.",
+          "text": "Vì kế toán quên cộng tiền mặt vào doanh thu.",
           "isCorrect": false,
-          "why": "Sai. Đây là hiện tượng kinh tế hoàn toàn bình thường."
+          "why": "Sai. Tiền mặt không bao giờ cộng vào doanh thu."
         },
         {
           "key": "C",
@@ -1116,9 +1116,9 @@ window.QUIZ_SET_6 = {
         },
         {
           "key": "D",
-          "text": "Vì kế toán quên cộng tiền mặt vào doanh thu.",
+          "text": "Vì BCKQHĐKD luôn bị sai.",
           "isCorrect": false,
-          "why": "Sai. Tiền mặt không bao giờ cộng vào doanh thu."
+          "why": "Sai. Đây là hiện tượng kinh tế hoàn toàn bình thường."
         }
       ],
       "conclusion": "Lợi nhuận (dồn tích) ≠ Tiền mặt (thực thu thực chi). Do đó phải đọc cả BCKQKD lẫn BCLCTT."
@@ -1130,27 +1130,27 @@ window.QUIZ_SET_6 = {
       "options": [
         {
           "key": "A",
-          "text": "200 triệu đồng.",
-          "isCorrect": true,
-          "why": "Đúng. Tổng DT = 1.000 + 50 = 1.050tr. Tổng CP = 600 + 120 + 130 = 850tr. LNTT = 1.050 - 850 = 200tr."
-        },
-        {
-          "key": "B",
           "text": "160 triệu đồng.",
           "isCorrect": false,
           "why": "Sai. 160 triệu là Lợi nhuận SAU thuế (200 x 80%)."
         },
         {
-          "key": "C",
-          "text": "150 triệu đồng.",
-          "isCorrect": false,
-          "why": "Sai. Quên cộng DT tài chính 50 triệu."
-        },
-        {
-          "key": "D",
+          "key": "B",
           "text": "450 triệu đồng.",
           "isCorrect": false,
           "why": "Sai. Quên trừ CPBH và CPQLDN."
+        },
+        {
+          "key": "C",
+          "text": "200 triệu đồng.",
+          "isCorrect": true,
+          "why": "Đúng. Tổng DT = 1.000 + 50 = 1.050tr. Tổng CP = 600 + 120 + 130 = 850tr. LNTT = 1.050 - 850 = 200tr."
+        },
+        {
+          "key": "D",
+          "text": "150 triệu đồng.",
+          "isCorrect": false,
+          "why": "Sai. Quên cộng DT tài chính 50 triệu."
         }
       ],
       "conclusion": "LNTT = (511 + 515) - (632 + 641 + 642) = 1.050 - 850 = 200 triệu."
@@ -1194,27 +1194,27 @@ window.QUIZ_SET_6 = {
       "options": [
         {
           "key": "A",
-          "text": "Tất cả đều bằng 0 (không có số dư cuối kỳ).",
-          "isCorrect": true,
-          "why": "Đúng. Các tài khoản doanh thu, chi phí và XĐKQKD đều được khóa sổ về 0 để sẵn sàng cho kỳ kế toán tiếp theo."
-        },
-        {
-          "key": "B",
           "text": "Bằng tổng doanh thu trong kỳ.",
           "isCorrect": false,
           "why": "Sai. Không giữ số dư sang kỳ sau."
         },
         {
-          "key": "C",
+          "key": "B",
           "text": "Bằng lợi nhuận sau thuế.",
           "isCorrect": false,
           "why": "Sai. Lợi nhuận sau thuế nằm ở TK 421 (không nằm ở 911)."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "Bằng tổng tài sản.",
           "isCorrect": false,
           "why": "Sai. Không liên quan."
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều bằng 0.",
+          "isCorrect": true,
+          "why": "Đúng. Các tài khoản doanh thu, chi phí và XĐKQKD đều được khóa sổ về 0 để sẵn sàng cho kỳ kế toán tiếp theo."
         }
       ],
       "conclusion": "Loại 5, 6, 7, 8, 9 luôn có số dư cuối kỳ = 0 sau khi khóa sổ."
@@ -1232,21 +1232,21 @@ window.QUIZ_SET_6 = {
         },
         {
           "key": "B",
-          "text": "Các tài khoản Doanh thu và Chi phí (loại 5 đến loại 8).",
-          "isCorrect": false,
-          "why": "Sai. Doanh thu và Chi phí không có số dư đầu kỳ."
-        },
-        {
-          "key": "C",
           "text": "Tài khoản Xác định KQKD (loại 9).",
           "isCorrect": false,
           "why": "Sai. TK 911 không có số dư đầu kỳ."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "Tất cả tài khoản từ loại 1 đến loại 9.",
           "isCorrect": false,
           "why": "Sai. Loại 5 đến 9 bắt đầu kỳ mới từ số 0."
+        },
+        {
+          "key": "D",
+          "text": "Các tài khoản Doanh thu và Chi phí (loại 5 đến loại 8).",
+          "isCorrect": false,
+          "why": "Sai. Doanh thu và Chi phí không có số dư đầu kỳ."
         }
       ],
       "conclusion": "Đầu kỳ: Loại 1-4 nhận số dư từ BCĐKT kỳ trước; Loại 5-9 mở sổ với số dư bằng 0."
@@ -1258,27 +1258,27 @@ window.QUIZ_SET_6 = {
       "options": [
         {
           "key": "A",
-          "text": "Tập hợp Chi phí bán hàng sang bên Nợ TK 911 để xác định lãi/lỗ và đưa số dư TK 641 về 0.",
-          "isCorrect": true,
-          "why": "Đúng. Trong kỳ TK 641 ghi Nợ; cuối kỳ ghi Có 641 để khóa sổ TK 641 và chuyển giá trị sang TK 911."
-        },
-        {
-          "key": "B",
           "text": "Ghi nhận tăng thêm chi phí bán hàng phát sinh mới.",
           "isCorrect": false,
           "why": "Sai. Chi phí phát sinh mới ghi Nợ TK 641."
         },
         {
-          "key": "C",
-          "text": "Chi tiền mặt trả lương nhân viên bán hàng.",
-          "isCorrect": false,
-          "why": "Sai. Trả lương ghi Có 111/112, không ghi 911."
+          "key": "B",
+          "text": "Tập hợp Chi phí bán hàng sang bên Nợ TK 911 để xác định lãi/lỗ và đưa số dư TK 641 về 0.",
+          "isCorrect": true,
+          "why": "Đúng. Trong kỳ TK 641 ghi Nợ; cuối kỳ ghi Có 641 để khóa sổ TK 641 và chuyển giá trị sang TK 911."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "Tăng vốn chủ sở hữu trực tiếp.",
           "isCorrect": false,
           "why": "Sai. Chi phí làm giảm kết quả kinh doanh, không làm tăng VCSH."
+        },
+        {
+          "key": "D",
+          "text": "Chi tiền mặt trả lương nhân viên bán hàng.",
+          "isCorrect": false,
+          "why": "Sai. Trả lương ghi Có 111/112, không ghi 911."
         }
       ],
       "conclusion": "Kết chuyển chi phí sang 911 vừa giúp tính lãi/lỗ vừa giúp khóa sổ các TK chi phí về 0."
@@ -1290,9 +1290,9 @@ window.QUIZ_SET_6 = {
       "options": [
         {
           "key": "A",
-          "text": "Nợ TK 334: 50tr / Có TK 112: 50tr.",
-          "isCorrect": true,
-          "why": "Đúng. Chi phí đã ghi vào tháng 2 (Nợ 641, 642 / Có 334). Ngày 05/03 chỉ là thanh toán nợ lương nên ghi Nợ 334 / Có 112."
+          "text": "Nợ TK 112: 50tr / Có TK 334: 50tr.",
+          "isCorrect": false,
+          "why": "Sai. Đảo ngược Nợ/Có."
         },
         {
           "key": "B",
@@ -1302,9 +1302,9 @@ window.QUIZ_SET_6 = {
         },
         {
           "key": "C",
-          "text": "Nợ TK 112: 50tr / Có TK 334: 50tr.",
-          "isCorrect": false,
-          "why": "Sai. Đảo ngược Nợ/Có."
+          "text": "Nợ TK 334: 50tr / Có TK 112: 50tr.",
+          "isCorrect": true,
+          "why": "Đúng. Chi phí đã ghi vào tháng 2 (Nợ 641, 642 / Có 334). Ngày 05/03 chỉ là thanh toán nợ lương nên ghi Nợ 334 / Có 112."
         },
         {
           "key": "D",
@@ -1322,15 +1322,15 @@ window.QUIZ_SET_6 = {
       "options": [
         {
           "key": "A",
-          "text": "Năm 2026.",
-          "isCorrect": false,
-          "why": "Sai. Mới ký hợp đồng chưa giao hàng, chưa chuyển giao rủi ro và lợi ích của hàng hóa nên chưa được ghi doanh thu."
-        },
-        {
-          "key": "B",
           "text": "Năm 2027.",
           "isCorrect": true,
           "why": "Đúng. Chỉ khi hàng hóa đã được giao và chuyển giao quyền sở hữu cho người mua (05/01/2027) mới đủ điều kiện ghi nhận doanh thu."
+        },
+        {
+          "key": "B",
+          "text": "Không ghi nhận ở năm nào.",
+          "isCorrect": false,
+          "why": "Sai. Phải ghi nhận vào năm 2027 khi giao hàng."
         },
         {
           "key": "C",
@@ -1340,9 +1340,9 @@ window.QUIZ_SET_6 = {
         },
         {
           "key": "D",
-          "text": "Không ghi nhận ở năm nào.",
+          "text": "Năm 2026.",
           "isCorrect": false,
-          "why": "Sai. Phải ghi nhận vào năm 2027 khi giao hàng."
+          "why": "Sai. Mới ký hợp đồng chưa giao hàng, chưa chuyển giao rủi ro và lợi ích của hàng hóa nên chưa được ghi doanh thu."
         }
       ],
       "conclusion": "Ký hợp đồng chưa tạo ra doanh thu; thời điểm chuyển giao hàng hóa/hoàn thành dịch vụ mới ghi doanh thu."
@@ -1354,27 +1354,27 @@ window.QUIZ_SET_6 = {
       "options": [
         {
           "key": "A",
-          "text": "Tiền bán hàng hóa tại siêu thị.",
-          "isCorrect": false,
-          "why": "Sai. Đây là TK 511."
-        },
-        {
-          "key": "B",
-          "text": "Lãi tiền gửi tiết kiệm tại ngân hàng.",
-          "isCorrect": false,
-          "why": "Sai. Đây là TK 515."
-        },
-        {
-          "key": "C",
           "text": "Tiền thu từ thanh lý xe ô tô cũ của công ty.",
           "isCorrect": true,
           "why": "Đúng. Thanh lý TSCĐ là thu nhập bất thường ngoài hoạt động kinh doanh chính nên ghi TK 711."
         },
         {
-          "key": "D",
+          "key": "B",
           "text": "Tiền khách hàng đặt cọc chưa giao hàng.",
           "isCorrect": false,
           "why": "Sai. Đây là Nợ phải trả (Có TK 131), không phải thu nhập."
+        },
+        {
+          "key": "C",
+          "text": "Tiền bán hàng hóa tại siêu thị.",
+          "isCorrect": false,
+          "why": "Sai. Đây là TK 511."
+        },
+        {
+          "key": "D",
+          "text": "Lãi tiền gửi tiết kiệm tại ngân hàng.",
+          "isCorrect": false,
+          "why": "Sai. Đây là TK 515."
         }
       ],
       "conclusion": "Thanh lý TSCĐ, bồi thường/phạt thu được &rarr; TK 711."
@@ -1386,27 +1386,27 @@ window.QUIZ_SET_6 = {
       "options": [
         {
           "key": "A",
+          "text": "TK 635 (Chi phí tài chính).",
+          "isCorrect": false,
+          "why": "Sai. Không phải chi phí tài chính."
+        },
+        {
+          "key": "B",
           "text": "TK 811 (Chi phí khác).",
           "isCorrect": true,
           "why": "Đúng. Các chi phí phát sinh trực tiếp từ hoạt động thanh lý, nhượng bán TSCĐ thuộc TK 811."
         },
         {
-          "key": "B",
+          "key": "C",
           "text": "TK 632 (Giá vốn hàng bán).",
           "isCorrect": false,
           "why": "Sai. Không phải giá vốn hàng hóa bán ra."
         },
         {
-          "key": "C",
+          "key": "D",
           "text": "TK 641 (Chi phí bán hàng).",
           "isCorrect": false,
           "why": "Sai. Không phải hoạt động bán hàng chính."
-        },
-        {
-          "key": "D",
-          "text": "TK 635 (Chi phí tài chính).",
-          "isCorrect": false,
-          "why": "Sai. Không phải chi phí tài chính."
         }
       ],
       "conclusion": "Thu thanh lý ghi TK 711; Chi thanh lý (kể cả giá trị còn lại của TSCĐ thanh lý) ghi TK 811."
@@ -1450,27 +1450,27 @@ window.QUIZ_SET_6 = {
       "options": [
         {
           "key": "A",
-          "text": "50 triệu đồng.",
-          "isCorrect": true,
-          "why": "Đúng. LN khác = 40 - 90 = -50tr. LNTT = 300 + (-50) = 250tr. Thuế TNDN = 250 x 20% = 50tr."
-        },
-        {
-          "key": "B",
           "text": "60 triệu đồng.",
           "isCorrect": false,
           "why": "Sai. Tính trên 300tr mà quên cộng LN khác (-50tr)."
         },
         {
-          "key": "C",
+          "key": "B",
           "text": "70 triệu đồng.",
           "isCorrect": false,
           "why": "Sai. Cộng nhầm +50tr thay vì -50tr."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "68 triệu đồng.",
           "isCorrect": false,
           "why": "Sai. Cộng 40 mà quên trừ 90."
+        },
+        {
+          "key": "D",
+          "text": "50 triệu đồng.",
+          "isCorrect": true,
+          "why": "Đúng. LN khác = 40 - 90 = -50tr. LNTT = 300 + (-50) = 250tr. Thuế TNDN = 250 x 20% = 50tr."
         }
       ],
       "conclusion": "LN khác âm làm giảm Tổng LNTT trước khi nhân thuế suất 20%."
@@ -1488,9 +1488,9 @@ window.QUIZ_SET_6 = {
         },
         {
           "key": "B",
-          "text": "Giảm giá hàng bán.",
-          "isCorrect": false,
-          "why": "Sai. Thuộc TK 5213 (có nằm trong giảm trừ doanh thu)."
+          "text": "Chiết khấu thanh toán cho khách hàng hưởng vì trả tiền sớm.",
+          "isCorrect": true,
+          "why": "Đúng. Chiết khấu thanh toán là ưu đãi tài chính khi thanh toán sớm, ghi vào Chi phí tài chính (TK 635), KHÔNG thuộc TK 521."
         },
         {
           "key": "C",
@@ -1500,9 +1500,9 @@ window.QUIZ_SET_6 = {
         },
         {
           "key": "D",
-          "text": "Chiết khấu thanh toán cho khách hàng hưởng vì trả tiền sớm.",
-          "isCorrect": true,
-          "why": "Đúng. Chiết khấu thanh toán là ưu đãi tài chính khi thanh toán sớm, ghi vào Chi phí tài chính (TK 635), KHÔNG thuộc TK 521."
+          "text": "Giảm giá hàng bán.",
+          "isCorrect": false,
+          "why": "Sai. Thuộc TK 5213 (có nằm trong giảm trừ doanh thu)."
         }
       ],
       "conclusion": "Phân biệt: Chiết khấu THƯƠNG MẠI (mua số lượng lớn) &rarr; 521. Chiết khấu THANH TOÁN (trả tiền sớm) &rarr; 635 (bên bán) / 515 (bên mua)."
@@ -1552,15 +1552,15 @@ window.QUIZ_SET_6 = {
         },
         {
           "key": "B",
-          "text": "60%.",
-          "isCorrect": false,
-          "why": "Sai. 720 / 1.200 = 60% là tỷ lệ Giá vốn trên Doanh thu thuần."
-        },
-        {
-          "key": "C",
           "text": "30%.",
           "isCorrect": false,
           "why": "Sai. Tính sai số học."
+        },
+        {
+          "key": "C",
+          "text": "60%.",
+          "isCorrect": false,
+          "why": "Sai. 720 / 1.200 = 60% là tỷ lệ Giá vốn trên Doanh thu thuần."
         },
         {
           "key": "D",
@@ -1578,15 +1578,15 @@ window.QUIZ_SET_6 = {
       "options": [
         {
           "key": "A",
-          "text": "Số dư cuối kỳ TK loại 1–4 lập Bảng CĐKT; số phát sinh trong kỳ TK loại 5–9 lập Báo cáo KQHĐKD.",
-          "isCorrect": true,
-          "why": "Đúng. Đây là kết luận cốt lõi cuối Chương 3 (HUIT)."
-        },
-        {
-          "key": "B",
           "text": "Số dư TK loại 5–9 lập Bảng CĐKT.",
           "isCorrect": false,
           "why": "Sai. TK loại 5–9 không có số dư cuối kỳ."
+        },
+        {
+          "key": "B",
+          "text": "Báo cáo tài chính được lập hoàn toàn độc lập không dựa vào Sổ Cái.",
+          "isCorrect": false,
+          "why": "Sai. Sổ Cái tài khoản là nguồn dữ liệu trực tiếp để lập BCTC."
         },
         {
           "key": "C",
@@ -1596,9 +1596,9 @@ window.QUIZ_SET_6 = {
         },
         {
           "key": "D",
-          "text": "Báo cáo tài chính được lập hoàn toàn độc lập không dựa vào Sổ Cái.",
-          "isCorrect": false,
-          "why": "Sai. Sổ Cái tài khoản là nguồn dữ liệu trực tiếp để lập BCTC."
+          "text": "Số dư cuối kỳ TK loại 1–4 lập Bảng CĐKT; số phát sinh trong kỳ TK loại 5–9 lập Báo cáo KQHĐKD.",
+          "isCorrect": true,
+          "why": "Đúng. Đây là kết luận cốt lõi cuối Chương 3 (HUIT)."
         }
       ],
       "conclusion": "Loại 1–4 &rarr; Bảng CĐKT. Loại 5–9 &rarr; Báo cáo KQHĐKD."

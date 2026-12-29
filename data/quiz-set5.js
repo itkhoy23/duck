@@ -10,27 +10,27 @@ window.QUIZ_SET_5 = {
       "options": [
         {
           "key": "A",
-          "text": "Tài sản tăng, Tài sản giảm.",
-          "isCorrect": false,
-          "why": "Sai. Tiền gửi ngân hàng tăng nhưng không có tài sản nào giảm đi."
-        },
-        {
-          "key": "B",
-          "text": "Tài sản tăng, Nguồn vốn tăng (cùng tăng 500 triệu).",
+          "text": "Tài sản tăng, Nguồn vốn tăng.",
           "isCorrect": true,
           "why": "Đúng. Tiền gửi ngân hàng (TS) tăng 500 triệu và Vốn góp CSH (NV) tăng 500 triệu. Cả hai vế phương trình cùng tăng 500 triệu."
         },
         {
-          "key": "C",
+          "key": "B",
           "text": "Tài sản giảm, Nguồn vốn giảm.",
           "isCorrect": false,
           "why": "Sai. Góp vốn làm tăng quy mô công ty, không làm giảm."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "Nguồn vốn tăng, Nguồn vốn giảm.",
           "isCorrect": false,
           "why": "Sai. Có sự tăng lên của tiền gửi ngân hàng (Tài sản)."
+        },
+        {
+          "key": "D",
+          "text": "Tài sản tăng, Tài sản giảm.",
+          "isCorrect": false,
+          "why": "Sai. Tiền gửi ngân hàng tăng nhưng không có tài sản nào giảm đi."
         }
       ],
       "conclusion": "Định khoản: Nợ TK 112 / Có TK 411 &rarr; Trường hợp 3 (TS tăng, NV tăng)."
@@ -48,21 +48,21 @@ window.QUIZ_SET_5 = {
         },
         {
           "key": "B",
-          "text": "Cùng giảm 80 triệu.",
-          "isCorrect": true,
-          "why": "Đúng. Tiền mặt (TS) giảm 80 triệu và Phải trả NLĐ (NPT) giảm 80 triệu. Trường hợp 4 (TS giảm, NV giảm)."
-        },
-        {
-          "key": "C",
           "text": "Không đổi.",
           "isCorrect": false,
           "why": "Sai. Tiền giảm và nợ phải trả giảm là biến động cùng giảm hai vế."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "Tài sản giảm 80 triệu, Nguồn vốn không đổi.",
           "isCorrect": false,
           "why": "Sai. Bảng cân đối kế toán luôn phải cân bằng."
+        },
+        {
+          "key": "D",
+          "text": "Cùng giảm 80 triệu.",
+          "isCorrect": true,
+          "why": "Đúng. Tiền mặt (TS) giảm 80 triệu và Phải trả NLĐ (NPT) giảm 80 triệu. Trường hợp 4 (TS giảm, NV giảm)."
         }
       ],
       "conclusion": "Định khoản: Nợ TK 334 / Có TK 111 &rarr; TS giảm, NV giảm cùng lượng."
@@ -74,27 +74,27 @@ window.QUIZ_SET_5 = {
       "options": [
         {
           "key": "A",
+          "text": "Tài sản tăng, Tài sản giảm.",
+          "isCorrect": true,
+          "why": "Đúng. Tiền gửi ngân hàng (TS) tăng 120 triệu, đồng thời Phải thu khách hàng (TS) giảm 120 triệu. Tổng tài sản giữ nguyên."
+        },
+        {
+          "key": "B",
           "text": "Tài sản tăng, Nguồn vốn tăng.",
           "isCorrect": false,
           "why": "Sai. Doanh thu đã ghi từ tháng trước khi giao hàng; lúc thu tiền chỉ chuyển từ Phải thu sang Tiền gửi."
         },
         {
-          "key": "B",
-          "text": "Tài sản tăng, Tài sản giảm (Tổng TS không đổi).",
-          "isCorrect": true,
-          "why": "Đúng. Tiền gửi ngân hàng (TS) tăng 120 triệu, đồng thời Phải thu khách hàng (TS) giảm 120 triệu. Tổng tài sản giữ nguyên."
-        },
-        {
           "key": "C",
-          "text": "Tài sản giảm, Nguồn vốn giảm.",
-          "isCorrect": false,
-          "why": "Sai. Không liên quan đến nguồn vốn."
-        },
-        {
-          "key": "D",
           "text": "Nguồn vốn tăng, Nguồn vốn giảm.",
           "isCorrect": false,
           "why": "Sai. Cả 112 và 131 đều là tài khoản Tài sản."
+        },
+        {
+          "key": "D",
+          "text": "Tài sản giảm, Nguồn vốn giảm.",
+          "isCorrect": false,
+          "why": "Sai. Không liên quan đến nguồn vốn."
         }
       ],
       "conclusion": "Thu nợ khách hàng: Nợ TK 112 / Có TK 131 &rarr; Biến động nội bộ Tài sản, Tổng TS không đổi."
@@ -106,21 +106,21 @@ window.QUIZ_SET_5 = {
       "options": [
         {
           "key": "A",
-          "text": "Nguồn vốn tăng, Nguồn vốn giảm (Tổng NV không đổi).",
+          "text": "Nguồn vốn tăng, Nguồn vốn giảm.",
           "isCorrect": true,
           "why": "Đúng. TK 421 (VCSH) giảm 100 triệu và TK 414 (VCSH) tăng 100 triệu. Cả hai đều thuộc Vốn chủ sở hữu nên tổng nguồn vốn không đổi."
         },
         {
           "key": "B",
-          "text": "Tài sản tăng, Nguồn vốn tăng.",
-          "isCorrect": false,
-          "why": "Sai. Không có tiền mặt hay tài sản mới nào đi vào doanh nghiệp."
-        },
-        {
-          "key": "C",
           "text": "Tài sản giảm, Nguồn vốn giảm.",
           "isCorrect": false,
           "why": "Sai. Trích lập quỹ không làm giảm tiền của doanh nghiệp."
+        },
+        {
+          "key": "C",
+          "text": "Tài sản tăng, Nguồn vốn tăng.",
+          "isCorrect": false,
+          "why": "Sai. Không có tiền mặt hay tài sản mới nào đi vào doanh nghiệp."
         },
         {
           "key": "D",
@@ -138,15 +138,15 @@ window.QUIZ_SET_5 = {
       "options": [
         {
           "key": "A",
-          "text": "Tài sản tăng 60 triệu, Nợ phải trả tăng 60 triệu.",
-          "isCorrect": true,
-          "why": "Đúng. Nguyên vật liệu (TS) tăng 60 triệu và Phải trả người bán (NPT) tăng 60 triệu. Tổng TS và Tổng NV cùng tăng 60 triệu."
-        },
-        {
-          "key": "B",
           "text": "Tài sản tăng 60 triệu, Tài sản giảm 60 triệu.",
           "isCorrect": false,
           "why": "Sai. Chưa chi tiền thanh toán nên không có tài sản nào giảm."
+        },
+        {
+          "key": "B",
+          "text": "Nợ phải trả tăng 60 triệu, Vốn chủ sở hữu giảm 60 triệu.",
+          "isCorrect": false,
+          "why": "Sai. Nghiệp vụ làm tăng tài sản kho, không làm giảm vốn chủ."
         },
         {
           "key": "C",
@@ -156,9 +156,9 @@ window.QUIZ_SET_5 = {
         },
         {
           "key": "D",
-          "text": "Nợ phải trả tăng 60 triệu, Vốn chủ sở hữu giảm 60 triệu.",
-          "isCorrect": false,
-          "why": "Sai. Nghiệp vụ làm tăng tài sản kho, không làm giảm vốn chủ."
+          "text": "Tài sản tăng 60 triệu, Nợ phải trả tăng 60 triệu.",
+          "isCorrect": true,
+          "why": "Đúng. Nguyên vật liệu (TS) tăng 60 triệu và Phải trả người bán (NPT) tăng 60 triệu. Tổng TS và Tổng NV cùng tăng 60 triệu."
         }
       ],
       "conclusion": "Mua chịu nhập kho: Nợ TK 152 / Có TK 331 &rarr; Tổng TS và Tổng NV cùng tăng."
@@ -170,27 +170,27 @@ window.QUIZ_SET_5 = {
       "options": [
         {
           "key": "A",
-          "text": "Bên Có (Credit).",
-          "isCorrect": false,
-          "why": "Sai. Bên phải mới là bên Có."
-        },
-        {
-          "key": "B",
-          "text": "Bên Nợ (Debit).",
-          "isCorrect": true,
-          "why": "Đúng. Bên trái quy ước là bên Nợ (Debit), bên phải là bên Có (Credit) cho mọi tài khoản chữ T."
-        },
-        {
-          "key": "C",
           "text": "Bên Tăng.",
           "isCorrect": false,
           "why": "Sai. Bên trái chỉ là bên Tăng đối với TS và Chi phí; còn với Nguồn vốn và Doanh thu thì bên trái là bên Giảm."
         },
         {
-          "key": "D",
+          "key": "B",
           "text": "Bên Giảm.",
           "isCorrect": false,
           "why": "Sai. Không cố định là bên Giảm cho tất cả tài khoản."
+        },
+        {
+          "key": "C",
+          "text": "Bên Có (Credit).",
+          "isCorrect": false,
+          "why": "Sai. Bên phải mới là bên Có."
+        },
+        {
+          "key": "D",
+          "text": "Bên Nợ (Debit).",
+          "isCorrect": true,
+          "why": "Đúng. Bên trái quy ước là bên Nợ (Debit), bên phải là bên Có (Credit) cho mọi tài khoản chữ T."
         }
       ],
       "conclusion": "Bên trái = Nợ (Debit), Bên phải = Có (Credit). Ý nghĩa tăng/giảm tùy thuộc vào loại tài khoản."
@@ -202,27 +202,27 @@ window.QUIZ_SET_5 = {
       "options": [
         {
           "key": "A",
+          "text": "Dư Có 350 triệu đồng.",
+          "isCorrect": false,
+          "why": "Sai. Cộng cả khoản đã trả nợ 110 triệu vào nợ phải trả."
+        },
+        {
+          "key": "B",
           "text": "Dư Có 130 triệu đồng.",
           "isCorrect": true,
           "why": "Đúng. TK 331 là Nợ phải trả (tăng Có, giảm Nợ). Số dư cuối = 150 + 90 - 110 = 130 triệu (Dư Có)."
         },
         {
-          "key": "B",
+          "key": "C",
           "text": "Dư Nợ 130 triệu đồng.",
           "isCorrect": false,
           "why": "Sai. Số tiền phải trả còn lại 130 triệu nằm ở bên Có, không phải bên Nợ."
         },
         {
-          "key": "C",
+          "key": "D",
           "text": "Dư Có 170 triệu đồng.",
           "isCorrect": false,
           "why": "Sai. Tính ngược dấu (150 - 90 + 110 = 170)."
-        },
-        {
-          "key": "D",
-          "text": "Dư Có 350 triệu đồng.",
-          "isCorrect": false,
-          "why": "Sai. Cộng cả khoản đã trả nợ 110 triệu vào nợ phải trả."
         }
       ],
       "conclusion": "Công thức TK Nguồn vốn: Dư Có cuối kỳ = Dư Có đầu kỳ + PS Có (tăng) - PS Nợ (giảm)."
@@ -266,27 +266,27 @@ window.QUIZ_SET_5 = {
       "options": [
         {
           "key": "A",
-          "text": "Dư Có 450 triệu đồng.",
-          "isCorrect": true,
-          "why": "Đúng. TK 341 là Nợ phải trả: tăng Có, giảm Nợ. Dư cuối = 600 + 200 - 350 = 450 triệu (Dư Có)."
-        },
-        {
-          "key": "B",
-          "text": "Dư Có 750 triệu đồng.",
-          "isCorrect": false,
-          "why": "Sai. Đảo dấu khoản vay thêm và trả nợ."
-        },
-        {
-          "key": "C",
           "text": "Dư Nợ 450 triệu đồng.",
           "isCorrect": false,
           "why": "Sai. Nợ vay ngân hàng dư bên Có."
         },
         {
-          "key": "D",
+          "key": "B",
           "text": "Dư Có 1.150 triệu đồng.",
           "isCorrect": false,
           "why": "Sai. Cộng tất cả các con số."
+        },
+        {
+          "key": "C",
+          "text": "Dư Có 750 triệu đồng.",
+          "isCorrect": false,
+          "why": "Sai. Đảo dấu khoản vay thêm và trả nợ."
+        },
+        {
+          "key": "D",
+          "text": "Dư Có 450 triệu đồng.",
+          "isCorrect": true,
+          "why": "Đúng. TK 341 là Nợ phải trả: tăng Có, giảm Nợ. Dư cuối = 600 + 200 - 350 = 450 triệu (Dư Có)."
         }
       ],
       "conclusion": "Đi vay thêm ghi Có TK 341; Trả nợ gốc ghi Nợ TK 341."
@@ -304,9 +304,9 @@ window.QUIZ_SET_5 = {
         },
         {
           "key": "B",
-          "text": "Dư Nợ 580 triệu đồng.",
+          "text": "Dư Nợ 1.220 triệu đồng.",
           "isCorrect": false,
-          "why": "Sai. Đảo ngược nhập và xuất (400 - 320 + 500)."
+          "why": "Sai. Cộng cả phần xuất kho vào tồn kho."
         },
         {
           "key": "C",
@@ -316,9 +316,9 @@ window.QUIZ_SET_5 = {
         },
         {
           "key": "D",
-          "text": "Dư Nợ 1.220 triệu đồng.",
+          "text": "Dư Nợ 580 triệu đồng.",
           "isCorrect": false,
-          "why": "Sai. Cộng cả phần xuất kho vào tồn kho."
+          "why": "Sai. Đảo ngược nhập và xuất (400 - 320 + 500)."
         }
       ],
       "conclusion": "Hàng tồn cuối kỳ = Tồn đầu kỳ + Nhập kho - Xuất kho (tính theo giá vốn)."
@@ -330,27 +330,27 @@ window.QUIZ_SET_5 = {
       "options": [
         {
           "key": "A",
+          "text": "TK 131 và TK 331.",
+          "isCorrect": true,
+          "why": "Đúng. TK 131 dư Nợ khi khách nợ ta, dư Có khi khách trả tiền trước. TK 331 dư Có khi ta nợ người bán, dư Nợ khi ta trả tiền trước."
+        },
+        {
+          "key": "B",
+          "text": "TK 511 (Doanh thu bán hàng).",
+          "isCorrect": false,
+          "why": "Sai. TK 511 không bao giờ có số dư cuối kỳ."
+        },
+        {
+          "key": "C",
           "text": "TK 111 (Tiền mặt).",
           "isCorrect": false,
           "why": "Sai. Tiền mặt trong két không thể âm nên chỉ có dư Nợ hoặc bằng 0."
         },
         {
-          "key": "B",
-          "text": "TK 131 (Phải thu khách hàng) và TK 331 (Phải trả người bán).",
-          "isCorrect": true,
-          "why": "Đúng. TK 131 dư Nợ khi khách nợ ta, dư Có khi khách trả tiền trước. TK 331 dư Có khi ta nợ người bán, dư Nợ khi ta trả tiền trước."
-        },
-        {
-          "key": "C",
+          "key": "D",
           "text": "TK 211 (TSCĐ hữu hình).",
           "isCorrect": false,
           "why": "Sai. TSCĐ chỉ có dư Nợ hoặc bằng 0."
-        },
-        {
-          "key": "D",
-          "text": "TK 511 (Doanh thu bán hàng).",
-          "isCorrect": false,
-          "why": "Sai. TK 511 không bao giờ có số dư cuối kỳ."
         }
       ],
       "conclusion": "Khi lập BCĐKT, phải lấy riêng số dư Nợ và dư Có chi tiết của TK 131 và TK 331, tuyệt đối không bù trừ lẫn nhau."
@@ -362,21 +362,21 @@ window.QUIZ_SET_5 = {
       "options": [
         {
           "key": "A",
-          "text": "Phát sinh tăng ghi bên Nợ, cuối kỳ kết chuyển sang Nợ TK 511 (ghi Có TK 521), không có số dư.",
+          "text": "Phát sinh tăng ghi bên Nợ, cuối kỳ kết chuyển sang Nợ TK 511, không có số dư.",
           "isCorrect": true,
           "why": "Đúng. TK 521 là tài khoản điều chỉnh giảm doanh thu nên kết cấu ngược với TK 511: tăng ghi Nợ, giảm/kết chuyển ghi Có."
         },
         {
           "key": "B",
-          "text": "Phát sinh tăng ghi bên Có, số dư cuối kỳ bên Có.",
-          "isCorrect": false,
-          "why": "Sai. Đó là kết cấu sai; TK 521 không có số dư cuối kỳ."
-        },
-        {
-          "key": "C",
           "text": "Phát sinh tăng ghi bên Nợ, số dư cuối kỳ bên Nợ trên BCĐKT.",
           "isCorrect": false,
           "why": "Sai. TK 521 phục vụ BCKQKD và không có số dư cuối kỳ."
+        },
+        {
+          "key": "C",
+          "text": "Phát sinh tăng ghi bên Có, số dư cuối kỳ bên Có.",
+          "isCorrect": false,
+          "why": "Sai. Đó là kết cấu sai; TK 521 không có số dư cuối kỳ."
         },
         {
           "key": "D",
@@ -394,15 +394,15 @@ window.QUIZ_SET_5 = {
       "options": [
         {
           "key": "A",
-          "text": "Định khoản có số tiền trên 1 tỷ đồng.",
-          "isCorrect": false,
-          "why": "Sai. Độ lớn số tiền không quyết định giản đơn hay phức tạp."
-        },
-        {
-          "key": "B",
           "text": "Định khoản liên quan từ 3 tài khoản kế toán trở lên.",
           "isCorrect": true,
           "why": "Đúng. Định khoản giản đơn chỉ liên quan 2 tài khoản (1 Nợ, 1 Có); định khoản phức tạp liên quan từ 3 tài khoản trở lên."
+        },
+        {
+          "key": "B",
+          "text": "Định khoản chỉ ghi bên Có mà không ghi bên Nợ.",
+          "isCorrect": false,
+          "why": "Sai. Vi phạm nguyên tắc ghi sổ kép."
         },
         {
           "key": "C",
@@ -412,9 +412,9 @@ window.QUIZ_SET_5 = {
         },
         {
           "key": "D",
-          "text": "Định khoản chỉ ghi bên Có mà không ghi bên Nợ.",
+          "text": "Định khoản có số tiền trên 1 tỷ đồng.",
           "isCorrect": false,
-          "why": "Sai. Vi phạm nguyên tắc ghi sổ kép."
+          "why": "Sai. Độ lớn số tiền không quyết định giản đơn hay phức tạp."
         }
       ],
       "conclusion": "Giản đơn = 2 tài khoản (1 Nợ - 1 Có). Phức tạp = từ 3 tài khoản trở lên (Tổng Nợ vẫn = Tổng Có)."
@@ -432,21 +432,21 @@ window.QUIZ_SET_5 = {
         },
         {
           "key": "B",
-          "text": "Ghi Nợ trước, ghi Có sau; Tổng số tiền ghi Nợ phải bằng Tổng số tiền ghi Có.",
-          "isCorrect": true,
-          "why": "Đúng. Luôn liệt kê các tài khoản ghi Nợ trước, ghi Có sau (lùi vào một chút), và Tổng Nợ = Tổng Có."
-        },
-        {
-          "key": "C",
           "text": "Ghi tài khoản số hiệu nhỏ trước, số hiệu lớn sau.",
           "isCorrect": false,
           "why": "Sai. Quy tắc bắt buộc là Nợ trước, Có sau, bất kể số hiệu."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "Ghi tùy ý miễn đủ tài khoản.",
           "isCorrect": false,
           "why": "Sai. Cần tuân thủ chuẩn trình bày Nợ trước, Có sau."
+        },
+        {
+          "key": "D",
+          "text": "Ghi Nợ trước, ghi Có sau; Tổng số tiền ghi Nợ phải bằng Tổng số tiền ghi Có.",
+          "isCorrect": true,
+          "why": "Đúng. Luôn liệt kê các tài khoản ghi Nợ trước, ghi Có sau (lùi vào một chút), và Tổng Nợ = Tổng Có."
         }
       ],
       "conclusion": "Quy tắc vàng: Nợ trước - Có sau; Tổng Nợ = Tổng Có."
@@ -458,27 +458,27 @@ window.QUIZ_SET_5 = {
       "options": [
         {
           "key": "A",
-          "text": "Nợ TK 112: 180 triệu / Có TK 331: 180 triệu.",
-          "isCorrect": false,
-          "why": "Sai. Đảo ngược Nợ/Có làm tăng tiền gửi và tăng nợ."
-        },
-        {
-          "key": "B",
           "text": "Nợ TK 331: 180 triệu / Có TK 112: 180 triệu.",
           "isCorrect": true,
           "why": "Đúng. Trả nợ làm Phải trả người bán giảm (Nợ 331) và Tiền gửi ngân hàng giảm (Có 112)."
         },
         {
-          "key": "C",
-          "text": "Nợ TK 331: 180 triệu / Có TK 111: 180 triệu.",
+          "key": "B",
+          "text": "Nợ TK 112: 180 triệu / Có TK 331: 180 triệu.",
           "isCorrect": false,
-          "why": "Sai. Đề bài ghi rõ chuyển khoản ngân hàng nên phải dùng TK 112, không phải tiền mặt 111."
+          "why": "Sai. Đảo ngược Nợ/Có làm tăng tiền gửi và tăng nợ."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "Nợ TK 131: 180 triệu / Có TK 112: 180 triệu.",
           "isCorrect": false,
           "why": "Sai. Nhầm giữa Phải trả người bán (331) và Phải thu khách hàng (131)."
+        },
+        {
+          "key": "D",
+          "text": "Nợ TK 331: 180 triệu / Có TK 111: 180 triệu.",
+          "isCorrect": false,
+          "why": "Sai. Đề bài ghi rõ chuyển khoản ngân hàng nên phải dùng TK 112, không phải tiền mặt 111."
         }
       ],
       "conclusion": "Chuyển khoản trả nợ nhà cung cấp: Nợ TK 331 / Có TK 112."
@@ -490,9 +490,9 @@ window.QUIZ_SET_5 = {
       "options": [
         {
           "key": "A",
-          "text": "Nợ TK 642: 15 triệu / Có TK 111: 15 triệu.",
+          "text": "Nợ TK 334: 15 triệu / Có TK 111: 15 triệu.",
           "isCorrect": false,
-          "why": "Sai. Mới tạm ứng chưa quyết toán chứng từ nên chưa đưa vào chi phí ngay."
+          "why": "Sai. Đây là tiền tạm ứng công tác, không phải trả lương."
         },
         {
           "key": "B",
@@ -502,9 +502,9 @@ window.QUIZ_SET_5 = {
         },
         {
           "key": "C",
-          "text": "Nợ TK 334: 15 triệu / Có TK 111: 15 triệu.",
+          "text": "Nợ TK 642: 15 triệu / Có TK 111: 15 triệu.",
           "isCorrect": false,
-          "why": "Sai. Đây là tiền tạm ứng công tác, không phải trả lương."
+          "why": "Sai. Mới tạm ứng chưa quyết toán chứng từ nên chưa đưa vào chi phí ngay."
         },
         {
           "key": "D",
@@ -522,27 +522,27 @@ window.QUIZ_SET_5 = {
       "options": [
         {
           "key": "A",
-          "text": "Nợ TK 642: 12 triệu, Nợ TK 111: 3 triệu / Có TK 141: 15 triệu.",
-          "isCorrect": true,
-          "why": "Đúng. Chi phí QLDN tăng 12 triệu (Nợ 642), Tiền mặt quỹ tăng 3 triệu (Nợ 111), Tạm ứng giảm hết 15 triệu (Có 141)."
-        },
-        {
-          "key": "B",
-          "text": "Nợ TK 642: 15 triệu / Có TK 141: 15 triệu.",
-          "isCorrect": false,
-          "why": "Sai. Nhân viên chỉ chi hết 12 triệu, 3 triệu trả lại quỹ phải ghi Nợ 111."
-        },
-        {
-          "key": "C",
           "text": "Nợ TK 141: 15 triệu / Có TK 642: 12 triệu, Có TK 111: 3 triệu.",
           "isCorrect": false,
           "why": "Sai. Đảo ngược hoàn toàn Nợ/Có."
         },
         {
-          "key": "D",
+          "key": "B",
           "text": "Nợ TK 641: 12 triệu, Nợ TK 112: 3 triệu / Có TK 141: 15 triệu.",
           "isCorrect": false,
           "why": "Sai. Bộ phận QLDN dùng 642 và nộp tiền mặt vào quỹ dùng 111."
+        },
+        {
+          "key": "C",
+          "text": "Nợ TK 642: 15 triệu / Có TK 141: 15 triệu.",
+          "isCorrect": false,
+          "why": "Sai. Nhân viên chỉ chi hết 12 triệu, 3 triệu trả lại quỹ phải ghi Nợ 111."
+        },
+        {
+          "key": "D",
+          "text": "Nợ TK 642: 12 triệu, Nợ TK 111: 3 triệu / Có TK 141: 15 triệu.",
+          "isCorrect": true,
+          "why": "Đúng. Chi phí QLDN tăng 12 triệu (Nợ 642), Tiền mặt quỹ tăng 3 triệu (Nợ 111), Tạm ứng giảm hết 15 triệu (Có 141)."
         }
       ],
       "conclusion": "Quyết toán tạm ứng luôn ghi Có TK 141 để xóa/giảm khoản tạm ứng ban đầu."
@@ -560,9 +560,9 @@ window.QUIZ_SET_5 = {
         },
         {
           "key": "B",
-          "text": "Nợ TK 211: 450 triệu / Có TK 331: 450 triệu.",
+          "text": "Nợ TK 411: 450 triệu / Có TK 211: 450 triệu.",
           "isCorrect": false,
-          "why": "Sai. Nhận góp vốn không phát sinh nợ phải trả người bán."
+          "why": "Sai. Đảo ngược Nợ/Có."
         },
         {
           "key": "C",
@@ -572,9 +572,9 @@ window.QUIZ_SET_5 = {
         },
         {
           "key": "D",
-          "text": "Nợ TK 411: 450 triệu / Có TK 211: 450 triệu.",
+          "text": "Nợ TK 211: 450 triệu / Có TK 331: 450 triệu.",
           "isCorrect": false,
-          "why": "Sai. Đảo ngược Nợ/Có."
+          "why": "Sai. Nhận góp vốn không phát sinh nợ phải trả người bán."
         }
       ],
       "conclusion": "Nhận góp vốn bằng TSCĐ: Nợ TK 211 / Có TK 411 (theo giá trị thỏa thuận của các bên)."
@@ -586,27 +586,27 @@ window.QUIZ_SET_5 = {
       "options": [
         {
           "key": "A",
+          "text": "Nợ TK 111: 5 triệu / Có TK 641: 5 triệu.",
+          "isCorrect": false,
+          "why": "Sai. Đảo ngược Nợ/Có."
+        },
+        {
+          "key": "B",
           "text": "Nợ TK 641: 5 triệu / Có TK 111: 5 triệu.",
           "isCorrect": true,
           "why": "Đúng. Quảng cáo sản phẩm thuộc Chi phí bán hàng (Nợ 641), chi tiền mặt ghi Có 111."
         },
         {
-          "key": "B",
+          "key": "C",
           "text": "Nợ TK 642: 5 triệu / Có TK 111: 5 triệu.",
           "isCorrect": false,
           "why": "Sai. Quảng cáo sản phẩm phục vụ bán hàng (641), không phải quản lý chung (642)."
         },
         {
-          "key": "C",
+          "key": "D",
           "text": "Nợ TK 632: 5 triệu / Có TK 111: 5 triệu.",
           "isCorrect": false,
           "why": "Sai. Không ghi vào Giá vốn hàng bán."
-        },
-        {
-          "key": "D",
-          "text": "Nợ TK 111: 5 triệu / Có TK 641: 5 triệu.",
-          "isCorrect": false,
-          "why": "Sai. Đảo ngược Nợ/Có."
         }
       ],
       "conclusion": "Chi phí quảng cáo, vận chuyển hàng bán, bảo hành sản phẩm thuộc Chi phí bán hàng (TK 641)."
@@ -650,27 +650,27 @@ window.QUIZ_SET_5 = {
       "options": [
         {
           "key": "A",
-          "text": "23,5% tính vào chi phí doanh nghiệp; 10,5% trừ vào lương người lao động.",
-          "isCorrect": true,
-          "why": "Đúng. Theo quy định hiện hành trình bày trong slide Chương 4: Doanh nghiệp chịu 23,5% (tính vào 641/642/627...), người lao động chịu 10,5% (trừ vào lương TK 334). Tổng 34%."
-        },
-        {
-          "key": "B",
           "text": "10,5% tính vào chi phí doanh nghiệp; 23,5% trừ vào lương người lao động.",
           "isCorrect": false,
           "why": "Sai. Bị đảo ngược hai tỷ lệ."
         },
         {
-          "key": "C",
+          "key": "B",
           "text": "20% tính vào chi phí; 20% trừ vào lương.",
           "isCorrect": false,
           "why": "Sai. Không đúng tỷ lệ bảo hiểm theo luật."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "15% tính vào chi phí; 5% trừ vào lương.",
           "isCorrect": false,
           "why": "Sai. Không đúng tỷ lệ quy định."
+        },
+        {
+          "key": "D",
+          "text": "23,5% tính vào chi phí doanh nghiệp; 10,5% trừ vào lương người lao động.",
+          "isCorrect": true,
+          "why": "Đúng. Theo quy định hiện hành trình bày trong slide Chương 4: Doanh nghiệp chịu 23,5% (tính vào 641/642/627...), người lao động chịu 10,5% (trừ vào lương TK 334). Tổng 34%."
         }
       ],
       "conclusion": "Ghi nhớ: BH trích theo lương tổng 34% = DN chịu 23,5% (Chi phí) + NLĐ chịu 10,5% (trừ Nợ 334)."
@@ -688,21 +688,21 @@ window.QUIZ_SET_5 = {
         },
         {
           "key": "B",
-          "text": "9.400.000 đồng.",
-          "isCorrect": true,
-          "why": "Đúng. 40.000.000 x 23,5% = 9.400.000 đồng ghi Nợ TK 641 / Có TK 338."
-        },
-        {
-          "key": "C",
           "text": "13.600.000 đồng.",
           "isCorrect": false,
           "why": "Sai. 40 triệu x 34% = 13,6 triệu là tổng cả hai phần (DN + NLĐ)."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "8.000.000 đồng.",
           "isCorrect": false,
           "why": "Sai. Tính nhầm theo 20%."
+        },
+        {
+          "key": "D",
+          "text": "9.400.000 đồng.",
+          "isCorrect": true,
+          "why": "Đúng. 40.000.000 x 23,5% = 9.400.000 đồng ghi Nợ TK 641 / Có TK 338."
         }
       ],
       "conclusion": "Phần trích tính vào Chi phí doanh nghiệp = Quỹ lương x 23,5%."
@@ -714,27 +714,27 @@ window.QUIZ_SET_5 = {
       "options": [
         {
           "key": "A",
-          "text": "Nợ TK 334: 4.200.000 / Có TK 338: 4.200.000.",
-          "isCorrect": true,
-          "why": "Đúng. 40.000.000 x 10,5% = 4.200.000 đồng. Trừ lương làm giảm khoản phải trả người lao động (Nợ 334) và tăng khoản phải nộp BHXH/BHYT/BHTN (Có 338)."
-        },
-        {
-          "key": "B",
           "text": "Nợ TK 641: 4.200.000 / Có TK 338: 4.200.000.",
           "isCorrect": false,
           "why": "Sai. Phần 10,5% là người lao động tự chịu trừ vào lương, không tính vào chi phí bán hàng."
         },
         {
-          "key": "C",
-          "text": "Nợ TK 334: 9.400.000 / Có TK 338: 9.400.000.",
-          "isCorrect": false,
-          "why": "Sai. 9,4 triệu là 23,5% phần doanh nghiệp chịu."
+          "key": "B",
+          "text": "Nợ TK 334: 4.200.000 / Có TK 338: 4.200.000.",
+          "isCorrect": true,
+          "why": "Đúng. 40.000.000 x 10,5% = 4.200.000 đồng. Trừ lương làm giảm khoản phải trả người lao động (Nợ 334) và tăng khoản phải nộp BHXH/BHYT/BHTN (Có 338)."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "Nợ TK 338: 4.200.000 / Có TK 334: 4.200.000.",
           "isCorrect": false,
           "why": "Sai. Đảo ngược Nợ/Có."
+        },
+        {
+          "key": "D",
+          "text": "Nợ TK 334: 9.400.000 / Có TK 338: 9.400.000.",
+          "isCorrect": false,
+          "why": "Sai. 9,4 triệu là 23,5% phần doanh nghiệp chịu."
         }
       ],
       "conclusion": "Phần NLĐ chịu (10,5%): Nợ TK 334 / Có TK 338."
@@ -752,15 +752,15 @@ window.QUIZ_SET_5 = {
         },
         {
           "key": "B",
-          "text": "Nợ TK 112: 100 triệu / Có TK 511: 100 triệu.",
-          "isCorrect": false,
-          "why": "Sai. Doanh thu chỉ ghi lúc bán giao hàng, thu nợ không ghi doanh thu lần hai."
-        },
-        {
-          "key": "C",
           "text": "Nợ TK 131: 100 triệu / Có TK 112: 100 triệu.",
           "isCorrect": false,
           "why": "Sai. Đảo ngược Nợ/Có."
+        },
+        {
+          "key": "C",
+          "text": "Nợ TK 112: 100 triệu / Có TK 511: 100 triệu.",
+          "isCorrect": false,
+          "why": "Sai. Doanh thu chỉ ghi lúc bán giao hàng, thu nợ không ghi doanh thu lần hai."
         },
         {
           "key": "D",
@@ -778,15 +778,15 @@ window.QUIZ_SET_5 = {
       "options": [
         {
           "key": "A",
-          "text": "Nợ TK 211: 500 triệu / Có TK 331: 500 triệu.",
-          "isCorrect": true,
-          "why": "Đúng. TSCĐ hữu hình tăng ghi Nợ 211, Nợ phải trả người bán tăng ghi Có 331."
-        },
-        {
-          "key": "B",
           "text": "Nợ TK 642: 500 triệu / Có TK 331: 500 triệu.",
           "isCorrect": false,
           "why": "Sai. Dây chuyền sản xuất là TSCĐ dài hạn, không đưa ngay vào chi phí quản lý."
+        },
+        {
+          "key": "B",
+          "text": "Nợ TK 331: 500 triệu / Có TK 211: 500 triệu.",
+          "isCorrect": false,
+          "why": "Sai. Đảo ngược Nợ/Có."
         },
         {
           "key": "C",
@@ -796,9 +796,9 @@ window.QUIZ_SET_5 = {
         },
         {
           "key": "D",
-          "text": "Nợ TK 331: 500 triệu / Có TK 211: 500 triệu.",
-          "isCorrect": false,
-          "why": "Sai. Đảo ngược Nợ/Có."
+          "text": "Nợ TK 211: 500 triệu / Có TK 331: 500 triệu.",
+          "isCorrect": true,
+          "why": "Đúng. TSCĐ hữu hình tăng ghi Nợ 211, Nợ phải trả người bán tăng ghi Có 331."
         }
       ],
       "conclusion": "Mua TSCĐ chưa trả tiền: Nợ TK 211 / Có TK 331."
@@ -810,27 +810,27 @@ window.QUIZ_SET_5 = {
       "options": [
         {
           "key": "A",
-          "text": "Nợ TK 156: 50 triệu / Có TK 112: 50 triệu.",
-          "isCorrect": false,
-          "why": "Sai. Hàng chưa giao về kho nên chưa ghi tăng Hàng hóa (156)."
-        },
-        {
-          "key": "B",
-          "text": "Nợ TK 331: 50 triệu / Có TK 112: 50 triệu.",
-          "isCorrect": true,
-          "why": "Đúng. Đặt cọc cho người bán ghi vào bên Nợ TK 331 (theo dõi chi tiết trả trước cho người bán) và giảm tiền gửi ngân hàng (Có 112)."
-        },
-        {
-          "key": "C",
           "text": "Nợ TK 131: 50 triệu / Có TK 112: 50 triệu.",
           "isCorrect": false,
           "why": "Sai. TK 131 dành cho khách hàng mua hàng của mình, không phải nhà cung cấp."
         },
         {
-          "key": "D",
+          "key": "B",
           "text": "Nợ TK 632: 50 triệu / Có TK 112: 50 triệu.",
           "isCorrect": false,
           "why": "Sai. Chưa nhận hàng và chưa bán nên không ghi giá vốn."
+        },
+        {
+          "key": "C",
+          "text": "Nợ TK 156: 50 triệu / Có TK 112: 50 triệu.",
+          "isCorrect": false,
+          "why": "Sai. Hàng chưa giao về kho nên chưa ghi tăng Hàng hóa (156)."
+        },
+        {
+          "key": "D",
+          "text": "Nợ TK 331: 50 triệu / Có TK 112: 50 triệu.",
+          "isCorrect": true,
+          "why": "Đúng. Đặt cọc cho người bán ghi vào bên Nợ TK 331 (theo dõi chi tiết trả trước cho người bán) và giảm tiền gửi ngân hàng (Có 112)."
         }
       ],
       "conclusion": "Trả trước cho nhà cung cấp: Nợ TK 331 / Có TK 111, 112."
@@ -842,27 +842,27 @@ window.QUIZ_SET_5 = {
       "options": [
         {
           "key": "A",
+          "text": "Nợ TK 131: 70 triệu / Có TK 112: 70 triệu.",
+          "isCorrect": false,
+          "why": "Sai. Đảo ngược Nợ/Có."
+        },
+        {
+          "key": "B",
           "text": "Nợ TK 112: 70 triệu / Có TK 511: 70 triệu.",
           "isCorrect": false,
           "why": "Sai. Chưa giao hàng nên chưa đủ điều kiện ghi nhận doanh thu."
         },
         {
-          "key": "B",
+          "key": "C",
           "text": "Nợ TK 112: 70 triệu / Có TK 131: 70 triệu.",
           "isCorrect": true,
           "why": "Đúng. Tiền gửi ngân hàng tăng (Nợ 112) và phát sinh khoản Người mua trả tiền trước (Có TK 131)."
         },
         {
-          "key": "C",
+          "key": "D",
           "text": "Nợ TK 112: 70 triệu / Có TK 331: 70 triệu.",
           "isCorrect": false,
           "why": "Sai. Nhầm giữa khách hàng (131) và nhà cung cấp (331)."
-        },
-        {
-          "key": "D",
-          "text": "Nợ TK 131: 70 triệu / Có TK 112: 70 triệu.",
-          "isCorrect": false,
-          "why": "Sai. Đảo ngược Nợ/Có."
         }
       ],
       "conclusion": "Nhận tiền khách đặt cọc trước: Nợ TK 111, 112 / Có TK 131."
@@ -906,27 +906,27 @@ window.QUIZ_SET_5 = {
       "options": [
         {
           "key": "A",
-          "text": "Nợ TK 156: 3 triệu / Có TK 111: 3 triệu.",
-          "isCorrect": false,
-          "why": "Sai. Vận chuyển giao hàng cho khách không cộng vào giá trị hàng tồn kho."
-        },
-        {
-          "key": "B",
-          "text": "Nợ TK 641: 3 triệu / Có TK 111: 3 triệu.",
-          "isCorrect": true,
-          "why": "Đúng. Đây là chi phí phát sinh trong khâu tiêu thụ nên ghi vào Chi phí bán hàng (Nợ TK 641 / Có TK 111)."
-        },
-        {
-          "key": "C",
           "text": "Nợ TK 642: 3 triệu / Có TK 111: 3 triệu.",
           "isCorrect": false,
           "why": "Sai. Không thuộc bộ phận quản lý chung."
         },
         {
-          "key": "D",
+          "key": "B",
           "text": "Nợ TK 131: 3 triệu / Có TK 111: 3 triệu.",
           "isCorrect": false,
           "why": "Sai. Trừ khi thỏa thuận chi hộ khách, còn mặc định đây là chi phí bán hàng của công ty."
+        },
+        {
+          "key": "C",
+          "text": "Nợ TK 641: 3 triệu / Có TK 111: 3 triệu.",
+          "isCorrect": true,
+          "why": "Đúng. Đây là chi phí phát sinh trong khâu tiêu thụ nên ghi vào Chi phí bán hàng (Nợ TK 641 / Có TK 111)."
+        },
+        {
+          "key": "D",
+          "text": "Nợ TK 156: 3 triệu / Có TK 111: 3 triệu.",
+          "isCorrect": false,
+          "why": "Sai. Vận chuyển giao hàng cho khách không cộng vào giá trị hàng tồn kho."
         }
       ],
       "conclusion": "Chi phí vận chuyển hàng đi bán ghi Nợ TK 641."
@@ -944,9 +944,9 @@ window.QUIZ_SET_5 = {
         },
         {
           "key": "B",
-          "text": "BT1: Nợ 632 / Có 156 (120tr). BT2: Nợ 131 (132tr) / Có 511 (120tr), Có 3331 (12tr).",
+          "text": "Chỉ cần 1 bút toán: Nợ 131 (132tr) / Có 156 (80tr), Có 511 (40tr), Có 3331 (12tr).",
           "isCorrect": false,
-          "why": "Sai. Giá vốn phải ghi theo giá xuất kho (80tr), không ghi theo giá bán (120tr)."
+          "why": "Sai. Không được bù trừ trực tiếp doanh thu và giá vốn trong cùng một bút toán."
         },
         {
           "key": "C",
@@ -956,9 +956,9 @@ window.QUIZ_SET_5 = {
         },
         {
           "key": "D",
-          "text": "Chỉ cần 1 bút toán: Nợ 131 (132tr) / Có 156 (80tr), Có 511 (40tr), Có 3331 (12tr).",
+          "text": "BT1: Nợ 632 / Có 156 (120tr). BT2: Nợ 131 (132tr) / Có 511 (120tr), Có 3331 (12tr).",
           "isCorrect": false,
-          "why": "Sai. Không được bù trừ trực tiếp doanh thu và giá vốn trong cùng một bút toán."
+          "why": "Sai. Giá vốn phải ghi theo giá xuất kho (80tr), không ghi theo giá bán (120tr)."
         }
       ],
       "conclusion": "Bán hàng xuất kho luôn có 2 bút toán độc lập: (1) Ghi giá vốn Nợ 632/Có 156; (2) Ghi doanh thu Nợ 111,112,131/Có 511,3331."
@@ -970,27 +970,27 @@ window.QUIZ_SET_5 = {
       "options": [
         {
           "key": "A",
-          "text": "Nợ TK 821: 30 triệu / Có TK 112: 30 triệu.",
-          "isCorrect": false,
-          "why": "Sai. Chi phí thuế TNDN (821) ghi nhận lúc tính thuế cuối kỳ, còn khi nộp tiền thì giảm nợ thuế (3334)."
-        },
-        {
-          "key": "B",
           "text": "Nợ TK 3334: 30 triệu / Có TK 112: 30 triệu.",
           "isCorrect": true,
           "why": "Đúng. Nộp thuế làm giảm nghĩa vụ thuế phải nộp (Nợ 3334) và giảm tiền gửi ngân hàng (Có 112)."
         },
         {
-          "key": "C",
-          "text": "Nợ TK 3331: 30 triệu / Có TK 112: 30 triệu.",
-          "isCorrect": false,
-          "why": "Sai. TK 3331 là thuế GTGT, còn thuế TNDN là TK 3334."
-        },
-        {
-          "key": "D",
+          "key": "B",
           "text": "Nợ TK 112: 30 triệu / Có TK 3334: 30 triệu.",
           "isCorrect": false,
           "why": "Sai. Đảo ngược Nợ/Có."
+        },
+        {
+          "key": "C",
+          "text": "Nợ TK 821: 30 triệu / Có TK 112: 30 triệu.",
+          "isCorrect": false,
+          "why": "Sai. Chi phí thuế TNDN (821) ghi nhận lúc tính thuế cuối kỳ, còn khi nộp tiền thì giảm nợ thuế (3334)."
+        },
+        {
+          "key": "D",
+          "text": "Nợ TK 3331: 30 triệu / Có TK 112: 30 triệu.",
+          "isCorrect": false,
+          "why": "Sai. TK 3331 là thuế GTGT, còn thuế TNDN là TK 3334."
         }
       ],
       "conclusion": "Phân biệt: Tính thuế TNDN (Nợ 821/Có 3334); Nộp thuế TNDN (Nợ 3334/Có 112)."
@@ -1008,15 +1008,15 @@ window.QUIZ_SET_5 = {
         },
         {
           "key": "B",
-          "text": "Nợ TK 112: 2 triệu / Có TK 515: 2 triệu.",
-          "isCorrect": true,
-          "why": "Đúng. Tiền gửi ngân hàng tăng (Nợ 112), lãi tiền gửi ghi nhận vào Doanh thu hoạt động tài chính (Có 515)."
-        },
-        {
-          "key": "C",
           "text": "Nợ TK 112: 2 triệu / Có TK 711: 2 triệu.",
           "isCorrect": false,
           "why": "Sai. Lãi tiền gửi thuộc TK 515, không phải Thu nhập khác 711."
+        },
+        {
+          "key": "C",
+          "text": "Nợ TK 112: 2 triệu / Có TK 515: 2 triệu.",
+          "isCorrect": true,
+          "why": "Đúng. Tiền gửi ngân hàng tăng (Nợ 112), lãi tiền gửi ghi nhận vào Doanh thu hoạt động tài chính (Có 515)."
         },
         {
           "key": "D",
@@ -1034,27 +1034,27 @@ window.QUIZ_SET_5 = {
       "options": [
         {
           "key": "A",
-          "text": "Nợ TK 635: 10 triệu / Có TK 112: 10 triệu.",
-          "isCorrect": true,
-          "why": "Đúng. Lãi vay ngân hàng là Chi phí tài chính (Nợ 635), trả bằng chuyển khoản ghi Có 112."
-        },
-        {
-          "key": "B",
           "text": "Nợ TK 341: 10 triệu / Có TK 112: 10 triệu.",
           "isCorrect": false,
           "why": "Sai. Trả NỢ GỐC mới ghi Nợ 341; trả LÃI vay là chi phí tài chính (635)."
         },
         {
-          "key": "C",
+          "key": "B",
           "text": "Nợ TK 642: 10 triệu / Có TK 112: 10 triệu.",
           "isCorrect": false,
           "why": "Sai. Lãi vay thuộc Chi phí tài chính (635), không phải QLDN (642)."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "Nợ TK 811: 10 triệu / Có TK 112: 10 triệu.",
           "isCorrect": false,
           "why": "Sai. Lãi vay không phải Chi phí khác (811)."
+        },
+        {
+          "key": "D",
+          "text": "Nợ TK 635: 10 triệu / Có TK 112: 10 triệu.",
+          "isCorrect": true,
+          "why": "Đúng. Lãi vay ngân hàng là Chi phí tài chính (Nợ 635), trả bằng chuyển khoản ghi Có 112."
         }
       ],
       "conclusion": "Trả gốc vay: Nợ 341 / Có 112. Trả lãi vay: Nợ 635 / Có 112."
@@ -1072,21 +1072,21 @@ window.QUIZ_SET_5 = {
         },
         {
           "key": "B",
-          "text": "Nợ TK 811: 4 triệu / Có TK 111: 4 triệu.",
-          "isCorrect": true,
-          "why": "Đúng. Các khoản phạt hành chính, phạt vi phạm hợp đồng ghi vào Chi phí khác (TK 811)."
-        },
-        {
-          "key": "C",
           "text": "Nợ TK 635: 4 triệu / Có TK 111: 4 triệu.",
           "isCorrect": false,
           "why": "Sai. Không phải chi phí tài chính."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "Nợ TK 641: 4 triệu / Có TK 111: 4 triệu.",
           "isCorrect": false,
           "why": "Sai. Không phải chi phí bán hàng."
+        },
+        {
+          "key": "D",
+          "text": "Nợ TK 811: 4 triệu / Có TK 111: 4 triệu.",
+          "isCorrect": true,
+          "why": "Đúng. Các khoản phạt hành chính, phạt vi phạm hợp đồng ghi vào Chi phí khác (TK 811)."
         }
       ],
       "conclusion": "Tiền phạt vi phạm hành chính/hợp đồng: ghi Nợ TK 811 (Chi phí khác)."
@@ -1098,27 +1098,27 @@ window.QUIZ_SET_5 = {
       "options": [
         {
           "key": "A",
-          "text": "Nợ TK 112: 6 triệu / Có TK 711: 6 triệu.",
-          "isCorrect": true,
-          "why": "Đúng. Tiền phạt, bồi thường thu được từ đối tác là hoạt động không thường xuyên, ghi vào Thu nhập khác (Có TK 711)."
-        },
-        {
-          "key": "B",
           "text": "Nợ TK 112: 6 triệu / Có TK 511: 6 triệu.",
           "isCorrect": false,
           "why": "Sai. Không phải doanh thu bán hàng hóa."
         },
         {
-          "key": "C",
-          "text": "Nợ TK 112: 6 triệu / Có TK 515: 6 triệu.",
-          "isCorrect": false,
-          "why": "Sai. Không phải doanh thu hoạt động tài chính."
+          "key": "B",
+          "text": "Nợ TK 112: 6 triệu / Có TK 711: 6 triệu.",
+          "isCorrect": true,
+          "why": "Đúng. Tiền phạt, bồi thường thu được từ đối tác là hoạt động không thường xuyên, ghi vào Thu nhập khác (Có TK 711)."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "Nợ TK 711: 6 triệu / Có TK 112: 6 triệu.",
           "isCorrect": false,
           "why": "Sai. Đảo ngược Nợ/Có."
+        },
+        {
+          "key": "D",
+          "text": "Nợ TK 112: 6 triệu / Có TK 515: 6 triệu.",
+          "isCorrect": false,
+          "why": "Sai. Không phải doanh thu hoạt động tài chính."
         }
       ],
       "conclusion": "Thu tiền phạt/bồi thường hợp đồng ghi Có TK 711 (Thu nhập khác)."
@@ -1130,9 +1130,9 @@ window.QUIZ_SET_5 = {
       "options": [
         {
           "key": "A",
-          "text": "1.400 triệu.",
+          "text": "1.000 triệu.",
           "isCorrect": false,
-          "why": "Sai. Thiếu giá trị nhà cửa góp vốn 1.000 triệu."
+          "why": "Sai. Thiếu phần tiền mặt."
         },
         {
           "key": "B",
@@ -1142,9 +1142,9 @@ window.QUIZ_SET_5 = {
         },
         {
           "key": "C",
-          "text": "1.000 triệu.",
+          "text": "1.400 triệu.",
           "isCorrect": false,
-          "why": "Sai. Thiếu phần tiền mặt."
+          "why": "Sai. Thiếu giá trị nhà cửa góp vốn 1.000 triệu."
         },
         {
           "key": "D",
@@ -1162,27 +1162,27 @@ window.QUIZ_SET_5 = {
       "options": [
         {
           "key": "A",
-          "text": "Giống Tài sản (tăng ghi bên Nợ).",
-          "isCorrect": true,
-          "why": "Đúng. Chi phí làm giảm Vốn chủ sở hữu nên tăng chi phí ghi bên Nợ, ngược với Nguồn vốn và Doanh thu."
-        },
-        {
-          "key": "B",
-          "text": "Giống Nguồn vốn (tăng ghi bên Có).",
-          "isCorrect": false,
-          "why": "Sai. Nguồn vốn tăng ghi bên Có."
-        },
-        {
-          "key": "C",
           "text": "Giống Doanh thu (tăng ghi bên Có).",
           "isCorrect": false,
           "why": "Sai. Doanh thu tăng ghi bên Có."
         },
         {
-          "key": "D",
+          "key": "B",
           "text": "Không ghi bên Nợ hay bên Có.",
           "isCorrect": false,
           "why": "Sai. Mọi tài khoản đều có hai bên Nợ và Có."
+        },
+        {
+          "key": "C",
+          "text": "Giống Nguồn vốn (tăng ghi bên Có).",
+          "isCorrect": false,
+          "why": "Sai. Nguồn vốn tăng ghi bên Có."
+        },
+        {
+          "key": "D",
+          "text": "Giống Tài sản (tăng ghi bên Nợ).",
+          "isCorrect": true,
+          "why": "Đúng. Chi phí làm giảm Vốn chủ sở hữu nên tăng chi phí ghi bên Nợ, ngược với Nguồn vốn và Doanh thu."
         }
       ],
       "conclusion": "Mẹo nhớ cặp trái/phải: TS + Chi phí (tăng Nợ, giảm Có) | NV + Doanh thu (tăng Có, giảm Nợ)."
@@ -1194,27 +1194,27 @@ window.QUIZ_SET_5 = {
       "options": [
         {
           "key": "A",
-          "text": "Giống Tài sản (tăng ghi bên Nợ).",
-          "isCorrect": false,
-          "why": "Sai. Tài sản tăng ghi bên Nợ."
-        },
-        {
-          "key": "B",
-          "text": "Giống Nguồn vốn (tăng ghi bên Có).",
-          "isCorrect": true,
-          "why": "Đúng. Doanh thu làm tăng Vốn chủ sở hữu nên tăng doanh thu ghi bên Có, giống Tài khoản Nguồn vốn."
-        },
-        {
-          "key": "C",
           "text": "Giống Chi phí (tăng ghi bên Nợ).",
           "isCorrect": false,
           "why": "Sai. Chi phí tăng ghi bên Nợ."
         },
         {
-          "key": "D",
+          "key": "B",
           "text": "Có số dư cuối kỳ bên Nợ.",
           "isCorrect": false,
           "why": "Sai. TK doanh thu không có số dư cuối kỳ."
+        },
+        {
+          "key": "C",
+          "text": "Giống Tài sản (tăng ghi bên Nợ).",
+          "isCorrect": false,
+          "why": "Sai. Tài sản tăng ghi bên Nợ."
+        },
+        {
+          "key": "D",
+          "text": "Giống Nguồn vốn (tăng ghi bên Có).",
+          "isCorrect": true,
+          "why": "Đúng. Doanh thu làm tăng Vốn chủ sở hữu nên tăng doanh thu ghi bên Có, giống Tài khoản Nguồn vốn."
         }
       ],
       "conclusion": "Doanh thu làm tăng VCSH nên tăng ghi Có; cuối kỳ kết chuyển hết sang 911 nên không còn số dư."
@@ -1226,27 +1226,27 @@ window.QUIZ_SET_5 = {
       "options": [
         {
           "key": "A",
-          "text": "Tài sản (loại 1: Tài sản ngắn hạn, loại 2: Tài sản dài hạn).",
+          "text": "Doanh thu và chi phí.",
+          "isCorrect": false,
+          "why": "Sai. Doanh thu là 5, 7; Chi phí là 6, 8."
+        },
+        {
+          "key": "B",
+          "text": "Tài sản.",
           "isCorrect": true,
           "why": "Đúng. Loại 1 là TSNH (111, 112, 131, 156...), loại 2 là TSDH (211, 213, 214, 241, 242...)."
         },
         {
-          "key": "B",
+          "key": "C",
           "text": "Nợ phải trả.",
           "isCorrect": false,
           "why": "Sai. Nợ phải trả là loại 3."
         },
         {
-          "key": "C",
+          "key": "D",
           "text": "Vốn chủ sở hữu.",
           "isCorrect": false,
           "why": "Sai. Vốn chủ sở hữu là loại 4."
-        },
-        {
-          "key": "D",
-          "text": "Doanh thu và chi phí.",
-          "isCorrect": false,
-          "why": "Sai. Doanh thu là 5, 7; Chi phí là 6, 8."
         }
       ],
       "conclusion": "Ghi nhớ đầu số TK TT 200: 1-2 Tài sản | 3 Nợ phải trả | 4 VCSH | 5,7 Doanh thu | 6,8 Chi phí | 9 XĐKQKD."
@@ -1290,27 +1290,27 @@ window.QUIZ_SET_5 = {
       "options": [
         {
           "key": "A",
-          "text": "TK 111 (Tiền mặt).",
-          "isCorrect": false,
-          "why": "Sai. Quét mã QR vào tài khoản ngân hàng không làm tăng tiền mặt trong két."
-        },
-        {
-          "key": "B",
           "text": "TK 112 (Tiền gửi ngân hàng).",
           "isCorrect": true,
           "why": "Đúng. Tiền vào tài khoản ngân hàng làm tăng Tiền gửi ngân hàng (Nợ TK 112)."
         },
         {
-          "key": "C",
+          "key": "B",
           "text": "TK 113 (Tiền đang chuyển).",
           "isCorrect": false,
           "why": "Sai. Chỉ dùng khi tiền đang trên đường chuyển chưa vào tài khoản cuối."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "TK 131 (Phải thu khách hàng).",
           "isCorrect": false,
           "why": "Sai. Khách đã thanh toán ngay, không còn nợ."
+        },
+        {
+          "key": "D",
+          "text": "TK 111 (Tiền mặt).",
+          "isCorrect": false,
+          "why": "Sai. Quét mã QR vào tài khoản ngân hàng không làm tăng tiền mặt trong két."
         }
       ],
       "conclusion": "Mọi hình thức chuyển khoản/QR/thẻ vào tài khoản ngân hàng đều hạch toán vào TK 112."
@@ -1328,21 +1328,21 @@ window.QUIZ_SET_5 = {
         },
         {
           "key": "B",
-          "text": "Chi tiết hóa số liệu cho tài khoản cấp 1 tương ứng (ví dụ 1111 Tiền Việt Nam, 1112 Ngoại tệ).",
-          "isCorrect": true,
-          "why": "Đúng. TK cấp 2 giúp theo dõi cụ thể hơn từng bộ phận của đối tượng kế toán đã phản ánh trên TK cấp 1."
-        },
-        {
-          "key": "C",
           "text": "Dùng riêng cho Kế toán Quản trị bên ngoài.",
           "isCorrect": false,
           "why": "Sai. TK cấp 2 nằm trong hệ thống tài khoản kế toán chính thức."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "Chỉ dùng khi có kiểm toán Nhà nước.",
           "isCorrect": false,
           "why": "Sai. Dùng thường xuyên hàng ngày."
+        },
+        {
+          "key": "D",
+          "text": "Chi tiết hóa số liệu cho tài khoản cấp 1 tương ứng.",
+          "isCorrect": true,
+          "why": "Đúng. TK cấp 2 giúp theo dõi cụ thể hơn từng bộ phận của đối tượng kế toán đã phản ánh trên TK cấp 1."
         }
       ],
       "conclusion": "Tổng số dư/phát sinh của các TK cấp 2 luôn bằng TK cấp 1 mẹ của nó."
@@ -1354,27 +1354,27 @@ window.QUIZ_SET_5 = {
       "options": [
         {
           "key": "A",
-          "text": "Vi phạm nguyên tắc Tổng Nợ phải bằng Tổng Có trong cùng một định khoản.",
-          "isCorrect": true,
-          "why": "Đúng. Tổng Nợ (50 triệu) khác Tổng Có (45 triệu) làm mất tính cân bằng của ghi sổ kép."
-        },
-        {
-          "key": "B",
           "text": "Ghi thiếu tên khách hàng.",
           "isCorrect": false,
           "why": "Sai. Tên khách hàng ghi ở phần diễn giải hoặc sổ chi tiết, lỗi trực tiếp ở đây là lệch tiền."
         },
         {
-          "key": "C",
-          "text": "Không được dùng TK 156 cho hàng hóa.",
-          "isCorrect": false,
-          "why": "Sai. TK 156 đúng là tài khoản Hàng hóa."
-        },
-        {
-          "key": "D",
+          "key": "B",
           "text": "Số tiền phải ghi bằng USD.",
           "isCorrect": false,
           "why": "Sai. Đơn vị tiền tệ kế toán ở VN là VND."
+        },
+        {
+          "key": "C",
+          "text": "Vi phạm nguyên tắc Tổng Nợ phải bằng Tổng Có trong cùng một định khoản.",
+          "isCorrect": true,
+          "why": "Đúng. Tổng Nợ (50 triệu) khác Tổng Có (45 triệu) làm mất tính cân bằng của ghi sổ kép."
+        },
+        {
+          "key": "D",
+          "text": "Không được dùng TK 156 cho hàng hóa.",
+          "isCorrect": false,
+          "why": "Sai. TK 156 đúng là tài khoản Hàng hóa."
         }
       ],
       "conclusion": "Luôn cộng kiểm tra Tổng Nợ = Tổng Có sau mỗi định khoản."
@@ -1392,15 +1392,15 @@ window.QUIZ_SET_5 = {
         },
         {
           "key": "B",
-          "text": "Dư Có 90 triệu đồng.",
-          "isCorrect": false,
-          "why": "Sai. TK 111 là Tài sản nên dư Nợ."
-        },
-        {
-          "key": "C",
           "text": "Dư Nợ 150 triệu đồng.",
           "isCorrect": false,
           "why": "Sai. Đảo dấu phát sinh Nợ và Có (120 - 280 + 310 = 150)."
+        },
+        {
+          "key": "C",
+          "text": "Dư Có 90 triệu đồng.",
+          "isCorrect": false,
+          "why": "Sai. TK 111 là Tài sản nên dư Nợ."
         },
         {
           "key": "D",
@@ -1418,15 +1418,15 @@ window.QUIZ_SET_5 = {
       "options": [
         {
           "key": "A",
-          "text": "Nợ TK 152: 100tr, Nợ TK 133: 10tr / Có TK 331: 110tr.",
-          "isCorrect": true,
-          "why": "Đúng. Giá gốc NVL chưa thuế (100tr), VAT đầu vào khấu trừ (10tr - TK 133), tổng phải trả người bán (110tr - TK 331)."
-        },
-        {
-          "key": "B",
           "text": "Nợ TK 152: 110tr / Có TK 331: 110tr.",
           "isCorrect": false,
           "why": "Sai. Theo PP khấu trừ không cộng VAT 10% vào giá gốc NVL."
+        },
+        {
+          "key": "B",
+          "text": "Nợ TK 156: 100tr, Nợ TK 133: 10tr / Có TK 131: 110tr.",
+          "isCorrect": false,
+          "why": "Sai. Sai cả TK Hàng hóa (156) lẫn Phải thu khách hàng (131)."
         },
         {
           "key": "C",
@@ -1436,9 +1436,9 @@ window.QUIZ_SET_5 = {
         },
         {
           "key": "D",
-          "text": "Nợ TK 156: 100tr, Nợ TK 133: 10tr / Có TK 131: 110tr.",
-          "isCorrect": false,
-          "why": "Sai. Sai cả TK Hàng hóa (156) lẫn Phải thu khách hàng (131)."
+          "text": "Nợ TK 152: 100tr, Nợ TK 133: 10tr / Có TK 331: 110tr.",
+          "isCorrect": true,
+          "why": "Đúng. Giá gốc NVL chưa thuế (100tr), VAT đầu vào khấu trừ (10tr - TK 133), tổng phải trả người bán (110tr - TK 331)."
         }
       ],
       "conclusion": "Mua NVL khấu trừ VAT: Nợ 152 (chưa VAT), Nợ 133 (VAT) / Có 111, 112, 331 (tổng thanh toán)."
@@ -1450,27 +1450,27 @@ window.QUIZ_SET_5 = {
       "options": [
         {
           "key": "A",
-          "text": "Nợ TK 621: 200 triệu / Có TK 152: 200 triệu.",
-          "isCorrect": true,
-          "why": "Đúng. Chi phí nguyên vật liệu trực tiếp (TK 621) tăng ghi Nợ, Nguyên vật liệu tồn kho (TK 152) giảm ghi Có."
-        },
-        {
-          "key": "B",
-          "text": "Nợ TK 642: 200 triệu / Có TK 152: 200 triệu.",
-          "isCorrect": false,
-          "why": "Sai. Dùng trực tiếp sản xuất không ghi vào chi phí quản lý DN."
-        },
-        {
-          "key": "C",
           "text": "Nợ TK 152: 200 triệu / Có TK 621: 200 triệu.",
           "isCorrect": false,
           "why": "Sai. Đảo ngược Nợ/Có."
         },
         {
-          "key": "D",
+          "key": "B",
           "text": "Nợ TK 632: 200 triệu / Có TK 152: 200 triệu.",
           "isCorrect": false,
           "why": "Sai. Chưa bán sản phẩm nên chưa ghi giá vốn hàng bán."
+        },
+        {
+          "key": "C",
+          "text": "Nợ TK 621: 200 triệu / Có TK 152: 200 triệu.",
+          "isCorrect": true,
+          "why": "Đúng. Chi phí nguyên vật liệu trực tiếp (TK 621) tăng ghi Nợ, Nguyên vật liệu tồn kho (TK 152) giảm ghi Có."
+        },
+        {
+          "key": "D",
+          "text": "Nợ TK 642: 200 triệu / Có TK 152: 200 triệu.",
+          "isCorrect": false,
+          "why": "Sai. Dùng trực tiếp sản xuất không ghi vào chi phí quản lý DN."
         }
       ],
       "conclusion": "Nhớ 3 TK chi phí sản xuất: 621 (NVL trực tiếp), 622 (Nhân công trực tiếp), 627 (Sản xuất chung)."
@@ -1482,27 +1482,27 @@ window.QUIZ_SET_5 = {
       "options": [
         {
           "key": "A",
+          "text": "Tổng PS Nợ = 2 lần Tổng PS Có.",
+          "isCorrect": false,
+          "why": "Sai. Hoàn toàn sai nguyên tắc ghi sổ kép."
+        },
+        {
+          "key": "B",
           "text": "Tổng số dư đầu kỳ Nợ = Tổng số dư đầu kỳ Có; Tổng PS Nợ = Tổng PS Có; Tổng dư cuối Nợ = Tổng dư cuối Có.",
           "isCorrect": true,
           "why": "Đúng. Cả 3 cặp cột (Đầu kỳ, Phát sinh trong kỳ, Cuối kỳ) đều bắt buộc Nợ = Có do nguyên tắc ghi sổ kép."
         },
         {
-          "key": "B",
+          "key": "C",
           "text": "Tổng dư đầu Nợ = Tổng phát sinh Có.",
           "isCorrect": false,
           "why": "Sai. Số dư đầu kỳ không cần bằng số phát sinh trong kỳ."
         },
         {
-          "key": "C",
+          "key": "D",
           "text": "Chỉ cần Tổng dư cuối kỳ Nợ = Tổng dư cuối kỳ Có là đủ.",
           "isCorrect": false,
           "why": "Sai. Phải cân bằng cả ở 3 cặp cột."
-        },
-        {
-          "key": "D",
-          "text": "Tổng PS Nợ = 2 lần Tổng PS Có.",
-          "isCorrect": false,
-          "why": "Sai. Hoàn toàn sai nguyên tắc ghi sổ kép."
         }
       ],
       "conclusion": "3 cặp cân đối bắt buộc trên Bảng cân đối tài khoản: ĐK Nợ = ĐK Có | PS Nợ = PS Có | CK Nợ = CK Có."
@@ -1514,9 +1514,9 @@ window.QUIZ_SET_5 = {
       "options": [
         {
           "key": "A",
-          "text": "Báo cáo kết quả hoạt động kinh doanh.",
+          "text": "Sổ Nhật ký chung.",
           "isCorrect": false,
-          "why": "Sai. BCKQKD lập từ tài khoản loại 5 đến loại 9."
+          "why": "Sai. Sổ Nhật ký chung được ghi trước Sổ Cái."
         },
         {
           "key": "B",
@@ -1526,9 +1526,9 @@ window.QUIZ_SET_5 = {
         },
         {
           "key": "C",
-          "text": "Sổ Nhật ký chung.",
+          "text": "Báo cáo kết quả hoạt động kinh doanh.",
           "isCorrect": false,
-          "why": "Sai. Sổ Nhật ký chung được ghi trước Sổ Cái."
+          "why": "Sai. BCKQKD lập từ tài khoản loại 5 đến loại 9."
         },
         {
           "key": "D",
@@ -1546,27 +1546,27 @@ window.QUIZ_SET_5 = {
       "options": [
         {
           "key": "A",
-          "text": "Ghi bằng số âm (đặt trong ngoặc đơn) ở phần Tài sản dài hạn.",
-          "isCorrect": true,
-          "why": "Đúng. Ví dụ Nhà cửa 1.000.000, Hao mòn TSCĐ (5.000) &rarr; Tổng TSDH = 995.000."
-        },
-        {
-          "key": "B",
-          "text": "Ghi cộng thêm vào phần Tài sản dài hạn.",
-          "isCorrect": false,
-          "why": "Sai. Hao mòn làm giảm giá trị còn lại của TSCĐ, không cộng thêm."
-        },
-        {
-          "key": "C",
           "text": "Chuyển sang trình bày ở phần Nợ phải trả.",
           "isCorrect": false,
           "why": "Sai. TK 214 không phải nợ phải trả."
         },
         {
-          "key": "D",
+          "key": "B",
           "text": "Bỏ qua không trình bày.",
           "isCorrect": false,
           "why": "Sai. Bắt buộc phải trình bày chỉ tiêu Giá trị hao mòn lũy kế."
+        },
+        {
+          "key": "C",
+          "text": "Ghi cộng thêm vào phần Tài sản dài hạn.",
+          "isCorrect": false,
+          "why": "Sai. Hao mòn làm giảm giá trị còn lại của TSCĐ, không cộng thêm."
+        },
+        {
+          "key": "D",
+          "text": "Ghi bằng số âm ở phần Tài sản dài hạn.",
+          "isCorrect": true,
+          "why": "Đúng. Ví dụ Nhà cửa 1.000.000, Hao mòn TSCĐ (5.000) &rarr; Tổng TSDH = 995.000."
         }
       ],
       "conclusion": "TK 214 là TK điều chỉnh giảm TS nên trên BCĐKT được trình bày số âm trong ngoặc đơn ở phần TSDH."
@@ -1578,27 +1578,27 @@ window.QUIZ_SET_5 = {
       "options": [
         {
           "key": "A",
-          "text": "Chứng từ kế toán &rarr; Sổ Nhật ký chung &rarr; Sổ Cái &rarr; Báo cáo tài chính.",
+          "text": "Chứng từ kế toán → Sổ Nhật ký chung → Sổ Cái → Báo cáo tài chính.",
           "isCorrect": true,
           "why": "Đúng. Nghiệp vụ ghi theo thời gian vào Sổ Nhật ký chung, sau đó chuyển theo tài khoản vào Sổ Cái rồi lập BCTC (song song ghi sổ chi tiết)."
         },
         {
           "key": "B",
-          "text": "Báo cáo tài chính &rarr; Sổ Cái &rarr; Sổ Nhật ký chung &rarr; Chứng từ.",
+          "text": "Chứng từ → BCTC → Sổ Nhật ký chung.",
           "isCorrect": false,
-          "why": "Sai. Ngược hoàn toàn quy trình thực tế."
+          "why": "Sai. Bỏ qua bước hệ thống hóa trên sổ kế toán."
         },
         {
           "key": "C",
-          "text": "Sổ Cái &rarr; Chứng từ &rarr; Sổ Nhật ký chung &rarr; BCTC.",
+          "text": "Sổ Cái → Chứng từ → Sổ Nhật ký chung → BCTC.",
           "isCorrect": false,
           "why": "Sai. Không thể ghi Sổ Cái trước khi có chứng từ."
         },
         {
           "key": "D",
-          "text": "Chứng từ &rarr; BCTC &rarr; Sổ Nhật ký chung.",
+          "text": "Báo cáo tài chính → Sổ Cái → Sổ Nhật ký chung → Chứng từ.",
           "isCorrect": false,
-          "why": "Sai. Bỏ qua bước hệ thống hóa trên sổ kế toán."
+          "why": "Sai. Ngược hoàn toàn quy trình thực tế."
         }
       ],
       "conclusion": "Trình tự Nhật ký chung: Chứng từ &rarr; Sổ Nhật ký chung &rarr; Sổ Cái &rarr; BCTC."

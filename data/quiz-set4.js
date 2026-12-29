@@ -10,27 +10,27 @@ window.QUIZ_SET_4 = {
       "options": [
         {
           "key": "A",
-          "text": "Công cụ quảng bá thương hiệu ra thị trường.",
-          "isCorrect": false,
-          "why": "Sai. Quảng bá thương hiệu thuộc chức năng của bộ phận marketing, không phải kế toán."
-        },
-        {
-          "key": "B",
-          "text": "Ngôn ngữ của kinh doanh, chuyển hóa dữ liệu giao dịch thành báo cáo hữu ích.",
-          "isCorrect": true,
-          "why": "Đúng. Kế toán thu thập dữ liệu thô từ các nghiệp vụ, xử lý và truyền đạt thành thông tin tài chính chuẩn hóa giúp các bên hiểu và ra quyết định."
-        },
-        {
-          "key": "C",
           "text": "Quy trình lưu trữ hồ sơ hành chính và nhân sự.",
           "isCorrect": false,
           "why": "Sai. Lưu trữ hồ sơ hành chính, hợp đồng lao động thuộc bộ phận hành chính - nhân sự."
         },
         {
-          "key": "D",
+          "key": "B",
           "text": "Hệ thống dự báo biến động thời tiết và thị trường chứng khoán.",
           "isCorrect": false,
           "why": "Sai. Kế toán không dự báo thời tiết hay trực tiếp dự đoán giá cổ phiếu."
+        },
+        {
+          "key": "C",
+          "text": "Công cụ quảng bá thương hiệu ra thị trường.",
+          "isCorrect": false,
+          "why": "Sai. Quảng bá thương hiệu thuộc chức năng của bộ phận marketing, không phải kế toán."
+        },
+        {
+          "key": "D",
+          "text": "Ngôn ngữ của kinh doanh, chuyển hóa dữ liệu giao dịch thành báo cáo hữu ích.",
+          "isCorrect": true,
+          "why": "Đúng. Kế toán thu thập dữ liệu thô từ các nghiệp vụ, xử lý và truyền đạt thành thông tin tài chính chuẩn hóa giúp các bên hiểu và ra quyết định."
         }
       ],
       "conclusion": "Kế toán được xem là \"ngôn ngữ của kinh doanh\" vì chuyển hóa giao dịch kinh tế thành thông tin tài chính dễ hiểu."
@@ -42,27 +42,27 @@ window.QUIZ_SET_4 = {
       "options": [
         {
           "key": "A",
+          "text": "Hình thức hiện vật và thời gian lao động.",
+          "isCorrect": false,
+          "why": "Sai. Thiếu thước đo giá trị (tiền tệ) vốn là thước đo bắt buộc để tổng hợp báo cáo tài chính."
+        },
+        {
+          "key": "B",
           "text": "Chỉ duy nhất hình thức giá trị (tiền tệ).",
           "isCorrect": false,
           "why": "Sai. Chỉ riêng kế toán tổng hợp mới dùng chủ yếu thước đo tiền tệ; Luật Kế toán quy định cả 3 thước đo."
         },
         {
-          "key": "B",
+          "key": "C",
           "text": "Hình thức giá trị và hình thức hiện vật.",
           "isCorrect": false,
           "why": "Sai. Thiếu thước đo thời gian lao động dùng để tính công, tính lương."
         },
         {
-          "key": "C",
+          "key": "D",
           "text": "Hình thức giá trị, hiện vật và thời gian lao động.",
           "isCorrect": true,
           "why": "Đúng. Luật Kế toán quy định kế toán thu thập, xử lý, kiểm tra, phân tích và cung cấp thông tin dưới cả 3 hình thức: giá trị, hiện vật và thời gian lao động."
-        },
-        {
-          "key": "D",
-          "text": "Hình thức hiện vật và thời gian lao động.",
-          "isCorrect": false,
-          "why": "Sai. Thiếu thước đo giá trị (tiền tệ) vốn là thước đo bắt buộc để tổng hợp báo cáo tài chính."
         }
       ],
       "conclusion": "Ba thước đo trong kế toán: Tiền tệ (giá trị), Hiện vật (kg, cái, mét) và Thời gian lao động (giờ công, ngày công)."
@@ -106,27 +106,27 @@ window.QUIZ_SET_4 = {
       "options": [
         {
           "key": "A",
-          "text": "Quyết định chiến lược mở rộng thị phần cho doanh nghiệp.",
-          "isCorrect": false,
-          "why": "Sai. Chiến lược kinh doanh là quyền tự chủ của ban lãnh đạo doanh nghiệp."
-        },
-        {
-          "key": "B",
           "text": "Kiểm tra việc tuân thủ pháp luật và xác định chính xác số thuế phải nộp.",
           "isCorrect": true,
           "why": "Đúng. Cơ quan thuế căn cứ sổ sách, chứng từ và BCTC để kiểm tra nghĩa vụ thuế GTGT, thuế TNDN và các khoản nộp ngân sách."
         },
         {
-          "key": "C",
+          "key": "B",
           "text": "Chấm công và trả lương thay cho doanh nghiệp.",
           "isCorrect": false,
           "why": "Sai. Doanh nghiệp tự chấm công và chi trả lương cho người lao động."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "Định giá bán lẻ sản phẩm trên thị trường.",
           "isCorrect": false,
           "why": "Sai. Giá bán lẻ do doanh nghiệp quyết định theo cung cầu thị trường (trừ mặt hàng Nhà nước bình ổn)."
+        },
+        {
+          "key": "D",
+          "text": "Quyết định chiến lược mở rộng thị phần cho doanh nghiệp.",
+          "isCorrect": false,
+          "why": "Sai. Chiến lược kinh doanh là quyền tự chủ của ban lãnh đạo doanh nghiệp."
         }
       ],
       "conclusion": "Cơ quan thuế là đối tượng sử dụng thông tin bên ngoài phục vụ quản lý thu ngân sách Nhà nước."
@@ -144,9 +144,9 @@ window.QUIZ_SET_4 = {
         },
         {
           "key": "B",
-          "text": "Tỷ suất lợi nhuận của các công ty đối thủ.",
+          "text": "Quyết định phân bổ vốn ngân sách Nhà nước cho địa phương.",
           "isCorrect": false,
-          "why": "Sai. Báo cáo của công ty mình không trình bày tỷ suất lợi nhuận của đối thủ."
+          "why": "Sai. Đây là phạm vi của tài chính công, không phải BCTC doanh nghiệp."
         },
         {
           "key": "C",
@@ -156,9 +156,9 @@ window.QUIZ_SET_4 = {
         },
         {
           "key": "D",
-          "text": "Quyết định phân bổ vốn ngân sách Nhà nước cho địa phương.",
+          "text": "Tỷ suất lợi nhuận của các công ty đối thủ.",
           "isCorrect": false,
-          "why": "Sai. Đây là phạm vi của tài chính công, không phải BCTC doanh nghiệp."
+          "why": "Sai. Báo cáo của công ty mình không trình bày tỷ suất lợi nhuận của đối thủ."
         }
       ],
       "conclusion": "Người lao động quan tâm đến sự ổn định tài chính để yên tâm gắn bó lâu dài và được bảo đảm quyền lợi."
@@ -170,27 +170,27 @@ window.QUIZ_SET_4 = {
       "options": [
         {
           "key": "A",
-          "text": "Đều có tính pháp lệnh bắt buộc phải nộp cho cơ quan Nhà nước.",
-          "isCorrect": false,
-          "why": "Sai. Chỉ Kế toán Tài chính mới có tính pháp lệnh; Kế toán Quản trị thì không."
-        },
-        {
-          "key": "B",
           "text": "Đều cùng bắt nguồn từ hệ thống thông tin kế toán và phản ánh trách nhiệm quản lý.",
           "isCorrect": true,
           "why": "Đúng. Cả hai đều dựa vào dữ liệu ghi chép nghiệp vụ ban đầu và đều đánh giá trách nhiệm quản lý (KTTC trên toàn công ty, KTQT theo từng bộ phận)."
         },
         {
-          "key": "C",
-          "text": "Đều chỉ sử dụng số liệu dự toán trong tương lai.",
-          "isCorrect": false,
-          "why": "Sai. Kế toán Tài chính chủ yếu phản ánh các nghiệp vụ đã phát sinh trong quá khứ."
-        },
-        {
-          "key": "D",
+          "key": "B",
           "text": "Đều không cần sử dụng thước đo tiền tệ.",
           "isCorrect": false,
           "why": "Sai. Cả hai đều sử dụng thước đo tiền tệ (KTTC dùng chủ yếu tiền tệ, KTQT dùng kết hợp tiền tệ, hiện vật, thời gian)."
+        },
+        {
+          "key": "C",
+          "text": "Đều có tính pháp lệnh bắt buộc phải nộp cho cơ quan Nhà nước.",
+          "isCorrect": false,
+          "why": "Sai. Chỉ Kế toán Tài chính mới có tính pháp lệnh; Kế toán Quản trị thì không."
+        },
+        {
+          "key": "D",
+          "text": "Đều chỉ sử dụng số liệu dự toán trong tương lai.",
+          "isCorrect": false,
+          "why": "Sai. Kế toán Tài chính chủ yếu phản ánh các nghiệp vụ đã phát sinh trong quá khứ."
         }
       ],
       "conclusion": "Điểm chung của KTTC và KTQT: cùng liên hệ hệ thống thông tin kế toán ban đầu và đều thể hiện trách nhiệm quản lý."
@@ -208,15 +208,15 @@ window.QUIZ_SET_4 = {
         },
         {
           "key": "B",
-          "text": "Báo cáo lưu chuyển tiền tệ quý theo mẫu B03-DN.",
-          "isCorrect": false,
-          "why": "Sai. Báo cáo lập theo mẫu pháp lệnh B03-DN thuộc Kế toán Tài chính."
-        },
-        {
-          "key": "C",
           "text": "Báo cáo dự toán chi phí và hòa vốn của riêng phân xưởng đóng gói tháng tới.",
           "isCorrect": true,
           "why": "Đúng. Báo cáo lập cho riêng 1 bộ phận, hướng về tương lai (dự toán) và phục vụ điều hành nội bộ là điển hình của Kế toán Quản trị."
+        },
+        {
+          "key": "C",
+          "text": "Báo cáo lưu chuyển tiền tệ quý theo mẫu B03-DN.",
+          "isCorrect": false,
+          "why": "Sai. Báo cáo lập theo mẫu pháp lệnh B03-DN thuộc Kế toán Tài chính."
         },
         {
           "key": "D",
@@ -234,15 +234,15 @@ window.QUIZ_SET_4 = {
       "options": [
         {
           "key": "A",
-          "text": "Chỉ được phép lập mỗi năm một lần vào ngày 31/12.",
-          "isCorrect": false,
-          "why": "Sai. Đó là quy định cho BCTC năm của KTTC."
+          "text": "Thường xuyên và linh hoạt theo nhu cầu điều hành.",
+          "isCorrect": true,
+          "why": "Đúng. Nhà quản trị cần số liệu kịp thời để ra quyết định nên KTQT lập thường xuyên theo yêu cầu thực tế."
         },
         {
           "key": "B",
-          "text": "Thường xuyên và linh hoạt theo nhu cầu điều hành (ngày, tuần, tháng hoặc đột xuất).",
-          "isCorrect": true,
-          "why": "Đúng. Nhà quản trị cần số liệu kịp thời để ra quyết định nên KTQT lập thường xuyên theo yêu cầu thực tế."
+          "text": "Do Bộ Tài chính quy định cố định một ngày duy nhất trong năm.",
+          "isCorrect": false,
+          "why": "Sai. KTQT không bị pháp lệnh ấn định kỳ báo cáo cố định."
         },
         {
           "key": "C",
@@ -252,9 +252,9 @@ window.QUIZ_SET_4 = {
         },
         {
           "key": "D",
-          "text": "Do Bộ Tài chính quy định cố định một ngày duy nhất trong năm.",
+          "text": "Chỉ được phép lập mỗi năm một lần vào ngày 31/12.",
           "isCorrect": false,
-          "why": "Sai. KTQT không bị pháp lệnh ấn định kỳ báo cáo cố định."
+          "why": "Sai. Đó là quy định cho BCTC năm của KTTC."
         }
       ],
       "conclusion": "KTTC lập định kỳ (tháng, quý, năm); KTQT lập thường xuyên và linh hoạt theo yêu cầu quản lý."
@@ -266,27 +266,27 @@ window.QUIZ_SET_4 = {
       "options": [
         {
           "key": "A",
-          "text": "Số liệu kế toán chi tiết luôn lớn gấp đôi kế toán tổng hợp.",
-          "isCorrect": false,
-          "why": "Sai. Không có quy tắc gấp đôi; hai bên phải khớp đúng bằng nhau."
-        },
-        {
-          "key": "B",
-          "text": "Tổng số dư và tổng phát sinh trên các sổ chi tiết phải bằng số dư và phát sinh trên Sổ Cái tài khoản tổng hợp tương ứng.",
-          "isCorrect": true,
-          "why": "Đúng. Kế toán chi tiết minh họa cho kế toán tổng hợp nên tổng số tiền chi tiết của từng đối tượng luôn phải khớp đúng với tài khoản tổng hợp."
-        },
-        {
-          "key": "C",
           "text": "Số liệu kế toán tổng hợp không bao giờ liên quan đến kế toán chi tiết.",
           "isCorrect": false,
           "why": "Sai. Hai loại sổ này phản ánh cùng một đối tượng ở hai mức độ khác nhau nên phải đối chiếu chặt chẽ."
         },
         {
-          "key": "D",
+          "key": "B",
           "text": "Chỉ cần khớp vào ngày đầu năm, cuối kỳ không cần đối chiếu.",
           "isCorrect": false,
           "why": "Sai. Cuối mỗi kỳ kế toán bắt buộc phải đối chiếu giữa sổ tổng hợp và sổ chi tiết trước khi lập BCTC."
+        },
+        {
+          "key": "C",
+          "text": "Số liệu kế toán chi tiết luôn lớn gấp đôi kế toán tổng hợp.",
+          "isCorrect": false,
+          "why": "Sai. Không có quy tắc gấp đôi; hai bên phải khớp đúng bằng nhau."
+        },
+        {
+          "key": "D",
+          "text": "Tổng số dư và tổng phát sinh trên các sổ chi tiết phải bằng số dư và phát sinh trên Sổ Cái tài khoản tổng hợp tương ứng.",
+          "isCorrect": true,
+          "why": "Đúng. Kế toán chi tiết minh họa cho kế toán tổng hợp nên tổng số tiền chi tiết của từng đối tượng luôn phải khớp đúng với tài khoản tổng hợp."
         }
       ],
       "conclusion": "Nguyên tắc đối chiếu: Tổng chi tiết = Số liệu tài khoản tổng hợp tương ứng."
@@ -298,27 +298,27 @@ window.QUIZ_SET_4 = {
       "options": [
         {
           "key": "A",
+          "text": "Tài sản ngắn hạn.",
+          "isCorrect": true,
+          "why": "Đúng. Nguyên vật liệu (TK 152) là tài sản dự trữ để sản xuất trong kỳ kinh doanh bình thường nên thuộc Tài sản ngắn hạn."
+        },
+        {
+          "key": "B",
           "text": "Tài sản dài hạn.",
           "isCorrect": false,
           "why": "Sai. Nguyên vật liệu luân chuyển trong 1 chu kỳ sản xuất kinh doanh (thường dưới 12 tháng), không phải dài hạn."
         },
         {
-          "key": "B",
-          "text": "Tài sản ngắn hạn (mục Hàng tồn kho).",
-          "isCorrect": true,
-          "why": "Đúng. Nguyên vật liệu (TK 152) là tài sản dự trữ để sản xuất trong kỳ kinh doanh bình thường nên thuộc Tài sản ngắn hạn."
-        },
-        {
           "key": "C",
-          "text": "Nợ phải trả ngắn hạn.",
-          "isCorrect": false,
-          "why": "Sai. Nguyên vật liệu là nguồn lực doanh nghiệp đang sở hữu, không phải nghĩa vụ nợ."
-        },
-        {
-          "key": "D",
           "text": "Vốn chủ sở hữu.",
           "isCorrect": false,
           "why": "Sai. Vốn chủ sở hữu phản ánh nguồn gốc vốn, không phải vật tư hiện hữu."
+        },
+        {
+          "key": "D",
+          "text": "Nợ phải trả ngắn hạn.",
+          "isCorrect": false,
+          "why": "Sai. Nguyên vật liệu là nguồn lực doanh nghiệp đang sở hữu, không phải nghĩa vụ nợ."
         }
       ],
       "conclusion": "Nguyên vật liệu, CCDC, chi phí dở dang, thành phẩm, hàng hóa đều thuộc Hàng tồn kho (Tài sản ngắn hạn)."
@@ -330,21 +330,21 @@ window.QUIZ_SET_4 = {
       "options": [
         {
           "key": "A",
-          "text": "Tài sản ngắn hạn.",
+          "text": "Nợ phải trả dài hạn.",
           "isCorrect": false,
-          "why": "Sai. Thời gian sử dụng 10 năm (> 1 năm) nên không phải ngắn hạn."
+          "why": "Sai. Đây là quyền tài sản doanh nghiệp nắm giữ, không phải khoản nợ."
         },
         {
           "key": "B",
-          "text": "Tài sản dài hạn (Tài sản cố định vô hình).",
+          "text": "Tài sản dài hạn.",
           "isCorrect": true,
           "why": "Đúng. Bằng sáng chế không có hình thái vật chất, giá trị lớn (300 triệu) và mang lại lợi ích kinh tế trong 10 năm nên là TSCĐ vô hình (TK 213)."
         },
         {
           "key": "C",
-          "text": "Nợ phải trả dài hạn.",
+          "text": "Tài sản ngắn hạn.",
           "isCorrect": false,
-          "why": "Sai. Đây là quyền tài sản doanh nghiệp nắm giữ, không phải khoản nợ."
+          "why": "Sai. Thời gian sử dụng 10 năm (> 1 năm) nên không phải ngắn hạn."
         },
         {
           "key": "D",
@@ -362,27 +362,27 @@ window.QUIZ_SET_4 = {
       "options": [
         {
           "key": "A",
-          "text": "Tài sản ngắn hạn.",
-          "isCorrect": false,
-          "why": "Sai. Đây là nghĩa vụ phải chi trả cho nhân viên, không phải tài sản."
-        },
-        {
-          "key": "B",
-          "text": "Nợ phải trả ngắn hạn.",
-          "isCorrect": true,
-          "why": "Đúng. Tiền lương chưa trả (TK 334) là nghĩa vụ hiện tại phải thanh toán sớm (trong vòng 12 tháng) nên thuộc Nợ phải trả ngắn hạn."
-        },
-        {
-          "key": "C",
           "text": "Nợ phải trả dài hạn.",
           "isCorrect": false,
           "why": "Sai. Lương nhân viên thường thanh toán ngay tháng sau, không kéo dài trên 1 năm."
         },
         {
-          "key": "D",
+          "key": "B",
           "text": "Vốn chủ sở hữu.",
           "isCorrect": false,
           "why": "Sai. Lương nợ người lao động là nợ bên ngoài chủ sở hữu, không phải vốn chủ."
+        },
+        {
+          "key": "C",
+          "text": "Nợ phải trả ngắn hạn.",
+          "isCorrect": true,
+          "why": "Đúng. Tiền lương chưa trả (TK 334) là nghĩa vụ hiện tại phải thanh toán sớm (trong vòng 12 tháng) nên thuộc Nợ phải trả ngắn hạn."
+        },
+        {
+          "key": "D",
+          "text": "Tài sản ngắn hạn.",
+          "isCorrect": false,
+          "why": "Sai. Đây là nghĩa vụ phải chi trả cho nhân viên, không phải tài sản."
         }
       ],
       "conclusion": "TK 334 (Phải trả người lao động) luôn thuộc nhóm Nợ phải trả ngắn hạn."
@@ -400,9 +400,9 @@ window.QUIZ_SET_4 = {
         },
         {
           "key": "B",
-          "text": "Nợ phải trả.",
+          "text": "Doanh thu hoạt động tài chính.",
           "isCorrect": false,
-          "why": "Sai. Doanh nghiệp không nợ bên ngoài hai khoản này; chúng thuộc quyền của chủ sở hữu."
+          "why": "Sai. Doanh thu là TK loại 5, không có số dư cuối kỳ; còn TK 421 và 414 là TK nguồn vốn trên BCĐKT."
         },
         {
           "key": "C",
@@ -412,9 +412,9 @@ window.QUIZ_SET_4 = {
         },
         {
           "key": "D",
-          "text": "Doanh thu hoạt động tài chính.",
+          "text": "Nợ phải trả.",
           "isCorrect": false,
-          "why": "Sai. Doanh thu là TK loại 5, không có số dư cuối kỳ; còn TK 421 và 414 là TK nguồn vốn trên BCĐKT."
+          "why": "Sai. Doanh nghiệp không nợ bên ngoài hai khoản này; chúng thuộc quyền của chủ sở hữu."
         }
       ],
       "conclusion": "Các quỹ như Quỹ đầu tư phát triển (414) và Lợi nhuận chưa phân phối (421) thuộc Vốn chủ sở hữu (loại 4)."
@@ -426,27 +426,27 @@ window.QUIZ_SET_4 = {
       "options": [
         {
           "key": "A",
-          "text": "Tài sản dài hạn.",
-          "isCorrect": false,
-          "why": "Sai. Tiền vay là nguồn hình thành vốn (nghĩa vụ phải trả lại), không phải tài sản."
-        },
-        {
-          "key": "B",
           "text": "Nợ phải trả ngắn hạn.",
           "isCorrect": false,
           "why": "Sai. Thời hạn vay 5 năm (> 12 tháng) nên phần chưa đến hạn trả trong 12 tháng tới là dài hạn."
         },
         {
-          "key": "C",
-          "text": "Nợ phải trả dài hạn.",
-          "isCorrect": true,
-          "why": "Đúng. Khoản vay có thời hạn thanh toán trên 12 tháng thuộc Nợ phải trả dài hạn (TK 341)."
-        },
-        {
-          "key": "D",
+          "key": "B",
           "text": "Vốn góp của chủ sở hữu.",
           "isCorrect": false,
           "why": "Sai. Ngân hàng là chủ nợ cho vay lấy lãi, không phải chủ sở hữu góp vốn."
+        },
+        {
+          "key": "C",
+          "text": "Tài sản dài hạn.",
+          "isCorrect": false,
+          "why": "Sai. Tiền vay là nguồn hình thành vốn (nghĩa vụ phải trả lại), không phải tài sản."
+        },
+        {
+          "key": "D",
+          "text": "Nợ phải trả dài hạn.",
+          "isCorrect": true,
+          "why": "Đúng. Khoản vay có thời hạn thanh toán trên 12 tháng thuộc Nợ phải trả dài hạn (TK 341)."
         }
       ],
       "conclusion": "Vay và nợ thuê tài chính thời hạn trên 12 tháng thuộc Nợ phải trả dài hạn."
@@ -490,27 +490,27 @@ window.QUIZ_SET_4 = {
       "options": [
         {
           "key": "A",
-          "text": "Tài sản ngắn hạn.",
-          "isCorrect": false,
-          "why": "Sai. Nhà xưởng sau khi xây xong là TSCĐ dài hạn nên quá trình xây dựng dở dang cũng thuộc Tài sản dài hạn."
-        },
-        {
-          "key": "B",
           "text": "Tài sản dài hạn.",
           "isCorrect": true,
           "why": "Đúng. Chi phí đầu tư xây dựng nhà xưởng đang dở dang (TK 241) thuộc nhóm Tài sản dở dang dài hạn trong Tài sản dài hạn."
         },
         {
-          "key": "C",
+          "key": "B",
           "text": "Nợ phải trả dài hạn.",
           "isCorrect": false,
           "why": "Sai. Đây là tài sản đang hình thành của doanh nghiệp, không phải nghĩa vụ nợ."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "Chi phí sản xuất kinh doanh trong kỳ.",
           "isCorrect": false,
           "why": "Sai. Chi phí xây dựng cơ bản được vốn hóa thành tài sản, không tính vào chi phí hoạt động trong kỳ."
+        },
+        {
+          "key": "D",
+          "text": "Tài sản ngắn hạn.",
+          "isCorrect": false,
+          "why": "Sai. Nhà xưởng sau khi xây xong là TSCĐ dài hạn nên quá trình xây dựng dở dang cũng thuộc Tài sản dài hạn."
         }
       ],
       "conclusion": "Xây dựng cơ bản dở dang (TK 241) là Tài sản dài hạn; khi bàn giao đưa vào dùng sẽ kết chuyển sang TSCĐ (TK 211)."
@@ -528,21 +528,21 @@ window.QUIZ_SET_4 = {
         },
         {
           "key": "B",
-          "text": "Nợ phải trả dài hạn.",
-          "isCorrect": false,
-          "why": "Sai. Chỉ khi doanh nghiệp \"Nhận ký quỹ, ký cược dài hạn\" của bên khác (TK 344) mới là Nợ phải trả dài hạn."
-        },
-        {
-          "key": "C",
           "text": "Chi phí bán hàng.",
           "isCorrect": false,
           "why": "Sai. Tiền đặt cọc không phải là khoản chi phí mất đi."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "Vốn chủ sở hữu.",
           "isCorrect": false,
           "why": "Sai. Tiền ký quỹ là tài sản, không phải nguồn vốn chủ."
+        },
+        {
+          "key": "D",
+          "text": "Nợ phải trả dài hạn.",
+          "isCorrect": false,
+          "why": "Sai. Chỉ khi doanh nghiệp \"Nhận ký quỹ, ký cược dài hạn\" của bên khác (TK 344) mới là Nợ phải trả dài hạn."
         }
       ],
       "conclusion": "Đi ký quỹ/ký cược (TK 244) = Tài sản. Nhận ký quỹ/ký cược (TK 344) = Nợ phải trả."
@@ -554,27 +554,27 @@ window.QUIZ_SET_4 = {
       "options": [
         {
           "key": "A",
-          "text": "Tài sản ngắn hạn.",
-          "isCorrect": false,
-          "why": "Sai. Tiền đặt cọc phải trả lại cho đại lý khi hết hợp đồng nên không phải tài sản tự do không có nghĩa vụ."
-        },
-        {
-          "key": "B",
           "text": "Tài sản dài hạn.",
           "isCorrect": false,
           "why": "Sai. Đem đi ký quỹ mới là tài sản; còn nhận ký quỹ phát sinh nghĩa vụ phải hoàn trả."
         },
         {
-          "key": "C",
-          "text": "Nợ phải trả dài hạn.",
-          "isCorrect": true,
-          "why": "Đúng. Doanh nghiệp có nghĩa vụ hoàn trả khoản tiền đặt cọc cho đại lý sau 2 năm (> 12 tháng), hạch toán ở TK 344 (Nợ phải trả dài hạn)."
+          "key": "B",
+          "text": "Tài sản ngắn hạn.",
+          "isCorrect": false,
+          "why": "Sai. Tiền đặt cọc phải trả lại cho đại lý khi hết hợp đồng nên không phải tài sản tự do không có nghĩa vụ."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "Thu nhập khác.",
           "isCorrect": false,
           "why": "Sai. Khoản đặt cọc có hoàn lại không được ghi nhận là thu nhập."
+        },
+        {
+          "key": "D",
+          "text": "Nợ phải trả dài hạn.",
+          "isCorrect": true,
+          "why": "Đúng. Doanh nghiệp có nghĩa vụ hoàn trả khoản tiền đặt cọc cho đại lý sau 2 năm (> 12 tháng), hạch toán ở TK 344 (Nợ phải trả dài hạn)."
         }
       ],
       "conclusion": "Phân biệt hai chiều: \"Đem đi ký quỹ\" là Tài sản (244); \"Nhận ký quỹ\" là Nợ phải trả (344)."
@@ -586,9 +586,9 @@ window.QUIZ_SET_4 = {
       "options": [
         {
           "key": "A",
-          "text": "Giả định Thực thể kinh doanh.",
+          "text": "Nguyên tắc Bảo mật.",
           "isCorrect": false,
-          "why": "Sai. Thực thể kinh doanh tách biệt chủ sở hữu và doanh nghiệp."
+          "why": "Sai. Bảo mật là nguyên tắc đạo đức nghề nghiệp."
         },
         {
           "key": "B",
@@ -598,9 +598,9 @@ window.QUIZ_SET_4 = {
         },
         {
           "key": "C",
-          "text": "Nguyên tắc Bảo mật.",
+          "text": "Giả định Thực thể kinh doanh.",
           "isCorrect": false,
-          "why": "Sai. Bảo mật là nguyên tắc đạo đức nghề nghiệp."
+          "why": "Sai. Thực thể kinh doanh tách biệt chủ sở hữu và doanh nghiệp."
         },
         {
           "key": "D",
@@ -618,15 +618,15 @@ window.QUIZ_SET_4 = {
       "options": [
         {
           "key": "A",
-          "text": "Vì các yếu tố này không quan trọng với doanh nghiệp.",
-          "isCorrect": false,
-          "why": "Sai. Chúng rất quan trọng với thành công của doanh nghiệp, nhưng kế toán bị giới hạn bởi thước đo."
-        },
-        {
-          "key": "B",
           "text": "Vì chúng không thể đo lường một cách đáng tin cậy bằng đơn vị tiền tệ.",
           "isCorrect": true,
           "why": "Đúng. Theo giả định Đơn vị tiền tệ, báo cáo tài chính chỉ ghi nhận những đối tượng và giao dịch có thể biểu hiện một cách khách quan bằng tiền."
+        },
+        {
+          "key": "B",
+          "text": "Vì chúng thuộc Kế toán Quản trị của Nhà nước.",
+          "isCorrect": false,
+          "why": "Sai. Không liên quan."
         },
         {
           "key": "C",
@@ -636,9 +636,9 @@ window.QUIZ_SET_4 = {
         },
         {
           "key": "D",
-          "text": "Vì chúng thuộc Kế toán Quản trị của Nhà nước.",
+          "text": "Vì các yếu tố này không quan trọng với doanh nghiệp.",
           "isCorrect": false,
-          "why": "Sai. Không liên quan."
+          "why": "Sai. Chúng rất quan trọng với thành công của doanh nghiệp, nhưng kế toán bị giới hạn bởi thước đo."
         }
       ],
       "conclusion": "Giả định Đơn vị tiền tệ giới hạn phạm vi ghi nhận của BCTC ở những yếu tố quy đổi tin cậy ra tiền."
@@ -650,27 +650,27 @@ window.QUIZ_SET_4 = {
       "options": [
         {
           "key": "A",
-          "text": "Giả định Kỳ kế toán.",
-          "isCorrect": true,
-          "why": "Đúng. Giả định Kỳ kế toán cho phép ngắt quãng thời gian hoạt động để định kỳ đo lường lãi lỗ và tình hình tài chính phục vụ người dùng."
-        },
-        {
-          "key": "B",
-          "text": "Nguyên tắc Giá gốc.",
-          "isCorrect": false,
-          "why": "Sai. Giá gốc nói về cách tính giá tài sản."
-        },
-        {
-          "key": "C",
           "text": "Nguyên tắc Công khai.",
           "isCorrect": false,
           "why": "Sai. Công khai nói về việc công bố thông tin BCTC."
         },
         {
-          "key": "D",
+          "key": "B",
           "text": "Nguyên tắc Khách quan.",
           "isCorrect": false,
           "why": "Sai. Khách quan yêu cầu bằng chứng xác thực khi ghi sổ."
+        },
+        {
+          "key": "C",
+          "text": "Giả định Kỳ kế toán.",
+          "isCorrect": true,
+          "why": "Đúng. Giả định Kỳ kế toán cho phép ngắt quãng thời gian hoạt động để định kỳ đo lường lãi lỗ và tình hình tài chính phục vụ người dùng."
+        },
+        {
+          "key": "D",
+          "text": "Nguyên tắc Giá gốc.",
+          "isCorrect": false,
+          "why": "Sai. Giá gốc nói về cách tính giá tài sản."
         }
       ],
       "conclusion": "Giả định Kỳ kế toán là nền tảng cho việc lập BCTC định kỳ tháng, quý, năm."
@@ -682,27 +682,27 @@ window.QUIZ_SET_4 = {
       "options": [
         {
           "key": "A",
+          "text": "Nguyên tắc Giá gốc.",
+          "isCorrect": false,
+          "why": "Sai. Giá gốc xác định giá trị tài sản khi mua."
+        },
+        {
+          "key": "B",
           "text": "Nguyên tắc Thận trọng.",
           "isCorrect": false,
           "why": "Sai. Dù có yếu tố đầy đủ nghĩa vụ, nguyên tắc trực tiếp quy định thời điểm ghi nhận theo lúc phát sinh chứ không chờ lúc trả tiền là Cơ sở dồn tích."
         },
         {
-          "key": "B",
+          "key": "C",
           "text": "Nguyên tắc Cơ sở dồn tích.",
           "isCorrect": true,
           "why": "Đúng. Chi phí phát sinh và mang lại lợi ích trong tháng 12 nên phải ghi nhận ngay vào tháng 12/2026 (bút toán Nợ 642 / Có 335 hoặc 331), không chờ tháng 01/2027 khi chi tiền."
         },
         {
-          "key": "C",
+          "key": "D",
           "text": "Nguyên tắc Nhất quán.",
           "isCorrect": false,
           "why": "Sai. Nhất quán yêu cầu giữ ổn định phương pháp giữa các kỳ."
-        },
-        {
-          "key": "D",
-          "text": "Nguyên tắc Giá gốc.",
-          "isCorrect": false,
-          "why": "Sai. Giá gốc xác định giá trị tài sản khi mua."
         }
       ],
       "conclusion": "Cơ sở dồn tích áp dụng cho cả Doanh thu lẫn Chi phí: phát sinh kỳ nào ghi kỳ đó, không phụ thuộc thời điểm thu/chi tiền."
@@ -746,27 +746,27 @@ window.QUIZ_SET_4 = {
       "options": [
         {
           "key": "A",
-          "text": "Nguyên tắc Thận trọng (không ghi nhận thu nhập chưa chắc chắn).",
-          "isCorrect": true,
-          "why": "Đúng. Khoản thưởng mới là lời hứa chưa có bằng chứng chắc chắn đã thực hiện, nên thận trọng không cho phép ghi nhận trước."
-        },
-        {
-          "key": "B",
           "text": "Nguyên tắc Trọng yếu.",
           "isCorrect": false,
           "why": "Sai. 50 triệu không phải lý do loại bỏ; lý do cốt lõi là tính chưa chắc chắn."
         },
         {
-          "key": "C",
+          "key": "B",
           "text": "Nguyên tắc Nhất quán.",
           "isCorrect": false,
           "why": "Sai. Nhất quán không liên quan đến lời hứa thưởng."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "Giả định Kỳ kế toán.",
           "isCorrect": false,
           "why": "Sai. Vấn đề ở đây là điều kiện ghi nhận thu nhập chưa chắc chắn, không phải việc chia kỳ."
+        },
+        {
+          "key": "D",
+          "text": "Nguyên tắc Thận trọng.",
+          "isCorrect": true,
+          "why": "Đúng. Khoản thưởng mới là lời hứa chưa có bằng chứng chắc chắn đã thực hiện, nên thận trọng không cho phép ghi nhận trước."
         }
       ],
       "conclusion": "Lời hứa miệng hoặc khoản lãi chưa thực hiện tuyệt đối không được ghi nhận trước theo nguyên tắc Thận trọng."
@@ -784,9 +784,9 @@ window.QUIZ_SET_4 = {
         },
         {
           "key": "B",
-          "text": "Nguyên tắc Khách quan.",
+          "text": "Nguyên tắc Công khai.",
           "isCorrect": false,
-          "why": "Sai. Khách quan nói về bằng chứng chứng từ."
+          "why": "Sai. Công khai liên quan đến công bố BCTC."
         },
         {
           "key": "C",
@@ -796,9 +796,9 @@ window.QUIZ_SET_4 = {
         },
         {
           "key": "D",
-          "text": "Nguyên tắc Công khai.",
+          "text": "Nguyên tắc Khách quan.",
           "isCorrect": false,
-          "why": "Sai. Công khai liên quan đến công bố BCTC."
+          "why": "Sai. Khách quan nói về bằng chứng chứng từ."
         }
       ],
       "conclusion": "Nguyên tắc Trọng yếu cho phép đơn giản hóa các khoản mục giá trị rất nhỏ không ảnh hưởng đến tính trung thực, hợp lý của BCTC."
@@ -810,27 +810,27 @@ window.QUIZ_SET_4 = {
       "options": [
         {
           "key": "A",
-          "text": "Nguyên tắc Khách quan.",
-          "isCorrect": true,
-          "why": "Đúng. Nguyên tắc Khách quan đòi hỏi thông tin kế toán trung thực, không thiên vị và dựa trên bằng chứng có thể kiểm chứng."
-        },
-        {
-          "key": "B",
           "text": "Nguyên tắc Phù hợp.",
           "isCorrect": false,
           "why": "Sai. Phù hợp quy định ghép doanh thu và chi phí cùng kỳ."
         },
         {
-          "key": "C",
-          "text": "Nguyên tắc Nhất quán.",
-          "isCorrect": false,
-          "why": "Sai. Nhất quán nói về sự ổn định phương pháp giữa các kỳ."
-        },
-        {
-          "key": "D",
+          "key": "B",
           "text": "Nguyên tắc Trọng yếu.",
           "isCorrect": false,
           "why": "Sai. Trọng yếu nói về ngưỡng ảnh hưởng của thông tin."
+        },
+        {
+          "key": "C",
+          "text": "Nguyên tắc Khách quan.",
+          "isCorrect": true,
+          "why": "Đúng. Nguyên tắc Khách quan đòi hỏi thông tin kế toán trung thực, không thiên vị và dựa trên bằng chứng có thể kiểm chứng."
+        },
+        {
+          "key": "D",
+          "text": "Nguyên tắc Nhất quán.",
+          "isCorrect": false,
+          "why": "Sai. Nhất quán nói về sự ổn định phương pháp giữa các kỳ."
         }
       ],
       "conclusion": "Khách quan = Số liệu trung thực, có chứng từ làm bằng chứng kiểm tra được."
@@ -848,15 +848,15 @@ window.QUIZ_SET_4 = {
         },
         {
           "key": "B",
-          "text": "Giúp người sử dụng nắm bắt đúng thực trạng, giảm bớt hiểu sai và không che giấu sự kiện quan trọng.",
-          "isCorrect": true,
-          "why": "Đúng. Công khai BCTC giúp tăng tính minh bạch, hỗ trợ nhà đầu tư, chủ nợ và Nhà nước giám sát chính xác."
-        },
-        {
-          "key": "C",
           "text": "Thay thế hoàn toàn việc kiểm toán độc lập.",
           "isCorrect": false,
           "why": "Sai. Công khai và kiểm toán là hai yêu cầu riêng biệt bổ sung cho nhau."
+        },
+        {
+          "key": "C",
+          "text": "Giúp người sử dụng nắm bắt đúng thực trạng, giảm bớt hiểu sai và không che giấu sự kiện quan trọng.",
+          "isCorrect": true,
+          "why": "Đúng. Công khai BCTC giúp tăng tính minh bạch, hỗ trợ nhà đầu tư, chủ nợ và Nhà nước giám sát chính xác."
         },
         {
           "key": "D",
@@ -874,15 +874,15 @@ window.QUIZ_SET_4 = {
       "options": [
         {
           "key": "A",
-          "text": "Để tuân thủ nguyên tắc Phù hợp (chi phí gắn với từng kỳ tạo ra doanh thu).",
-          "isCorrect": true,
-          "why": "Đúng. Lợi ích quảng cáo kéo dài 12 tháng nên phải phân bổ chi phí tương ứng vào 12 tháng để khớp với doanh thu các tháng đó."
-        },
-        {
-          "key": "B",
           "text": "Để tuân thủ nguyên tắc Bảo mật.",
           "isCorrect": false,
           "why": "Sai. Bảo mật là nguyên tắc đạo đức nghề nghiệp."
+        },
+        {
+          "key": "B",
+          "text": "Để làm giảm tổng tài sản trên Bảng cân đối kế toán ngay lập tức.",
+          "isCorrect": false,
+          "why": "Sai. Phân bổ dần giúp phản ánh đúng giá trị tài sản trả trước còn lại (TK 242)."
         },
         {
           "key": "C",
@@ -892,9 +892,9 @@ window.QUIZ_SET_4 = {
         },
         {
           "key": "D",
-          "text": "Để làm giảm tổng tài sản trên Bảng cân đối kế toán ngay lập tức.",
-          "isCorrect": false,
-          "why": "Sai. Phân bổ dần giúp phản ánh đúng giá trị tài sản trả trước còn lại (TK 242)."
+          "text": "Để tuân thủ nguyên tắc Phù hợp.",
+          "isCorrect": true,
+          "why": "Đúng. Lợi ích quảng cáo kéo dài 12 tháng nên phải phân bổ chi phí tương ứng vào 12 tháng để khớp với doanh thu các tháng đó."
         }
       ],
       "conclusion": "Phân bổ chi phí trả trước qua nhiều kỳ là ứng dụng trực tiếp của nguyên tắc Phù hợp và Cơ sở dồn tích."
@@ -906,27 +906,27 @@ window.QUIZ_SET_4 = {
       "options": [
         {
           "key": "A",
-          "text": "Tính kịp thời.",
-          "isCorrect": true,
-          "why": "Đúng. Thông tin kế toán phải đến tay người sử dụng đúng lúc họ cần ra quyết định; nếu quá trễ sẽ giảm hoặc mất giá trị hữu ích."
-        },
-        {
-          "key": "B",
-          "text": "Tính dễ hiểu.",
-          "isCorrect": false,
-          "why": "Sai. Nộp trễ không làm câu chữ trong báo cáo khó hiểu hơn, mà làm thông tin lỗi thời."
-        },
-        {
-          "key": "C",
           "text": "Tính bảo mật.",
           "isCorrect": false,
           "why": "Sai. Không liên quan đến bảo mật."
         },
         {
-          "key": "D",
+          "key": "B",
           "text": "Tính giá gốc.",
           "isCorrect": false,
           "why": "Sai. Không liên quan đến cách xác định giá gốc."
+        },
+        {
+          "key": "C",
+          "text": "Tính kịp thời.",
+          "isCorrect": true,
+          "why": "Đúng. Thông tin kế toán phải đến tay người sử dụng đúng lúc họ cần ra quyết định; nếu quá trễ sẽ giảm hoặc mất giá trị hữu ích."
+        },
+        {
+          "key": "D",
+          "text": "Tính dễ hiểu.",
+          "isCorrect": false,
+          "why": "Sai. Nộp trễ không làm câu chữ trong báo cáo khó hiểu hơn, mà làm thông tin lỗi thời."
         }
       ],
       "conclusion": "6 yêu cầu cơ bản của thông tin kế toán: Đầy đủ, Kịp thời, Rõ ràng dễ hiểu, Trung thực, Liên tục, Có thể so sánh."
@@ -938,27 +938,27 @@ window.QUIZ_SET_4 = {
       "options": [
         {
           "key": "A",
-          "text": "Có thể so sánh được.",
-          "isCorrect": true,
-          "why": "Đúng. Có cả số đầu kỳ và cuối kỳ giúp người đọc so sánh biến động tăng/giảm và xu hướng tài chính của doanh nghiệp qua thời gian."
-        },
-        {
-          "key": "B",
           "text": "Tính bảo mật.",
           "isCorrect": false,
           "why": "Sai. Không liên quan đến bảo mật."
         },
         {
-          "key": "C",
-          "text": "Tính pháp lệnh của KTQT.",
-          "isCorrect": false,
-          "why": "Sai. KTQT không có tính pháp lệnh."
+          "key": "B",
+          "text": "Có thể so sánh được.",
+          "isCorrect": true,
+          "why": "Đúng. Có cả số đầu kỳ và cuối kỳ giúp người đọc so sánh biến động tăng/giảm và xu hướng tài chính của doanh nghiệp qua thời gian."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "Đơn vị hiện vật.",
           "isCorrect": false,
           "why": "Sai. Bảng CĐKT chỉ trình bày theo thước đo tiền tệ."
+        },
+        {
+          "key": "D",
+          "text": "Tính pháp lệnh của KTQT.",
+          "isCorrect": false,
+          "why": "Sai. KTQT không có tính pháp lệnh."
         }
       ],
       "conclusion": "Cột so sánh (kỳ trước/đầu năm) là công cụ bảo đảm yêu cầu \"Có thể so sánh được\" trên BCTC."
@@ -970,9 +970,9 @@ window.QUIZ_SET_4 = {
       "options": [
         {
           "key": "A",
-          "text": "Tính chính trực.",
-          "isCorrect": true,
-          "why": "Đúng. Chính trực đòi hỏi kế toán phải thẳng thắn, trung thực, không gắn tên mình với số liệu sai sự thật hoặc gian lận."
+          "text": "Nguyên tắc Giá gốc.",
+          "isCorrect": false,
+          "why": "Sai. Giá gốc là nguyên tắc kỹ thuật kế toán."
         },
         {
           "key": "B",
@@ -982,9 +982,9 @@ window.QUIZ_SET_4 = {
         },
         {
           "key": "C",
-          "text": "Nguyên tắc Giá gốc.",
-          "isCorrect": false,
-          "why": "Sai. Giá gốc là nguyên tắc kỹ thuật kế toán."
+          "text": "Tính chính trực.",
+          "isCorrect": true,
+          "why": "Đúng. Chính trực đòi hỏi kế toán phải thẳng thắn, trung thực, không gắn tên mình với số liệu sai sự thật hoặc gian lận."
         },
         {
           "key": "D",
@@ -1002,27 +1002,27 @@ window.QUIZ_SET_4 = {
       "options": [
         {
           "key": "A",
-          "text": "Tính khách quan.",
-          "isCorrect": true,
-          "why": "Đúng. Tính khách quan yêu cầu công tâm, độc lập xét đoán, không bị chi phối bởi thiên vị hay áp lực bên ngoài."
-        },
-        {
-          "key": "B",
-          "text": "Tính bảo mật.",
-          "isCorrect": false,
-          "why": "Sai. Bảo mật nói về việc giữ kín thông tin."
-        },
-        {
-          "key": "C",
           "text": "Tính nhất quán.",
           "isCorrect": false,
           "why": "Sai. Nhất quán là nguyên tắc kỹ thuật kế toán."
         },
         {
-          "key": "D",
+          "key": "B",
           "text": "Giả định Kỳ kế toán.",
           "isCorrect": false,
           "why": "Sai. Đây là giả định kế toán."
+        },
+        {
+          "key": "C",
+          "text": "Tính bảo mật.",
+          "isCorrect": false,
+          "why": "Sai. Bảo mật nói về việc giữ kín thông tin."
+        },
+        {
+          "key": "D",
+          "text": "Tính khách quan.",
+          "isCorrect": true,
+          "why": "Đúng. Tính khách quan yêu cầu công tâm, độc lập xét đoán, không bị chi phối bởi thiên vị hay áp lực bên ngoài."
         }
       ],
       "conclusion": "Khách quan (đạo đức) = công tâm, không thiên vị, không xung đột lợi ích."
@@ -1040,9 +1040,9 @@ window.QUIZ_SET_4 = {
         },
         {
           "key": "B",
-          "text": "Tính bảo mật.",
+          "text": "Tính so sánh.",
           "isCorrect": false,
-          "why": "Sai. Cập nhật kiến thức không thuộc phạm vi giữ bí mật."
+          "why": "Sai. Đây là đặc điểm chất lượng thông tin BCTC."
         },
         {
           "key": "C",
@@ -1052,9 +1052,9 @@ window.QUIZ_SET_4 = {
         },
         {
           "key": "D",
-          "text": "Tính so sánh.",
+          "text": "Tính bảo mật.",
           "isCorrect": false,
-          "why": "Sai. Đây là đặc điểm chất lượng thông tin BCTC."
+          "why": "Sai. Cập nhật kiến thức không thuộc phạm vi giữ bí mật."
         }
       ],
       "conclusion": "Năng lực chuyên môn & tính thận trọng đòi hỏi học hỏi liên tục và thực hiện công việc cẩn thận."
@@ -1066,27 +1066,27 @@ window.QUIZ_SET_4 = {
       "options": [
         {
           "key": "A",
-          "text": "Tính bảo mật và Tư cách nghề nghiệp.",
-          "isCorrect": true,
-          "why": "Đúng. Mã số thuế vẫn giúp nhận diện doanh nghiệp, gây lộ thông tin mật và làm ảnh hưởng uy tín nghề kế toán."
-        },
-        {
-          "key": "B",
           "text": "Nguyên tắc Giá gốc.",
           "isCorrect": false,
           "why": "Sai. Không liên quan đến tính giá tài sản."
         },
         {
-          "key": "C",
-          "text": "Nguyên tắc Phù hợp.",
-          "isCorrect": false,
-          "why": "Sai. Không liên quan đến ghép cặp doanh thu và chi phí."
-        },
-        {
-          "key": "D",
+          "key": "B",
           "text": "Giả định Hoạt động liên tục.",
           "isCorrect": false,
           "why": "Sai. Không liên quan."
+        },
+        {
+          "key": "C",
+          "text": "Tính bảo mật và Tư cách nghề nghiệp.",
+          "isCorrect": true,
+          "why": "Đúng. Mã số thuế vẫn giúp nhận diện doanh nghiệp, gây lộ thông tin mật và làm ảnh hưởng uy tín nghề kế toán."
+        },
+        {
+          "key": "D",
+          "text": "Nguyên tắc Phù hợp.",
+          "isCorrect": false,
+          "why": "Sai. Không liên quan đến ghép cặp doanh thu và chi phí."
         }
       ],
       "conclusion": "Không bao giờ chia sẻ chứng từ, bảng lương hay dữ liệu khách hàng lên mạng xã hội hoặc kênh không được phép."
@@ -1130,27 +1130,27 @@ window.QUIZ_SET_4 = {
       "options": [
         {
           "key": "A",
-          "text": "Được phép kiêm nhiệm tùy ý để tiết kiệm chi phí.",
-          "isCorrect": false,
-          "why": "Sai. Điều này tạo ra rủi ro gian lận và mất kiểm soát nội bộ nghiêm trọng."
-        },
-        {
-          "key": "B",
           "text": "Không được phép, vì đây là hành vi bị nghiêm cấm theo Điều 14 Luật Kế toán.",
           "isCorrect": true,
           "why": "Đúng. Khoản 7 Điều 14 nghiêm cấm người quản lý điều hành kiêm làm kế toán, thủ kho, thủ quỹ hoặc mua bán tài sản (trừ DNTN và hộ kinh doanh cá thể)."
         },
         {
-          "key": "C",
+          "key": "B",
           "text": "Chỉ được kiêm nhiệm nếu có thêm chứng chỉ ngoại ngữ.",
           "isCorrect": false,
           "why": "Sai. Chứng chỉ ngoại ngữ không liên quan đến nguyên tắc bất kiêm nhiệm."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "Được phép nếu công ty không vay ngân hàng.",
           "isCorrect": false,
           "why": "Sai. Quy định áp dụng cho công ty cổ phần, TNHH bất kể có vay ngân hàng hay không."
+        },
+        {
+          "key": "D",
+          "text": "Được phép kiêm nhiệm tùy ý để tiết kiệm chi phí.",
+          "isCorrect": false,
+          "why": "Sai. Điều này tạo ra rủi ro gian lận và mất kiểm soát nội bộ nghiêm trọng."
         }
       ],
       "conclusion": "Nguyên tắc bất kiêm nhiệm (Điều 14): Người quản lý điều hành không kiêm kế toán, thủ kho, thủ quỹ (trừ DNTN, hộ cá thể)."
@@ -1168,21 +1168,21 @@ window.QUIZ_SET_4 = {
         },
         {
           "key": "B",
-          "text": "Phải sử dụng đồng thời tiếng Việt và tiếng nước ngoài.",
-          "isCorrect": true,
-          "why": "Đúng. Điều 12 Luật Kế toán quy định chữ viết là tiếng Việt; nếu cần tiếng nước ngoài thì phải ghi song ngữ (tiếng Việt và tiếng nước ngoài)."
-        },
-        {
-          "key": "C",
           "text": "Cấm tuyệt đối mọi chữ nước ngoài trên chứng từ.",
           "isCorrect": false,
           "why": "Sai. Luật vẫn cho phép dùng song ngữ khi cần thiết (giao dịch quốc tế)."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "Không cần dịch sang tiếng Việt nếu kế toán đọc hiểu được.",
           "isCorrect": false,
           "why": "Sai. Vẫn phải sử dụng đồng thời tiếng Việt theo luật định."
+        },
+        {
+          "key": "D",
+          "text": "Phải sử dụng đồng thời tiếng Việt và tiếng nước ngoài.",
+          "isCorrect": true,
+          "why": "Đúng. Điều 12 Luật Kế toán quy định chữ viết là tiếng Việt; nếu cần tiếng nước ngoài thì phải ghi song ngữ (tiếng Việt và tiếng nước ngoài)."
         }
       ],
       "conclusion": "Chữ viết trong kế toán tại Việt Nam là tiếng Việt (hoặc song ngữ tiếng Việt + tiếng nước ngoài)."
@@ -1194,27 +1194,27 @@ window.QUIZ_SET_4 = {
       "options": [
         {
           "key": "A",
-          "text": "Đô la Mỹ (USD) cho mọi doanh nghiệp.",
-          "isCorrect": false,
-          "why": "Sai. USD chỉ được chọn làm đơn vị kế toán trong trường hợp đặc thù thu chi chủ yếu bằng ngoại tệ, và khi lập BCTC tại VN vẫn phải quy đổi sang VND."
-        },
-        {
-          "key": "B",
           "text": "Đồng Việt Nam (ký hiệu quốc gia là \"đ\", ký hiệu quốc tế là \"VND\").",
           "isCorrect": true,
           "why": "Đúng. Điều 11 Luật Kế toán quy định đơn vị tiền tệ kế toán tại Việt Nam là Đồng Việt Nam (VND)."
         },
         {
-          "key": "C",
-          "text": "Bất kỳ loại tiền tệ nào của nước xuất khẩu.",
+          "key": "B",
+          "text": "Đô la Mỹ (USD) cho mọi doanh nghiệp.",
           "isCorrect": false,
-          "why": "Sai. Ngoại tệ phát sinh phải ghi nguyên tệ và quy đổi ra VND."
+          "why": "Sai. USD chỉ được chọn làm đơn vị kế toán trong trường hợp đặc thù thu chi chủ yếu bằng ngoại tệ, và khi lập BCTC tại VN vẫn phải quy đổi sang VND."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "Chỉ vàng SJC.",
           "isCorrect": false,
           "why": "Sai. Vàng là hiện vật/hàng hóa/tài sản đặc biệt, không phải đơn vị tiền tệ kế toán."
+        },
+        {
+          "key": "D",
+          "text": "Bất kỳ loại tiền tệ nào của nước xuất khẩu.",
+          "isCorrect": false,
+          "why": "Sai. Ngoại tệ phát sinh phải ghi nguyên tệ và quy đổi ra VND."
         }
       ],
       "conclusion": "Đơn vị tiền tệ kế toán là VND; ngoại tệ phải quy đổi ra VND theo tỷ giá quy định."
@@ -1226,9 +1226,9 @@ window.QUIZ_SET_4 = {
       "options": [
         {
           "key": "A",
-          "text": "Gồm 2 tháng liên tiếp.",
+          "text": "Gồm 4 tháng liên tiếp.",
           "isCorrect": false,
-          "why": "Sai. 2 tháng không phải là 1 quý."
+          "why": "Sai. 1 quý luôn là 3 tháng, không phải 4 tháng."
         },
         {
           "key": "B",
@@ -1238,9 +1238,9 @@ window.QUIZ_SET_4 = {
         },
         {
           "key": "C",
-          "text": "Gồm 4 tháng liên tiếp.",
+          "text": "Gồm 2 tháng liên tiếp.",
           "isCorrect": false,
-          "why": "Sai. 1 quý luôn là 3 tháng, không phải 4 tháng."
+          "why": "Sai. 2 tháng không phải là 1 quý."
         },
         {
           "key": "D",
@@ -1258,15 +1258,15 @@ window.QUIZ_SET_4 = {
       "options": [
         {
           "key": "A",
-          "text": "Được phép gộp vì dưới 12 tháng.",
-          "isCorrect": false,
-          "why": "Sai. Điều kiện để được gộp là kỳ đầu tiên phải ngắn hơn 90 ngày (và tổng không quá 15 tháng)."
+          "text": "Không được phép gộp vì kỳ đầu tiên dài hơn 90 ngày.",
+          "isCorrect": true,
+          "why": "Đúng. Từ 15/06 đến 31/12 khoảng 6,5 tháng (> 90 ngày), nên công ty phải lập BCTC riêng cho năm 2026."
         },
         {
           "key": "B",
-          "text": "Không được phép gộp, vì kỳ đầu tiên dài hơn 90 ngày (khoảng 200 ngày).",
-          "isCorrect": true,
-          "why": "Đúng. Từ 15/06 đến 31/12 khoảng 6,5 tháng (> 90 ngày), nên công ty phải lập BCTC riêng cho năm 2026."
+          "text": "Doanh nghiệp tự do quyết định không cần theo quy định.",
+          "isCorrect": false,
+          "why": "Sai. Kỳ kế toán được quy định rõ trong Điều 13 Luật Kế toán."
         },
         {
           "key": "C",
@@ -1276,9 +1276,9 @@ window.QUIZ_SET_4 = {
         },
         {
           "key": "D",
-          "text": "Doanh nghiệp tự do quyết định không cần theo quy định.",
+          "text": "Được phép gộp vì dưới 12 tháng.",
           "isCorrect": false,
-          "why": "Sai. Kỳ kế toán được quy định rõ trong Điều 13 Luật Kế toán."
+          "why": "Sai. Điều kiện để được gộp là kỳ đầu tiên phải ngắn hơn 90 ngày (và tổng không quá 15 tháng)."
         }
       ],
       "conclusion": "Chỉ được gộp kỳ đầu/cuối khi thời gian ngắn hơn 90 ngày; nếu >= 90 ngày thì phải lập báo cáo riêng cho kỳ đó."
@@ -1290,27 +1290,27 @@ window.QUIZ_SET_4 = {
       "options": [
         {
           "key": "A",
-          "text": "Thông tư 200/2014/TT-BTC.",
-          "isCorrect": false,
-          "why": "Sai. Thông tư do Bộ Tài chính ban hành, là văn bản dưới luật hướng dẫn chế độ kế toán."
-        },
-        {
-          "key": "B",
-          "text": "Chuẩn mực kế toán Việt Nam (VAS).",
-          "isCorrect": false,
-          "why": "Sai. Chuẩn mực kế toán do Bộ Tài chính ban hành trên cơ sở Luật Kế toán."
-        },
-        {
-          "key": "C",
           "text": "Luật Kế toán do Quốc hội ban hành.",
           "isCorrect": true,
           "why": "Đúng. Luật Kế toán (2015) là hành lang pháp lý cao nhất; mọi nghị định, chuẩn mực và thông tư đều không được trái với Luật Kế toán."
         },
         {
-          "key": "D",
+          "key": "B",
           "text": "Quy chế tài chính nội bộ của doanh nghiệp.",
           "isCorrect": false,
           "why": "Sai. Quy chế nội bộ có phạm vi thấp nhất và phải tuân thủ pháp luật."
+        },
+        {
+          "key": "C",
+          "text": "Thông tư 200/2014/TT-BTC.",
+          "isCorrect": false,
+          "why": "Sai. Thông tư do Bộ Tài chính ban hành, là văn bản dưới luật hướng dẫn chế độ kế toán."
+        },
+        {
+          "key": "D",
+          "text": "Chuẩn mực kế toán Việt Nam (VAS).",
+          "isCorrect": false,
+          "why": "Sai. Chuẩn mực kế toán do Bộ Tài chính ban hành trên cơ sở Luật Kế toán."
         }
       ],
       "conclusion": "Thứ tự hiệu lực giảm dần: Luật Kế toán &rarr; Nghị định/Chuẩn mực (VAS) &rarr; Thông tư chế độ kế toán (TT 200, TT 133)."
@@ -1322,27 +1322,27 @@ window.QUIZ_SET_4 = {
       "options": [
         {
           "key": "A",
+          "text": "5 chuẩn mực.",
+          "isCorrect": false,
+          "why": "Sai. Quá ít so với thực tế."
+        },
+        {
+          "key": "B",
           "text": "12 chuẩn mực.",
           "isCorrect": false,
           "why": "Sai. Con số này ít hơn thực tế."
         },
         {
-          "key": "B",
+          "key": "C",
           "text": "26 chuẩn mực.",
           "isCorrect": true,
           "why": "Đúng. Việt Nam đã ban hành 26 Chuẩn mực kế toán (từ VAS 01 đến VAS 30, không có số 09, 12, 13, 20)."
         },
         {
-          "key": "C",
+          "key": "D",
           "text": "40 chuẩn mực.",
           "isCorrect": false,
           "why": "Sai. Nhiều hơn số lượng VAS hiện hành."
-        },
-        {
-          "key": "D",
-          "text": "5 chuẩn mực.",
-          "isCorrect": false,
-          "why": "Sai. Quá ít so với thực tế."
         }
       ],
       "conclusion": "Hệ thống Chuẩn mực kế toán Việt Nam (VAS) gồm 26 chuẩn mực do Bộ Tài chính ban hành."
@@ -1386,27 +1386,27 @@ window.QUIZ_SET_4 = {
       "options": [
         {
           "key": "A",
-          "text": "Tổng TS = 1.200 triệu; VCSH = 600 triệu.",
-          "isCorrect": true,
-          "why": "Đúng. Ban đầu VCSH = 1.000 - 400 = 600 triệu. Vay ngân hàng làm Tiền (TS) tăng 200 &rarr; TS = 1.200; Nợ phải trả tăng 200 &rarr; Nợ = 600. VCSH không đổi vẫn là 600 triệu."
-        },
-        {
-          "key": "B",
           "text": "Tổng TS = 1.200 triệu; VCSH = 800 triệu.",
           "isCorrect": false,
           "why": "Sai. Tiền đi vay là Nợ phải trả, không làm tăng Vốn chủ sở hữu."
         },
         {
-          "key": "C",
+          "key": "B",
           "text": "Tổng TS = 1.000 triệu; VCSH = 600 triệu.",
           "isCorrect": false,
           "why": "Sai. Tiền mặt nhận về từ khoản vay làm Tổng TS tăng lên 1.200 triệu."
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "Tổng TS = 800 triệu; VCSH = 400 triệu.",
           "isCorrect": false,
           "why": "Sai. Đi vay làm tăng TS và tăng nợ, không làm giảm."
+        },
+        {
+          "key": "D",
+          "text": "Tổng TS = 1.200 triệu; VCSH = 600 triệu.",
+          "isCorrect": true,
+          "why": "Đúng. Ban đầu VCSH = 1.000 - 400 = 600 triệu. Vay ngân hàng làm Tiền (TS) tăng 200 &rarr; TS = 1.200; Nợ phải trả tăng 200 &rarr; Nợ = 600. VCSH không đổi vẫn là 600 triệu."
         }
       ],
       "conclusion": "Đi vay làm tăng đồng thời Tài sản và Nợ phải trả, còn Vốn chủ sở hữu giữ nguyên."
@@ -1424,9 +1424,9 @@ window.QUIZ_SET_4 = {
         },
         {
           "key": "B",
-          "text": "Tăng 200 triệu.",
-          "isCorrect": true,
-          "why": "Đúng. Theo phương trình TS = NPT + VCSH, mức biến động TS = (+300) + (-100) = +200 triệu (Tăng 200 triệu)."
+          "text": "Không đổi.",
+          "isCorrect": false,
+          "why": "Sai. Chỉ không đổi khi hai mức tăng giảm bù trừ bằng 0."
         },
         {
           "key": "C",
@@ -1436,9 +1436,9 @@ window.QUIZ_SET_4 = {
         },
         {
           "key": "D",
-          "text": "Không đổi.",
-          "isCorrect": false,
-          "why": "Sai. Chỉ không đổi khi hai mức tăng giảm bù trừ bằng 0."
+          "text": "Tăng 200 triệu.",
+          "isCorrect": true,
+          "why": "Đúng. Theo phương trình TS = NPT + VCSH, mức biến động TS = (+300) + (-100) = +200 triệu (Tăng 200 triệu)."
         }
       ],
       "conclusion": "Luôn áp dụng biến động phương trình: ΔTS = ΔNPT + ΔVCSH."
@@ -1450,27 +1450,27 @@ window.QUIZ_SET_4 = {
       "options": [
         {
           "key": "A",
-          "text": "1.750 triệu đồng.",
-          "isCorrect": true,
-          "why": "Đúng. VCSH đầu năm = 2.000 - 800 = 1.200. Lợi nhuận = 900 - 650 = 250. VCSH cuối năm = 1.200 + 300 + 250 = 1.750 triệu."
-        },
-        {
-          "key": "B",
           "text": "1.500 triệu đồng.",
           "isCorrect": false,
           "why": "Sai. Đáp án này quên cộng phần lợi nhuận 250 triệu trong năm."
         },
         {
-          "key": "C",
-          "text": "1.450 triệu đồng.",
-          "isCorrect": false,
-          "why": "Sai. Đáp án này quên cộng phần vốn góp thêm 300 triệu."
-        },
-        {
-          "key": "D",
+          "key": "B",
           "text": "2.400 triệu đồng.",
           "isCorrect": false,
           "why": "Sai. Cộng nhầm doanh thu 900 mà chưa trừ chi phí 650."
+        },
+        {
+          "key": "C",
+          "text": "1.750 triệu đồng.",
+          "isCorrect": true,
+          "why": "Đúng. VCSH đầu năm = 2.000 - 800 = 1.200. Lợi nhuận = 900 - 650 = 250. VCSH cuối năm = 1.200 + 300 + 250 = 1.750 triệu."
+        },
+        {
+          "key": "D",
+          "text": "1.450 triệu đồng.",
+          "isCorrect": false,
+          "why": "Sai. Đáp án này quên cộng phần vốn góp thêm 300 triệu."
         }
       ],
       "conclusion": "VCSH cuối kỳ = VCSH đầu kỳ + Vốn góp thêm - Rút vốn + (Doanh thu - Chi phí)."
@@ -1488,15 +1488,15 @@ window.QUIZ_SET_4 = {
         },
         {
           "key": "B",
-          "text": "Áo sơ mi và quần tây nhập về để bán cho khách.",
-          "isCorrect": true,
-          "why": "Đúng. Sản phẩm mua về với mục đích bán kiếm lời là Hàng hóa (TK 156)."
-        },
-        {
-          "key": "C",
           "text": "Tiền vay ngân hàng để mở cửa hàng.",
           "isCorrect": false,
           "why": "Sai. Tiền vay ngân hàng là Nợ phải trả (Nguồn vốn)."
+        },
+        {
+          "key": "C",
+          "text": "Áo sơ mi và quần tây nhập về để bán cho khách.",
+          "isCorrect": true,
+          "why": "Đúng. Sản phẩm mua về với mục đích bán kiếm lời là Hàng hóa (TK 156)."
         },
         {
           "key": "D",
@@ -1514,15 +1514,15 @@ window.QUIZ_SET_4 = {
       "options": [
         {
           "key": "A",
-          "text": "Công cụ, dụng cụ (CCDC) vì nguyên giá dưới 30 triệu đồng.",
-          "isCorrect": true,
-          "why": "Đúng. Theo chế độ hiện hành (TT 45/2013), tài sản phải có thời gian sử dụng trên 1 năm VÀ nguyên giá từ 30 triệu đồng trở lên mới là TSCĐ. Dưới 30 triệu xếp vào CCDC (TK 153/242)."
+          "text": "Hàng hóa để bán.",
+          "isCorrect": false,
+          "why": "Sai. Mua về dùng làm việc, không phải để bán."
         },
         {
           "key": "B",
-          "text": "Hàng hóa để bán (TK 156).",
+          "text": "Nợ phải trả dài hạn.",
           "isCorrect": false,
-          "why": "Sai. Mua về dùng làm việc, không phải để bán."
+          "why": "Sai. Đây là tài sản phục vụ hoạt động, không phải khoản nợ."
         },
         {
           "key": "C",
@@ -1532,9 +1532,9 @@ window.QUIZ_SET_4 = {
         },
         {
           "key": "D",
-          "text": "Nợ phải trả dài hạn.",
-          "isCorrect": false,
-          "why": "Sai. Đây là tài sản phục vụ hoạt động, không phải khoản nợ."
+          "text": "Công cụ, dụng cụ.",
+          "isCorrect": true,
+          "why": "Đúng. Theo chế độ hiện hành (TT 45/2013), tài sản phải có thời gian sử dụng trên 1 năm VÀ nguyên giá từ 30 triệu đồng trở lên mới là TSCĐ. Dưới 30 triệu xếp vào CCDC (TK 153/242)."
         }
       ],
       "conclusion": "Lưu ý phân biệt: Giáo trình cũ nêu mốc TSCĐ 10 triệu, còn chế độ hiện hành (TT 45/2013) áp dụng mốc 30 triệu đồng."
@@ -1546,27 +1546,27 @@ window.QUIZ_SET_4 = {
       "options": [
         {
           "key": "A",
-          "text": "Chi phí thấp, Hữu ích và Linh hoạt.",
-          "isCorrect": true,
-          "why": "Đúng. Theo Bài giảng Chương 6 (HUIT), AIS phải đạt 3 yêu cầu: chi phí hợp lý (lợi ích > chi phí), thông tin hữu ích cho ra quyết định và linh hoạt khi doanh nghiệp mở rộng."
-        },
-        {
-          "key": "B",
-          "text": "Đắt tiền nhất, Phức tạp nhất và Bí mật tuyệt đối.",
-          "isCorrect": false,
-          "why": "Sai. Hệ thống quá đắt và phức tạp không cần thiết sẽ gây lãng phí."
-        },
-        {
-          "key": "C",
           "text": "Chỉ chạy thủ công trên giấy, không dùng máy tính.",
           "isCorrect": false,
           "why": "Sai. AIS hiện đại ưu tiên phần mềm kế toán hoặc ERP."
         },
         {
-          "key": "D",
+          "key": "B",
           "text": "Không cần kiểm soát nội bộ.",
           "isCorrect": false,
           "why": "Sai. Kiểm soát hoạt động là một chức năng quan trọng của AIS."
+        },
+        {
+          "key": "C",
+          "text": "Chi phí thấp, Hữu ích và Linh hoạt.",
+          "isCorrect": true,
+          "why": "Đúng. Theo Bài giảng Chương 6 (HUIT), AIS phải đạt 3 yêu cầu: chi phí hợp lý (lợi ích > chi phí), thông tin hữu ích cho ra quyết định và linh hoạt khi doanh nghiệp mở rộng."
+        },
+        {
+          "key": "D",
+          "text": "Đắt tiền nhất, Phức tạp nhất và Bí mật tuyệt đối.",
+          "isCorrect": false,
+          "why": "Sai. Hệ thống quá đắt và phức tạp không cần thiết sẽ gây lãng phí."
         }
       ],
       "conclusion": "3 yêu cầu của AIS: Chi phí thấp (hiệu quả), Hữu ích và Linh hoạt."
@@ -1578,27 +1578,27 @@ window.QUIZ_SET_4 = {
       "options": [
         {
           "key": "A",
+          "text": "Các doanh nghiệp quy mô lớn cần tích hợp nhiều phân hệ.",
+          "isCorrect": true,
+          "why": "Đúng. ERP là hệ thống máy tính tích hợp toàn diện dữ liệu mọi phòng ban cho doanh nghiệp lớn."
+        },
+        {
+          "key": "B",
           "text": "Hộ kinh doanh cá thể quy mô nhỏ chỉ có 1 người.",
           "isCorrect": false,
           "why": "Sai. Hộ cá thể không cần ERP đắt đỏ, chỉ cần sổ đơn giản hoặc phần mềm nhỏ."
         },
         {
-          "key": "B",
-          "text": "Các doanh nghiệp quy mô lớn cần tích hợp nhiều phân hệ (kế toán, kho, bán hàng, nhân sự, sản xuất).",
-          "isCorrect": true,
-          "why": "Đúng. ERP là hệ thống máy tính tích hợp toàn diện dữ liệu mọi phòng ban cho doanh nghiệp lớn."
-        },
-        {
           "key": "C",
-          "text": "Chỉ dùng cho thư viện trường học.",
-          "isCorrect": false,
-          "why": "Sai. ERP là phần mềm quản trị doanh nghiệp đa ngành."
-        },
-        {
-          "key": "D",
           "text": "Chỉ dùng để soạn thảo văn bản Word.",
           "isCorrect": false,
           "why": "Sai. ERP không phải trình soạn thảo văn bản."
+        },
+        {
+          "key": "D",
+          "text": "Chỉ dùng cho thư viện trường học.",
+          "isCorrect": false,
+          "why": "Sai. ERP là phần mềm quản trị doanh nghiệp đa ngành."
         }
       ],
       "conclusion": "DN vừa và nhỏ dùng phần mềm đóng gói (như MISA); DN lớn thường dùng hệ thống ERP tích hợp."
